@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:06:48.715062+00:00",
+  "generated_at": "2026-11-29T16:08:42.717871+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -345,13 +345,13 @@
         }
       ],
       "recent_changes": "The highlights of v1.16 are the use of parallelism by default in the\r\nMIP solver, a rewritten LP file reader, a Hessian oracle for QP,\r\nsupport for AMD GPUs in HiPDLP, Windows ARM64 Python wheels and ",
-      "github_open_issues": 157,
+      "github_open_issues": 156,
       "github_recent_prs": [
         "Now checking for small and large values in `HighscutPool::addCut`",
         "Rename option to mip_find_analytic_centre",
         "Improvements to HiPO robustness",
         "Fix #3740",
-        "Fix 3602"
+        "Improves the error raised by highspy when a chained constraint has numerical issues"
       ],
       "pypi_monthly_downloads": -93
     },
@@ -382,7 +382,7 @@
       ],
       "pypi_package": "PySCIPOpt",
       "github_repo": "scipopt/scip",
-      "github_stars": 683,
+      "github_stars": 684,
       "description": "Non-commercial solver for MIP, MINLP, and Constraint Integer Programming. Part of the SCIP Optimization Suite (includes SoPlex LP solver, ZIMPL modeling language, GCG decomposition framework). Strong on MINLP. Extensible via plugins.",
       "when_to_use": [
         "MINLP or nonlinear integer programming",
@@ -458,7 +458,7 @@
         }
       ],
       "recent_changes": "Features\r\n--------\r\n\r\n- added command line option `-t` to specify the number of threads, which triggers concurrent solving via `SCIPsolveConcurrent()`\r\n\r\nPerformance improvements\r\n--------------------",
-      "github_open_issues": 92,
+      "github_open_issues": 94,
       "github_recent_prs": [
         "messagePrintInfo passes file output to the dialog callback instead of the info callback",
         "Fix copy-paste errors in error messages and documentation",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14467,
+      "github_stars": 14472,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 152,
+      "github_open_issues": 157,
       "github_recent_prs": [
+        "routing/python: expose the automatic first solution strategy",
+        "MathOpt: include quadratic objective coefficients in Python model ranges",
+        "[CP-SAT] Fix duplicate timer registration in StartDirectSolver",
         "google3 export",
-        "sat: add migration.md guide",
-        "routing(python): bind dimension name lookups and set_slack_cost_coefficient_for_all_vehicles",
-        "routing(python): bind set_vehicle_used_when_empty / is_vehicle_used_when_empty",
-        "[MPSOLVER][HiGHS] Fix returned dual values"
+        "sat: add migration.md guide"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -666,7 +666,7 @@
         }
       ],
       "recent_changes": "## What's Changed\r\n* Fix compiler warnings by @svigerske in https://github.com/coin-or/Cbc/pull/503\r\n* Fix SOS2 branching by @svigerske in https://github.com/coin-or/Cbc/pull/504\r\n* Fix clang warnings",
-      "github_open_issues": 137,
+      "github_open_issues": 65,
       "github_recent_prs": [
         "Fix legacy node selection and dive scheduling",
         "Fix threaded RINS/VND scheduling and enable noimprove by default",
@@ -1085,8 +1085,8 @@
       "vendor": "Stanford University",
       "website": "https://www.cvxpy.org",
       "docs_url": "https://www.cvxpy.org/tutorial/index.html",
-      "current_version": "1.9.3",
-      "release_date": "2026-09-19",
+      "current_version": "1.9.4",
+      "release_date": "2026-11-28",
       "license_type": "open-source",
       "license_spdx": "Apache-2.0",
       "open_source": true,
@@ -1130,9 +1130,9 @@
         "convex",
         "python"
       ],
-      "recent_changes": "This new release totaled 29 PRs from 12 contributors.\r\n\r\n- @curious7-web | #3238, #3342, #3460, #3496\r\n- @cvanaret | #3461\r\n- @dhru189 | #3287\r\n- @enzo-boulin | #3466\r\n- @HugoDelatte | #3467\r\n- @mamei",
-      "github_stars": 6404,
-      "github_open_issues": 169,
+      "recent_changes": "This patch release moves the sparsediffpy requirement to >= 0.10.0, < 0.11.0. With the old pin, DNLP (solve(nlp=True)) used sparsediffpy releases whose Hessian computation is O(n²) (#3683). It also ba",
+      "github_stars": 6411,
+      "github_open_issues": 163,
       "github_recent_prs": [
         "Deduplicate common subexpressions in DNLP canonicalization",
         "Patch/1.9.4",
@@ -1319,8 +1319,8 @@
         "metaheuristic"
       ],
       "recent_changes": "Indictments are back, and better than before! One of the frequent comments we have received with Timefold Solver 2.0 was that we should not have removed indictments - we listened, and they are now bac",
-      "github_stars": 1885,
-      "github_open_issues": 118,
+      "github_stars": 1886,
+      "github_open_issues": 117,
       "github_recent_prs": [
         "chore: improve initialization perfomance",
         "chore: added handling in configure mojo of maven plugin to support va…",
@@ -1384,7 +1384,7 @@
         "algebraic"
       ],
       "recent_changes": "## Highlights of the 6.11 release series\r\n\r\n- Add support for Python 3.15\r\n- Updates to support new solver versions including XPRESS 10.0,\r\n  Gurobi 14.0, and HiGHS 1.16\r\n- Significant improvement in ",
-      "github_stars": 2568,
+      "github_stars": 2570,
       "github_open_issues": 374,
       "github_recent_prs": [
         "Fixes for #4086",
