@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:08:42.717871+00:00",
+  "generated_at": "2026-11-30T20:09:37.488439+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -264,7 +264,7 @@
       ],
       "pypi_package": "highspy",
       "github_repo": "ERGO-Code/HiGHS",
-      "github_stars": 1958,
+      "github_stars": 1960,
       "description": "High-performance open-source solver for LP, MIP, and QP. Fastest open-source LP solver. Actively developed with frequent releases. Interior point method (HiPO) added in 2026.",
       "when_to_use": [
         "Need a free solver with no licensing restrictions",
@@ -345,13 +345,13 @@
         }
       ],
       "recent_changes": "The highlights of v1.16 are the use of parallelism by default in the\r\nMIP solver, a rewritten LP file reader, a Hessian oracle for QP,\r\nsupport for AMD GPUs in HiPDLP, Windows ARM64 Python wheels and ",
-      "github_open_issues": 156,
+      "github_open_issues": 158,
       "github_recent_prs": [
-        "Now checking for small and large values in `HighscutPool::addCut`",
-        "Rename option to mip_find_analytic_centre",
-        "Improvements to HiPO robustness",
-        "Fix #3740",
-        "Improves the error raised by highspy when a chained constraint has numerical issues"
+        "Pr 3843",
+        "Two small changes",
+        "Implement 2042 csharp soft cancellation",
+        "Fix C API callback solution being discarded in MIP user-solution callback",
+        "Fix hang when a logging callback calls back into Highs (#3822)"
       ],
       "pypi_monthly_downloads": -93
     },
@@ -458,7 +458,7 @@
         }
       ],
       "recent_changes": "Features\r\n--------\r\n\r\n- added command line option `-t` to specify the number of threads, which triggers concurrent solving via `SCIPsolveConcurrent()`\r\n\r\nPerformance improvements\r\n--------------------",
-      "github_open_issues": 94,
+      "github_open_issues": 95,
       "github_recent_prs": [
         "messagePrintInfo passes file output to the dialog callback instead of the info callback",
         "Fix copy-paste errors in error messages and documentation",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14472,
+      "github_stars": 14477,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 157,
+      "github_open_issues": 156,
       "github_recent_prs": [
-        "routing/python: expose the automatic first solution strategy",
-        "MathOpt: include quadratic objective coefficients in Python model ranges",
-        "[CP-SAT] Fix duplicate timer registration in StartDirectSolver",
-        "google3 export",
-        "sat: add migration.md guide"
+        "google3 export (java, routing, sat)",
+        "GLOP: Fuse sparse dot products for primal steepest-edge updates",
+        "google3 cleanup export (graph, math_opt, linear_solver...)",
+        "CP-SAT: handle duplicate pandas index labels in variable series constructors",
+        "version: bump to rc.2"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -666,7 +666,7 @@
         }
       ],
       "recent_changes": "## What's Changed\r\n* Fix compiler warnings by @svigerske in https://github.com/coin-or/Cbc/pull/503\r\n* Fix SOS2 branching by @svigerske in https://github.com/coin-or/Cbc/pull/504\r\n* Fix clang warnings",
-      "github_open_issues": 65,
+      "github_open_issues": 59,
       "github_recent_prs": [
         "Fix legacy node selection and dive scheduling",
         "Fix threaded RINS/VND scheduling and enable noimprove by default",
@@ -1131,14 +1131,14 @@
         "python"
       ],
       "recent_changes": "This patch release moves the sparsediffpy requirement to >= 0.10.0, < 0.11.0. With the old pin, DNLP (solve(nlp=True)) used sparsediffpy releases whose Hessian computation is O(n²) (#3683). It also ba",
-      "github_stars": 6411,
-      "github_open_issues": 163,
+      "github_stars": 6413,
+      "github_open_issues": 167,
       "github_recent_prs": [
-        "Deduplicate common subexpressions in DNLP canonicalization",
-        "Patch/1.9.4",
-        "Require sparsediffpy 0.10",
-        "Keep keepdims when norm1 and norm_inf are copied",
-        "Fix labeled formatting for indicator and partial problems"
+        "Bump github/codeql-action/upload-sarif from 4.37.8 to 4.39.5",
+        "fix(complex2real): preserve shape, axes, and pure-imaginary inputs in quad_over_lin_canon",
+        "Canonical parameter API: DPP parameter transforms [1/5]",
+        "Forward solver_opts to Clarabel.Settings in CuClarabel",
+        "Maintain sparsity of complex parameters"
       ],
       "pypi_monthly_downloads": -25
     },
@@ -1259,11 +1259,11 @@
       "github_stars": 1805,
       "github_open_issues": 17,
       "github_recent_prs": [
+        "Write the last entry of each row in IPOPT_WRITE_MAT_MTX output",
         "Refresh constant Hessians when reoptimizing with the same structure",
         "Fix scaling of initial bound multipliers in a warm start with scaled variables",
         "Fix segfault when eval_g returns false with check_derivatives_for_naninf on",
-        "remove unnecessary include of iostream; avoid using namespace std",
-        "Increment filter reset counter on reset"
+        "remove unnecessary include of iostream; avoid using namespace std"
       ]
     },
     {
@@ -1319,14 +1319,14 @@
         "metaheuristic"
       ],
       "recent_changes": "Indictments are back, and better than before! One of the frequent comments we have received with Timefold Solver 2.0 was that we should not have removed indictments - we listened, and they are now bac",
-      "github_stars": 1886,
-      "github_open_issues": 117,
+      "github_stars": 1887,
+      "github_open_issues": 121,
       "github_recent_prs": [
-        "chore: improve initialization perfomance",
-        "chore: added handling in configure mojo of maven plugin to support va…",
-        "deps: bump version.org.springframework.boot from 4.1.2 to 4.2.0",
-        "deps: bump the patch group with 5 updates",
-        "deps: bump org.sonarsource.scanner.maven:sonar-maven-plugin from 5.8.0.7211 to 5.9.0.7382 in the minor group"
+        "perf: skip neighbour checks for elements that shift together in a list",
+        "deps: bump version.io.quarkus from 3.40.1.2 to 4.0.1",
+        "deps: bump the patch group with 2 updates",
+        "deps: bump the minor group with 4 updates",
+        "chore: improve initialization perfomance"
       ]
     },
     {
@@ -1384,7 +1384,7 @@
         "algebraic"
       ],
       "recent_changes": "## Highlights of the 6.11 release series\r\n\r\n- Add support for Python 3.15\r\n- Updates to support new solver versions including XPRESS 10.0,\r\n  Gurobi 14.0, and HiGHS 1.16\r\n- Significant improvement in ",
-      "github_stars": 2570,
+      "github_stars": 2572,
       "github_open_issues": 374,
       "github_recent_prs": [
         "Fixes for #4086",
