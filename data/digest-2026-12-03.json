@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:54:47.990799+00:00",
+  "publications": [
+    {
+      "id": "arxiv-2612.03562",
+      "title": "Diffusion on a Continuous Latent Space for Contextual Combinatorial Optimization",
+      "authors": [
+        "Gilles Févry",
+        "Yohann De Castro",
+        "Axel Parmentier",
+        "Pierre-Cyril Aubin-Frankowski"
+      ],
+      "abstract": "We study the problem of generating diverse, high-quality solutions for contextual stochastic combinatorial optimization (CO) problems. Like decision-focused learning (DFL) and combinatorial optimization augmented machine learning (COAML), we work in the continuous latent space of cost vectors of a canonical Mixed Integer Linear Programming (MILP) formulation, and delegate feasibility to an exact CO oracle. Where these approaches predict a single cost vector, and therefore commit to a single decision, we learn a conditional distribution over cost vectors, here a Gibbs distribution, each draw of which is decoded into a feasible combinatorial solution. We obtain training samples from this target via a stochastic-localization Monte Carlo scheme, whose sampling process we amortize with a conditional Denoising Diffusion Probabilistic Model (DDPM), reducing inference cost to a handful of forward passes and a single oracle call. While a single DDPM draw remains competitive with standard baselines (Fenchel-Young Loss), it underperforms specialized expected-cost minimizers for single-point predictions. Instead, our generative approach is designed to approximate the mixture target $ρ_β(\\cdot | x)$, from which a diverse set of feasible solutions can be drawn.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "stat.ML",
+      "url": "http://arxiv.org/abs/2612.03562v1",
+      "tags": [
+        "stat.ML",
+        "linear-programming",
+        "integer-programming",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.03562",
+      "arxiv_id": "2612.03562v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.04292",
+      "title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "authors": [
+        "Milton Alejandro Cuervo Ramirez",
+        "Oswald David Gutierrez Cortina",
+        "Diego Alejandro Rendon Suaza",
+        "Maria Bernarda Salazar Sanchez"
+      ],
+      "abstract": "The cost of approving a fraudulent transaction depends on its amount, whereas blocking and reviewing it entails an administrative expense that is also incurred for legitimate purchases. This asymmetry motivated a comparison between the fixed 0.5 cutoff, Bayes Minimum Risk (BMR), and a cost-weighted decision tree on the IEEE-CIS Fraud Detection dataset. The experiment used 432 features and selected LightGBM from eight configurations by means of two internal temporal training windows. Its Platt calibrator was fitted on early validation data, and the policies were subsequently evaluated, without refitting, on 84,233 later transactions containing 2,960 frauds. BMR achieved the lowest overall cost in all six hypothetical administrative scenarios. With a review cost of 10 USD, it reduced the total cost by 50.16\\% relative to the fixed cutoff and captured 77.79\\% of the fraudulent amount, while intervening on 7.91\\% of legitimate transactions. This economic improvement is explained by the balance between avoided losses and additional reviews, although the probabilistic quality of Platt calibration did not retain on the test set the improvement observed during validation. The findings support an amount-dependent decision rule under the adopted cost matrix, while their scope remains conditioned by the assumption of ideal intervention, the hypothetical administrative costs, and the historical consultation of aggregated labels from the final period.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.04292v1",
+      "tags": [
+        "cs.LG",
+        "stochastic",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.04292",
+      "arxiv_id": "2612.04292v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.03598",
+      "title": "Neural Architecture Search for In-memory Computing-based Deep Learning Accelerators",
+      "authors": [
+        "Olga Krestinskaya",
+        "Mohammed E. Fouda",
+        "Kaoutar El Maghraoui",
+        "Abu Sebastian",
+        "Hadjer Benmeziane",
+        "Wei D. Lu",
+        "Mario Lanza",
+        "Hai Li",
+        "Fadi Kurdahi",
+        "Suhaib A. Fahmy",
+        "Ahmed Eltawil",
+        "Khaled N. Salama"
+      ],
+      "abstract": "The rapid growth of Artificial Intelligence (AI) and the increasing complexity of neural network models are driving demand for efficient hardware architectures that can address power- and resource-constrained deployments. In this context, the emergence of in-memory Computing (IMC) stands out as a promising technology. IMC devices, circuits, and architectures have seen significant development recently. However, the intricate nature of designing, implementing and deploying on such architectures necessitates a well-orchestrated hardware-software co-design toolchain. This toolchain must facilitate IMC-aware optimizations across the entire stack encompassing devices, circuits, chips, compilers, software, and neural network design. The complexity and sheer size of the design space involved renders manual optimizations impractical and challenging. To mitigate these challenges, Hardware-Aware Neural Architecture Search (HW-NAS) has emerged as a promising approach to accelerate the design of streamlined neural networks tailored for efficient deployment on IMC hardware. This paper presents an in-depth and comprehensive review of HW-NAS techniques with a special focus on IMC architectures. It illustrates the application of HW-NAS to the specific features of IMC hardware, and compares existing optimization frameworks. Furthermore, the paper highlights areas of ongoing research and pinpoints unresolved issues. It culminates by proposing a roadmap for the evolution of HW-NAS for IMC architectures.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "eess.SY",
+      "url": "http://arxiv.org/abs/2612.03598v1",
+      "tags": [
+        "eess.SY",
+        "network-optimization",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.03598",
+      "arxiv_id": "2612.03598v1",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2023.04262",
+      "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
+      "authors": [
+        "Sunar, N.",
+        "Staats, B."
+      ],
+      "abstract": "In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios.\n                  This paper was accepted by Jeannette Song, operations management.\n                  Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .",
+      "date": "2026-12-02",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2023.04262",
+      "tags": [
+        "stochastic",
+        "healthcare-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2023.04262",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261515530",
+      "title": "EXPRESS: A Network Approach to Scope 3 Emissions",
+      "authors": [
+        "Díaz, N.",
+        "Udenio, M.",
+        "Van Hyfte, W.",
+        "Veredas, D."
+      ],
+      "abstract": "We develop a network-based methodology to benchmark and estimate firms' indirect greenhouse gas emissions across upstream and downstream value chain tiers. The model in principle requires monetary transaction data alongside suppliers' and clients' Scope 1 and 2 emissions. We find, however, that discarding transaction values leaves the distribution of estimates essentially unchanged, while expanding network coverage shifts it by an order of magnitude: estimates are governed by how much of the supply chain is observed rather than by how its links are weighted. This makes the approach scalable, but conditions it on a substantial supply network mapping. Applying the method to global supply chain data from FactSet combined with Trucost emissions data, we find that downstream activities account for about 61% of total value chain emissions, a decomposition not recoverable from reported figures, which cover upstream emissions only. Within the network we observe, our upstream estimates exceed reported figures in 60.6% of firm-year observations between 2010 and 2021, despite covering a narrower emissions boundary. We validate the model using a subsample of firms with SBTi-verified Scope 3 targets as a proxy for higher-quality reporting; across multiple matched samples these firms exhibit significantly lower absolute discrepancies between reported and estimated emissions, suggesting that data quality is a primary driver of estimation error rather than systematic bias in our methodology. Our approach is best understood as a transparent and reproducible benchmarking and diagnostic tool, one that can flag possible reporting discrepancies, prioritize audit and data-collection efforts, and provide a starting estimate for firms beginning Scope 3 measurement.",
+      "date": "2026-12-02",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261515530",
+      "tags": [
+        "supply-chain",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261515530",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.04353",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "authors": [
+        "Hongbo Chen",
+        "Zihao Ren"
+      ],
+      "abstract": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the well-known semidefinite program (SDP) framework into an explicit recursive form, and introduce a key theoretical result, bound backpropagation: the SDP objective has upper and lower bounds that can be propagated backward along the recursive computation graph and depend only on partial variables. Leveraging this property, we decompose the original SDP into a sequence of small subproblems, each minimizing a combination of upper and lower bounds over partial variables. We prove that each subproblem is one-dimensional and convex, enabling fast solution via the secant method. Finally, we present the full FLIP algorithm and its complexity, yielding fast and tight Lipschitz estimation for large feedforward networks. Experiments on both randomly generated and trained networks show that FLIP improves speed and tightness by several orders of magnitude over prior methods, giving the tightest Lipschitz estimates for 100M-parameter networks in seconds. Our code is available at: https://github.com/hongboc616/FLIP.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.04353v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "constraint-programming"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.04353",
+      "arxiv_id": "2612.04353v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.04002",
+      "title": "The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP Formulations",
+      "authors": [
+        "Samuel Kroger",
+        "Hamidreza Validi"
+      ],
+      "abstract": "The longest induced path problem (LIP) seeks a maximum-cardinality vertex subset that induces a simple path in a graph. We first establish an exact identity linking the longest induced path in the 1-subdivision of a graph to the longest path in the original graph, and show that this transformation preserves approximation ratios. Consequently, LIP admits no polynomial-time constant-factor approximation even on bipartite graphs unless P = NP, and no $2^{(\\log N)^{1-\\varepsilon}}$-factor approximation on $N$-vertex bipartite graphs for any $\\varepsilon > 0$ unless NP admits quasi-polynomial deterministic simulation. This hardness underscores the importance of strong primal methods and exact optimization. We develop a polynomial-time multi-strategy core heuristic, augmented by targeted time-limited post-processing procedures. On the 23 challenging benchmark instances of Marzo et al. (2022), the heuristic improves the state-of-the-art G-HLIPP heuristic incumbent on 21 instances. We then use the heuristic to warm-start two complementary exact methods: a separator-based branch-and-cut formulation and a compact flow-based formulation strengthened by additional valid inequalities. Across the same benchmark set, the best gap obtained from the two MIP formulations improves the best gap reported by Marzo et al. (2022) on 21 of 23 instances and proves optimality for three open toroidal instances.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.04002v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.04002",
+      "arxiv_id": "2612.04002v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.03631",
+      "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
+      "authors": [
+        "Hirotaka Okada",
+        "Naoya Ozaki",
+        "Yosuke Kawabata",
+        "Satoshi Ikari",
+        "Ryu Funase"
+      ],
+      "abstract": "As commercial lunar deliveries increase opportunities for missions to the Moon, expectations are growing for low-cost missions that exploit solar-perturbed lunar flybys. A tour of such flybys chains Moon-to-Moon legs, and a tour search evaluates many candidate legs at every flyby, each requiring a costly trajectory optimization under multibody dynamics. Conventional neural networks avoid this cost but return one answer per query, whereas a leg's boundary conditions admit several solution families. This paper proposes a generative surrogate in the planar Sun-Earth circular restricted three-body problem. Given boundary conditions, a conditional flow matching model samples legs of several families as collocation vectors. Within a root-mean-square distance of 10,000 km, 256 samples as generated recall on average 97.5% of the legs optimized at an unseen test condition, and 256 legs retrieved from the nearest training conditions recall 13.1%. The samples are screened by their constraint residual without propagation, and a beam search corrects only the leading candidates and chains them into tours. For three benchmarks modeled on past and planned missions, the beam search builds tours in seconds on one graphics processor after offline training, finding better tours than with retrieved legs in 71 to 84% of the test cases.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.03631v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "constraint-programming"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.03631",
+      "arxiv_id": "2612.03631v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.03205",
+      "title": "Optimal Design and Adaptive Operation of Transportation Networks under Incomplete Information",
+      "authors": [
+        "Lukai Li",
+        "Mattia Solla",
+        "Yueyue Fan",
+        "Johannes O. Royset"
+      ],
+      "abstract": "This paper studies a continuous network design problem that captures the coupling effects between long-term infrastructure investment decisions and real-time traffic management decisions under demand uncertainty. A key challenge arises from the fact that uncertain demand parameters cannot be fully observed, even after a scenario is realized. Consequently, real-time traffic management decisions must rely on limited information obtained from a finite set of traffic counting sensors. To address this challenge, we propose a novel partial-information framework that explicitly accounts for realistic information structures and their impact on traffic management policies. The resulting model is a two-stage, decision-dependent stochastic bilevel optimization problem with a lower level consisting of an equilibrium traffic assignment problem. We propose a gradient-sampling based descent algorithm to solve the problem and apply it to a regularized version of the original model, showing convergence to approximately stationary points under assumptions commonly satisfied in practice. Numerical experiments demonstrate the value of incorporating sensor information and adaptive real-time decisions, and the importance of look-ahead to real-time traffic management when optimizing capacity decisions.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.03205v1",
+      "tags": [
+        "math.OC",
+        "network-optimization",
+        "stochastic"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.03205",
+      "arxiv_id": "2612.03205v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.03152",
+      "title": "A characterization of compact mixed-integer convex representable sets",
+      "authors": [
+        "Tong Xu",
+        "Linchuan Wei",
+        "Kim Yu"
+      ],
+      "abstract": "We prove that a compact set is mixed-integer convex representable if and only if it is a finite union of compact convex sets. Even when a formulation of a compact set has infinitely many feasible integer assignments, this compact set admits a finite convex decomposition. This resolves an open question of Lubin, Vielma, and Zadik. We extend this characterization to several classes of unbounded sets, including closed cones and epigraphs of lower semicontinuous functions bounded above on compact domains.",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.03152v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.03152",
+      "arxiv_id": "2612.03152v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}

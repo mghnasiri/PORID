@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:15:01.774038+00:00",
+  "generated_at": "2026-12-03T08:54:47.596762+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -238,8 +238,8 @@
       "vendor": "University of Edinburgh (ERGO-Code)",
       "website": "https://highs.dev",
       "docs_url": "https://ergo-code.github.io/HiGHS/dev/",
-      "current_version": "1.16.0",
-      "release_date": "2026-11-11",
+      "current_version": "1.13.1",
+      "release_date": "2026-03-15",
       "license_type": "open-source",
       "license_spdx": "MIT",
       "open_source": true,
@@ -264,7 +264,7 @@
       ],
       "pypi_package": "highspy",
       "github_repo": "ERGO-Code/HiGHS",
-      "github_stars": 1965,
+      "github_stars": null,
       "description": "High-performance open-source solver for LP, MIP, and QP. Fastest open-source LP solver. Actively developed with frequent releases. Interior point method (HiPO) added in 2026.",
       "when_to_use": [
         "Need a free solver with no licensing restrictions",
@@ -344,15 +344,6 @@
           "source": "OR-Tools documentation"
         }
       ],
-      "recent_changes": "The highlights of v1.16 are the use of parallelism by default in the\r\nMIP solver, a rewritten LP file reader, a Hessian oracle for QP,\r\nsupport for AMD GPUs in HiPDLP, Windows ARM64 Python wheels and ",
-      "github_open_issues": 159,
-      "github_recent_prs": [
-        "No special optimality tolerances",
-        "Fix MIP user-solution callback dropping or overwriting solutions ",
-        "Fix #3713",
-        "Introduced `simplex_callback_frequency` option (default 100) so that the C API overhead can be managed",
-        "Pr 3843"
-      ],
       "pypi_monthly_downloads": -93
     },
     {
@@ -361,8 +352,8 @@
       "vendor": "Zuse Institute Berlin (ZIB)",
       "website": "https://www.scipopt.org",
       "docs_url": "https://www.scipopt.org/doc/html/",
-      "current_version": "10.1.0",
-      "release_date": "2026-09-18",
+      "current_version": "10.0.1",
+      "release_date": "2025-12-01",
       "license_type": "open-source",
       "license_spdx": "Apache-2.0",
       "open_source": true,
@@ -382,7 +373,7 @@
       ],
       "pypi_package": "PySCIPOpt",
       "github_repo": "scipopt/scip",
-      "github_stars": 684,
+      "github_stars": null,
       "description": "Non-commercial solver for MIP, MINLP, and Constraint Integer Programming. Part of the SCIP Optimization Suite (includes SoPlex LP solver, ZIMPL modeling language, GCG decomposition framework). Strong on MINLP. Extensible via plugins.",
       "when_to_use": [
         "MINLP or nonlinear integer programming",
@@ -457,15 +448,6 @@
           "source": "SCIP annual report"
         }
       ],
-      "recent_changes": "Features\r\n--------\r\n\r\n- added command line option `-t` to specify the number of threads, which triggers concurrent solving via `SCIPsolveConcurrent()`\r\n\r\nPerformance improvements\r\n--------------------",
-      "github_open_issues": 94,
-      "github_recent_prs": [
-        "messagePrintInfo passes file output to the dialog callback instead of the info callback",
-        "Fix copy-paste errors in error messages and documentation",
-        "Fix integer log overestimator for reference points below one",
-        "Add CMake option CUSTOMIO to route stdout/stderr, exit and abort to the program that links SCIP",
-        "Portability fixes for 10.1.1: strerror_r on macOS, (void) in tpi_openmp.c, <cstdlib> in multiprecision.hpp"
-      ],
       "pypi_monthly_downloads": -46
     },
     {
@@ -474,7 +456,7 @@
       "vendor": "Google",
       "website": "https://developers.google.com/optimization",
       "docs_url": "https://developers.google.com/optimization/introduction",
-      "current_version": "9.15",
+      "current_version": "9.15.6755",
       "release_date": "2026-01-12",
       "license_type": "open-source",
       "license_spdx": "Apache-2.0",
@@ -498,7 +480,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14484,
+      "github_stars": null,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -568,15 +550,6 @@
           "source": "Conference talk"
         }
       ],
-      "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 170,
-      "github_recent_prs": [
-        "routing: don't copy transit callbacks when filling dimension values",
-        "Accept NumPy arrays for CP-SAT reservoir times",
-        "build(deps): bump jidicula/clang-format-action from 4.18.0 to 4.19.0 in the github-actions group",
-        "routing: apply the ILS time limit to the initial solution search (#5679)",
-        "routing: java: expose CancelSearch, SetVehicleUsedWhenEmpty and SetSlackCostCoefficientForVehicle"
-      ],
       "pypi_monthly_downloads": -34
     },
     {
@@ -585,8 +558,8 @@
       "vendor": "COIN-OR Foundation",
       "website": "https://github.com/coin-or/Cbc",
       "docs_url": "https://coin-or.github.io/Cbc/",
-      "current_version": "2.10.13",
-      "release_date": "2026-03-11",
+      "current_version": "2.10.12",
+      "release_date": "2024-04-01",
       "license_type": "open-source",
       "license_spdx": "EPL-2.0",
       "open_source": true,
@@ -604,7 +577,7 @@
       ],
       "pypi_package": null,
       "github_repo": "coin-or/Cbc",
-      "github_stars": 1028,
+      "github_stars": null,
       "description": "Mature open-source MIP solver from the COIN-OR project. Default solver in PuLP. Stable but development has slowed significantly. Being overtaken by HiGHS in performance.",
       "when_to_use": [
         "Default solver in PuLP (no extra install needed)",
@@ -664,15 +637,6 @@
           "text": "CBC is fine for prototyping and teaching, but if you need production speed, move to HiGHS or Gurobi.",
           "source": "r/OperationsResearch"
         }
-      ],
-      "recent_changes": "## What's Changed\r\n* Fix compiler warnings by @svigerske in https://github.com/coin-or/Cbc/pull/503\r\n* Fix SOS2 branching by @svigerske in https://github.com/coin-or/Cbc/pull/504\r\n* Fix clang warnings",
-      "github_open_issues": 58,
-      "github_recent_prs": [
-        "Fix legacy node selection and dive scheduling",
-        "Fix threaded RINS/VND scheduling and enable noimprove by default",
-        "Fix Cbc_savedSolutionObj returning negated cost when maximizing",
-        "Preserve original LP duals in default continuous solves",
-        "Compile research-only LP reoptimization timing out by default"
       ]
     },
     {
@@ -1085,8 +1049,8 @@
       "vendor": "Stanford University",
       "website": "https://www.cvxpy.org",
       "docs_url": "https://www.cvxpy.org/tutorial/index.html",
-      "current_version": "1.9.4",
-      "release_date": "2026-11-28",
+      "current_version": "1.5.0",
+      "release_date": "2024-09-01",
       "license_type": "open-source",
       "license_spdx": "Apache-2.0",
       "open_source": true,
@@ -1129,16 +1093,6 @@
         "modeling",
         "convex",
         "python"
-      ],
-      "recent_changes": "This patch release moves the sparsediffpy requirement to >= 0.10.0, < 0.11.0. With the old pin, DNLP (solve(nlp=True)) used sparsediffpy releases whose Hessian computation is O(n²) (#3683). It also ba",
-      "github_stars": 6411,
-      "github_open_issues": 171,
-      "github_recent_prs": [
-        "Keep all dimensions in values of full reductions with keepdims=True",
-        "Accept non-leaf positive expressions in gmatmul and constant bases of a**x",
-        "Make DCP and DPP analysis see the constraints inside `indicator` and `partial_optimize`",
-        "Bump github/codeql-action/upload-sarif from 4.37.8 to 4.39.5",
-        "fix(complex2real): preserve shape, axes, and pure-imaginary inputs in quad_over_lin_canon"
       ],
       "pypi_monthly_downloads": -25
     },
@@ -1206,8 +1160,8 @@
       "vendor": "COIN-OR Foundation",
       "website": "https://coin-or.github.io/Ipopt/",
       "docs_url": "https://coin-or.github.io/Ipopt/",
-      "current_version": "3.14.20",
-      "release_date": "2026-08-27",
+      "current_version": "3.14.14",
+      "release_date": "2024-04-01",
       "license_type": "open-source",
       "license_spdx": "EPL-2.0",
       "open_source": true,
@@ -1254,16 +1208,6 @@
         "coin-or",
         "nlp",
         "interior-point"
-      ],
-      "recent_changes": "- Fixed issue where Ipopt exceptions could not been caught from other libraries on macOS with clang when Ipopt or the other library was build with `-fvisibility=hidden`.\r\n- Call `MPI_Init()` with NULL",
-      "github_stars": 1804,
-      "github_open_issues": 18,
-      "github_recent_prs": [
-        "Write the last entry of each row in IPOPT_WRITE_MAT_MTX output",
-        "Refresh constant Hessians when reoptimizing with the same structure",
-        "Fix scaling of initial bound multipliers in a warm start with scaled variables",
-        "Fix segfault when eval_g returns false with check_derivatives_for_naninf on",
-        "remove unnecessary include of iostream; avoid using namespace std"
       ]
     },
     {
@@ -1272,8 +1216,8 @@
       "vendor": "Timefold",
       "website": "https://timefold.ai",
       "docs_url": "https://docs.timefold.ai/",
-      "current_version": "2.8.0",
-      "release_date": "2026-11-03",
+      "current_version": "1.8.0",
+      "release_date": "2024-10-01",
       "license_type": "open-source",
       "license_spdx": "Apache-2.0",
       "open_source": true,
@@ -1317,16 +1261,6 @@
         "routing",
         "constraint",
         "metaheuristic"
-      ],
-      "recent_changes": "Indictments are back, and better than before! One of the frequent comments we have received with Timefold Solver 2.0 was that we should not have removed indictments - we listened, and they are now bac",
-      "github_stars": 1887,
-      "github_open_issues": 121,
-      "github_recent_prs": [
-        "chore: deprecating cascading shadow variables",
-        "doc: update cascading variable documentation",
-        "perf: speed up Bavet updates",
-        "perf: read list shadows only where a list change can affect them",
-        "deps: bump version.io.quarkus from 3.40.1.2 to 4.0.1"
       ]
     },
     {
@@ -1335,8 +1269,8 @@
       "vendor": "Sandia National Laboratories",
       "website": "https://www.pyomo.org",
       "docs_url": "https://pyomo.readthedocs.io/",
-      "current_version": "6.11.0",
-      "release_date": "2026-11-19",
+      "current_version": "6.8.0",
+      "release_date": "2024-09-01",
       "license_type": "open-source",
       "license_spdx": "BSD-3-Clause",
       "open_source": true,
@@ -1383,16 +1317,6 @@
         "python",
         "algebraic"
       ],
-      "recent_changes": "## Highlights of the 6.11 release series\r\n\r\n- Add support for Python 3.15\r\n- Updates to support new solver versions including XPRESS 10.0,\r\n  Gurobi 14.0, and HiGHS 1.16\r\n- Significant improvement in ",
-      "github_stars": 2573,
-      "github_open_issues": 376,
-      "github_recent_prs": [
-        "Remove references to `www.dabeaz.com/ply`; gams_v2 detect expired license",
-        "Fixes for #4086",
-        "Fix for #4085",
-        "Raise a clear error for orphaned SOS variables (#3719)",
-        "Fix typo in PyROS method `UncertaintySet._is_coordinate_fixed()`"
-      ],
       "pypi_monthly_downloads": -36
     },
     {
@@ -1401,8 +1325,8 @@
       "vendor": "JuMP Community",
       "website": "https://jump.dev",
       "docs_url": "https://jump.dev/JuMP.jl/stable/",
-      "current_version": "1.32.1",
-      "release_date": "2026-10-07",
+      "current_version": "1.23.0",
+      "release_date": "2024-10-01",
       "license_type": "open-source",
       "license_spdx": "MPL-2.0",
       "open_source": true,
@@ -1447,16 +1371,6 @@
         "modeling",
         "julia",
         "algebraic"
-      ],
-      "recent_changes": "## JuMP v1.32.1\n\n[Diff since v1.32.0](https://github.com/jump-dev/JuMP.jl/compare/v1.32.0...v1.32.1)\n\n\n**Merged pull requests:**\n- Fix performance of flatten! for large summations (#4264) (@odow)\n- Ad",
-      "github_stars": 2492,
-      "github_open_issues": 13,
-      "github_recent_prs": [
-        "Fix spacing issues in docs",
-        "Fix LP objective sensitivity for free nonbasic variables",
-        "Add a battery complementarity tutorial for HiGHS, Ipopt, and CCOpt",
-        "Fix a type instability in VariableInfo",
-        "Set result counts when populating mock solutions in tests"
       ]
     },
     {
