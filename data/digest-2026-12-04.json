@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T15:53:03.160394+00:00",
+  "publications": [
+    {
+      "id": "crossref-10.1002-net.70095",
+      "title": "Optimizing Urban Last‐Mile Delivery With Public Transportation and Parcel Lockers: A Taipei Metro Case Study",
+      "authors": [
+        "Yu, V.",
+        "Santiyuda, G.",
+        "Das, S.",
+        "Anh, P."
+      ],
+      "abstract": "ABSTRACT\n                  This research investigates how spare capacity in public transportation (PT) systems, such as metros, trains, and buses, can be leveraged for last‐mile delivery operations, with parcel locker facilities that provide an alternative delivery option (i.e., self‐pickup), thereby complementing traditional home delivery. This study formulates the problem as a vehicle routing problem that integrates a PT system and parcel lockers while accounting for multiple delivery options. It develops a mixed‐integer linear programming (MILP) model to jointly optimize PT and locker utilization, and vehicle routing with the objective of minimizing total travel and transfer costs. To solve large‐scale instances, we propose a hybrid adaptive large neighborhood search (HALNS) algorithm with problem‐specific destroy–repair operators and a best‐admissible‐first (BAF) local search. Constraint programming models are embedded within the repair operators to handle the problem's complexity. Numerical experiments demonstrate that the proposed algorithm finds high‐quality solutions within reasonable computation times compared with Gurobi. A real‐world case study based on the Taipei metro service is also conducted. The results indicate that the integrated network effectively reduces travel costs (up to 25.78% for benchmark instances and 29.98% for the case study) and vehicle mileage (up to 41.09% for benchmark instances and 50.54% for the case study) versus a conventional delivery system, thereby potentially helping to mitigate traffic congestion and emissions. This paper concludes with key managerial insights and directions for future research.",
+      "date": "2026-12-04",
+      "source": "Networks",
+      "source_detail": "Networks",
+      "url": "https://doi.org/10.1002/net.70095",
+      "tags": [
+        "linear-programming",
+        "integer-programming",
+        "vehicle-routing",
+        "constraint-programming"
+      ],
+      "type": "publication",
+      "doi": "10.1002/net.70095",
+      "score": 70.0,
+      "mentions_solvers": [
+        "Gurobi"
+      ]
+    },
+    {
+      "id": "arxiv-2612.05578",
+      "title": "Diversity of Solutions in Mathematical Optimisation",
+      "authors": [
+        "Felix Engelhardt",
+        "Christina Büsing"
+      ],
+      "abstract": "Diverse high-quality solutions give decision-makers meaningful choices and can improve algorithms, yet research on computing them is scattered across graph theory, constraint programming and satisfiability, mixed-integer programming, evolutionary computation, energy-systems planning and machine learning. This review distinguishes between selecting a diverse subset of an explicit candidate set and generating diverse, cost-bounded solutions when the feasible set is implicit, and compares diversity measures, quality bounds, complexity results and algorithms across communities. Tractability for optimal solutions does not imply tractability for near-optimal ones. Open questions concern approximation, coverage-based diversity and algorithmic uses of diversity, illustrated by guarantees for robust and interdiction problems.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.05578v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "metaheuristics",
+        "ml-for-or",
+        "constraint-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05578",
+      "arxiv_id": "2612.05578v1",
+      "score": 65.0
+    },
+    {
+      "id": "arxiv-2612.05770",
+      "title": "Chance-Constrained Flow Optimization",
+      "authors": [
+        "Zifan Wang",
+        "Riccardo De Santi",
+        "Michael M. Zavlanos",
+        "Andreas Krause",
+        "Karl H. Johansson"
+      ],
+      "abstract": "Adapting pre-trained diffusion and flow models to optimize downstream utilities is central to their real-world deployment. Existing steering methods typically optimize average rewards or impose constraints on average properties. However, downstream requirements often concern the probability of generating samples that meet particular criteria, which cannot be represented by average rewards or constraints. To address this gap, we propose Chance-Constrained Flow Optimization (CCFO), a distributional steering framework that maximizes expected reward while explicitly controlling the probability of constraint satisfaction. For such a constrained optimization problem, we theoretically derive a closed-form expression for the optimal dual variable, which allows to directly characterize the optimal distribution. This characterization decomposes CCFO into a scalable two-stage procedure: a lightweight dual variable estimation and a single entropy-regularized fine-tuning step via a specific pseudo-reward. By decoupling dual estimation from model fine-tuning, CCFO achieves a computational cost comparable to that of standard expected-reward fine-tuning methods. Experiments on 2D illustrative examples, high-dimensional text-to-image generation, and protein sequence design establish that CCFO achieves better reward feasibility tradeoffs than state-of-the-art baseline methods.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.05770v1",
+      "tags": [
+        "cs.AI",
+        "stochastic",
+        "constraint-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05770",
+      "arxiv_id": "2612.05770v1",
+      "score": 55.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.06067",
+      "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
+      "authors": [
+        "Lei Huang",
+        "Yifei Li",
+        "Xuanle Li",
+        "Raghav Chandrasekar",
+        "Robert Bates",
+        "Xiangru Zhong",
+        "Linshu Yang",
+        "Ketan Bhardwaj",
+        "Huan Zhang"
+      ],
+      "abstract": "Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make effective use of the many GPUs available today. The core components in neural network verifiers, including bound propagation and branch-and-bound, are challenging for scaling: bound propagation produces linear bounds far larger than the network itself, and branch-and-bound explores a search tree that is unpredictable and revealed only at runtime. We present Distributed $αβ$-CROWN, which parallelizes bound propagation across GPUs by bounding objectives, keeps the memory of $α$-CROWN's slope optimization bounded across its dependent bound passes, and scales branch-and-bound with a global search frontier that decouples the order of domains from their data. On 32 NVIDIA B200 GPUs, Distributed $αβ$-CROWN certifies Lyapunov neural controllers about $30\\times$ faster, reducing verification time from up to two days to 90 minutes, and accelerates CROWN bound computation on VGGNet by about $27\\times$. With eight GPUs, parallel $α$-CROWN certifies five new VGGNet robustness properties on which $α$-CROWN runs out of memory on one GPU. On 24 L40S GPUs, parallel CROWN accelerates bound computation on a 450M-parameter vision-language-action model by $20\\times$, certifying that the actions of SmolVLA stay within $2\\times10^{-3}$ of their nominal values under $\\ell_\\infty$ perturbations of radius $10^{-4}$ to the robot state.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.06067v1",
+      "tags": [
+        "cs.AI",
+        "ml-for-or",
+        "constraint-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.06067",
+      "arxiv_id": "2612.06067v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.05969",
+      "title": "Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations",
+      "authors": [
+        "Rui Xu",
+        "Shanyin Tong",
+        "Xuan Di"
+      ],
+      "abstract": "We develop a rare chance-constrained optimal control framework for freeway traffic modeled by a second-order partial differential equation coupled with a ramp queue. The framework maximizes traffic efficiency under uncertain mainline inflow and ramp demand, while joint or individual chance constraints limit the probabilities of excessive mainline density, ramp queue spillover, and large speed differences. To enforce them without sampling, we approximate these probabilities by large deviation theory with first- and second-order reliability methods (FORM and SORM). These approximations convert the chance-constrained problem into a tractable deterministic nonlinear optimization problem, whose size is independent of the risk threshold. We establish sufficient conditions under which its solution is feasible for the original problem. Experiments cover ramp metering in human-driven traffic and its combination with autonomous vehicle velocity control in mixed traffic. In human-driven traffic, our method satisfies the chance constraint for risk thresholds of 0.5% and 5% on every seed without weight tuning, unlike conditional value-at-risk (CVaR) and scenario-based min-max control. In mixed traffic, it has higher throughput and smaller ramp delay than CVaR and feedback ramp metering.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.05969v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "stochastic"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05969",
+      "arxiv_id": "2612.05969v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.05624",
+      "title": "Service Commitments in Dial-a-Ride Problems with Stochastic Demand",
+      "authors": [
+        "Julian Golak",
+        "Arne Schulz"
+      ],
+      "abstract": "In ridepooling, customers with different origins and destinations share a vehicle, so the arrival time of a customer depends on which other customers book. Providers nevertheless announce an arrival time to each customer, the service commitment, before the customer decides whether to book. A tight commitment attracts demand but leaves little room for pooling, whereas a generous one eases the routing at the price of lost demand. We formalise this trade-off for a fleet of capacitated vehicles as the Dial-a-Ride Problem with Service Commitments (DARP-SC). Every customer accepts the announced commitment with a probability that decreases in the committed time, and the provider then serves a revenue-maximising subset of the accepting customers within their commitments. We prove that already evaluating the expected revenue of a commitment vector is #P-hard. We develop an exact mixed-integer formulation, an a-priori formulation, and a sample average approximation. On Manhattan taxi instances with up to 50 requests, five vehicles and a linear acceptance probability, the exact formulation proves optimality for up to five requests within five hours, the sample average approximation stays on average within 0.5% of the best known revenue for up to 20 requests, which is within 1.2% of the optimum with 95% confidence, and the a-priori formulation solves every instance in seconds at a loss of 1-6%. There, revenue-maximising commitments serve only 52-77% of the accepting customers, serving all of them costs up to 6% of revenue, and the best uniform detour allowance forgoes 10-15% of the revenue of optimised commitments.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.05624v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "stochastic"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05624",
+      "arxiv_id": "2612.05624v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.05493",
+      "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+      "authors": [
+        "Ange Valli"
+      ],
+      "abstract": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary differential equations (ODEs).   A neurodynamic duplex of recurrent neural networks solves distributionally robust joint chance-constrained geometric optimization problems, with theoretical guarantees of global convergence to an optimal solution. Physics-informed neural networks are used to solve initial-value and two-point boundary-value problems. Their computational efficiency is evaluated numerically on high-dimensional ODE systems obtained by spatially discretizing partial differential equations.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.05493v1",
+      "tags": [
+        "math.OC",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05493",
+      "arxiv_id": "2612.05493v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.05312",
+      "title": "Real-Time Pareto Strategy Synthesis for Single-Pursuer Multi-Evader Target Guarding Under Asymmetric Information",
+      "authors": [
+        "Abinash Agasti",
+        "Jitesh Mohanan",
+        "Nikhil Sobanbabu",
+        "Puduru Viswanadha Reddy",
+        "Bharath Bhikkaji"
+      ],
+      "abstract": "This article considers a one-pursuer, n-evader target-guarding game in which an informed pursuer seeks to capture multiple decentralized evaders before any of them invades a stationary target. Inspired by intrusion scenarios where evaders lack communication while the pursuer observes the full configuration, we formulate an asymmetric-information game in which each evader executes the Nash strategy of its perceived one-versus-one subgame. The pursuer must counter multiple simultaneous threats without prescribing a capture order a priori. Using a state-dependent threat measure for each evader, we formulate the pursuer's heading selection as a multi-objective optimization problem and analytically characterize its Pareto-optimal solution set. Motivated by practical implementation, we adapt this framework to a sampled-data setting and propose a real-time pursuer strategy that is Pareto-optimal and guarantees target safety and finite-time capture of all evaders, provided the target initially lies within the pursuer's dominance region and the capture radius exceeds twice the per-step travel distance. We further develop an augmented strategy that guarantees target safety against arbitrary evader headings, at the cost of a larger capture radius. Finally, numerical simulations and robotic testbed experiments validate the theoretical results.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "eess.SY",
+      "url": "http://arxiv.org/abs/2612.05312v1",
+      "tags": [
+        "eess.SY",
+        "stochastic",
+        "multi-objective"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05312",
+      "arxiv_id": "2612.05312v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.05285",
+      "title": "Learning a Unified Policy for Flexible Job-Shop Scheduling With Composable Timing Rules",
+      "authors": [
+        "Ziheng Zhang",
+        "Wei Zhang",
+        "Xin Lou",
+        "Hao Zhang"
+      ],
+      "abstract": "Deep reinforcement learning (DRL) policies for flexible job-shop scheduling are typically trained under fixed timing constraints, limiting their reuse when industrial requirements change. This paper proposes Policy Across Composable Timing Rules (PACT), a unified framework accommodating four timing constraints: minimum time lags, attached sequence-dependent setup times, machine unavailability windows, and job release dates. By exploiting their shared property of delaying operation starts, PACT uses a constraint descriptor to configure a common state transition, action mask, and makespan estimator across all 16 combinations. The estimator is proven to lower-bound the makespan of every feasible completion of a partial schedule and to be exact at termination, supporting an aligned undiscounted stepwise reward with action-independent initialization. In a simulated modular construction factory, a single policy trained on 12 combinations achieves makespan equivalence to combination-specific specialists within a 1% margin on 14 of the 16 combinations, including all four unseen during training. For 80-module production batches, its makespans are on average 3.18% and 4.01% lower than those of the specialists and the best of four dispatching rules, respectively. A separately trained PACT policy achieves equivalence or non-inferiority to its specialists in pooled analyses of six public test sets. These findings demonstrate the potential of a single reusable policy to accommodate changing industrial timing constraints within the studied rule types and parameter ranges.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.05285v1",
+      "tags": [
+        "cs.AI",
+        "scheduling",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.05285",
+      "arxiv_id": "2612.05285v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.04757",
+      "title": "Projection compensates for an overestimated Polyak target",
+      "authors": [
+        "Jon Lee"
+      ],
+      "abstract": "We study the projected subgradient method with the Polyak step for the Lagrangian dual of a mixed-integer linear program. The Polyak step uses the optimal value $v^*$ of the dual, and unbounded subproblems are handled by feasibility cuts. A target $T\\le v^*$ is known to be safe, but for $T>v^*$, as when the target is the best known primal value, the classical guarantee is only that dual values come within $δ=T-v^*$ of $v^*$. Using the Pythagorean property of projection, we prove an exact inequality in which the projection reduces the effective overestimate from $δ$ to $δ(1-θ^2)/(1+θ^2)$, where $θ$ is the relative length of its correction. With $T>v^*$, the projected iterates converge only by reaching a maximizer exactly. We then show that the method does reach $v^*$: from a polyhedral set of starting points, the iterates walk along a projection arc to a fixed point at which the dual function equals $v^*$. This set contains a maximizer exactly when the convexified problem has a unique optimal solution that is a vertex of the convex hull of the subproblem's feasible set. The end of the arc gives an early-stopping test that needs a feasible point and one more oracle call. When it succeeds, the point is optimal for the mixed-integer program, there is no duality gap, and a maximizer is at hand. In multicommodity-flow experiments, after a warm start, the test stopped some runs thousands of iterations before the bounds met, and in fixed-charge network-design experiments, capture occurred only, and almost always, when theory allows it. With $T=v^*$, the bounds took tens of thousands of iterations to meet, and we prove that they can fail to meet exactly even after the test succeeds. So, when some relaxed constraints are slack at the optimum, it can pay to overestimate $v^*$, even when $v^*$ is known; when all are tight, the projection rarely acts, and it does not.",
+      "date": "2026-12-03",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.04757v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.04757",
+      "arxiv_id": "2612.04757v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
