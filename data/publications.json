@@ -1,5 +1,24 @@
 [
   {
+    "id": "crossref-10.1007-s10479-026-07492-4",
+    "title": "Bringing fresher agricultural products to consumers’ tables: the role of IoT technology investments between the e-commerce platform and supplier",
+    "authors": [
+      "Li, X.",
+      "Pu, X."
+    ],
+    "abstract": "",
+    "date": "2026-12-05",
+    "source": "Annals of Operations Research",
+    "source_detail": "Annals of Operations Research",
+    "url": "https://doi.org/10.1007/s10479-026-07492-4",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s10479-026-07492-4",
+    "score": 40.0
+  },
+  {
     "id": "crossref-10.1002-net.70095",
     "title": "Optimizing Urban Last‐Mile Delivery With Public Transportation and Parcel Lockers: A Taipei Metro Case Study",
     "authors": [
@@ -4453,6 +4472,56 @@
     "doi": "10.48550/arXiv.2612.04784",
     "arxiv_id": "2612.04784v1",
     "score": 45.0
+  },
+  {
+    "id": "s2-1240935a7353",
+    "title": "Quantity-Aware Planning and Grasping for Efficient Multi-Food Packing",
+    "authors": [
+      "Prashant Kumar",
+      "Wei-Wei Wan",
+      "Kensuke Harada"
+    ],
+    "abstract": "Robotic food packaging requires efficient handling of multiple soft and irregular food items while satisfying quantity constraints imposed by packaging tasks. Existing approaches primarily focus on single-object manipulation or multi-object grasping strategies that maximize retrieval efficiency without explicitly con- sidering target quantities, task-level optimization, or execution uncertainty. This paper presents a quantity-aware multi-object picking framework for food packaging applications. The proposed method first segments individual food items and generates candidate multi-object clusters. An execution-aware cluster ranking strategy combines cluster's geometric evaluation and graspability assessment to identify reliable picking candidates. Building upon these scores, a partition-based planning algorithm performs global reasoning over alternative cluster combinations and selects an efficient sequence of actions that satisfies a desired target quantity while minimizing the number of picks. To improve robustness and tackle perception and manipulation uncertainty, a correction-aware replanning mechanism is introduced. Following each placement action, the system estimates the packing state and dynamically updates the remaining target quantity, enabling adaptive execution and early task termination when the desired count has been achieved. The proposed framework is validated on a real robotic food packaging system performing quantity-constrained packing of cluttered karaage pieces. The proposed method achieves 90-100% success rates within a tolerance of +/-1 piece while reducing picking actions by up to 47% and task completion time by 58% compared with conventional single-object picking. Ablation studies further demonstrate the effectiveness of each module of our proposed approach.",
+    "date": "2026-12-03",
+    "source": "Semantic Scholar",
+    "source_detail": "robust optimization uncertainty",
+    "url": "https://www.semanticscholar.org/paper/1240935a7353d7c203267a69b78152ec0d2ef120",
+    "tags": [
+      "metaheuristics"
+    ],
+    "type": "publication",
+    "doi": "",
+    "arxiv_id": "2612.05857",
+    "citation_count": 0,
+    "score": 35.0
+  },
+  {
+    "id": "s2-183c77dac3dc",
+    "title": "Conditional variational Bayesian hierarchical optimization network for EEG-based emotion recognition.",
+    "authors": [
+      "Ying Liu",
+      "Peng-Rui Li",
+      "Xiao-Ping Jing",
+      "Ji-Ye Li",
+      "Lin Fang",
+      "Rong Wu",
+      "Jun Chen",
+      "Dong-Rui Gao",
+      "Ding-Ming Wu"
+    ],
+    "abstract": "Electroencephalography (EEG) is a neural functional response that directly reflects emotional changes and has received widespread attention in fields such as emotional computing and brain computer interfaces. However, EEG signals have significant non stationarity, low signal-to-noise ratio, and individual differences, making it difficult to capture robust emotional features. This paper proposes a class conditional variational Bayesian hierarchical optimization framework VB-HiOpt for cross subject EEG emotion recognition. The framework first uses an identity preserving adaptive spectrum spatial encoder to learn the dynamic relationship between sample related frequency band responses and channels while stably preserving the original representation. Subsequently, a class conditional variational Bayesian latent space is constructed, which achieves cross subject probability representation alignment and class structure enhancement through learnable class Gaussian priors, conditional (KL) divergence constraints, and auxiliary discriminative objectives. At the same time, joint uncertainty modeling is performed on latent representations and network parameters, and reliable predictions are obtained using Monte Carlo inference. Finally, a hierarchical alternating optimization strategy for probabilistic representation learning and Bayesian classification decision-making is meticulously designed, and its first-order stationary convergence properties are analyzed. The proposed framework outperforms existing advanced methods on SEED, SEED-IV, DREAMER, and DEAP datasets. The experimental results indicate that VB-HiOpt provides a new paradigm for cross-subject EEG emotion recognition that balances discriminative performance, probabilistic reliability, and model-level spectral-spatial feature analysis.",
+    "date": "2026-12-03",
+    "source": "Semantic Scholar",
+    "source_detail": "robust optimization uncertainty",
+    "url": "https://doi.org/10.1016/j.neuroimage.2026.122370",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.neuroimage.2026.122370",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 40.0
   },
   {
     "id": "crossref-10.1080-01605682.2025.2575846",
@@ -9770,6 +9839,183 @@
     "score": 40.0
   },
   {
+    "id": "s2-042d02041d97",
+    "title": "Physics guided predictive control of battery and cabin heat sharing in electric vehicles",
+    "authors": [
+      "Chang-Yong Sun",
+      "Li-Guo Chen"
+    ],
+    "abstract": "Battery and cabin thermal systems compete for electrical power and often share a compressor, coolant paths, and heat sources. Their coordination is therefore an energy management problem, even when traction power is not a control input. This review examines physics guided predictive control of battery and cabin heat sharing in battery electric vehicles. It focuses on decisions about heat routing, temperature targets, and thermal reserve, rather than surveying all vehicle thermal technologies. Publisher searches and backward reference tracing cover journal literature available online through August 2026. The evidence is organized around physical feasibility, prediction models, control decisions, and validation quality. Heat sharing offers its greatest value when temperature levels, component limits, and trip timing are considered together. A smaller prediction error alone does not establish a better controller. Learned models must also preserve energy accounting and remain useful over the control horizon. They require checks of training-domain validity and a defined fallback. Reported savings cannot be ranked without matching the energy boundary, baseline controller, comfort requirements, and final thermal states. A comparison framework is developed to separate architecture benefits from control benefits and subsystem savings from vehicle savings. The review identifies practical priorities in uncertainty aware heat allocation, mode dependent residual learning, terminal thermal accounting, and independent closed loop validation. A credible route to implementation combines compact physical models, selective learning, constrained predictive control, and a tested fallback controller.",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.3389/fmech.2026.2032767",
+    "tags": [
+      "survey"
+    ],
+    "type": "publication",
+    "doi": "10.3389/fmech.2026.2032767",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 40.0
+  },
+  {
+    "id": "s2-247d3da8eeba",
+    "title": "Revisiting Autoregressive GCNs for Vehicle Routing Problems",
+    "authors": [
+      "Zhi-Peng Zhong",
+      "Jun-Quan Huang",
+      "Yu Huang",
+      "Bo-Yuan Zheng",
+      "Jun-Gang Li",
+      "Zihao Dongfang",
+      "Song Dai",
+      "Xu-Ming Hu",
+      "Zong-Gan Chen"
+    ],
+    "abstract": "Autoregressive (AR) Attention Models have become the dominant paradigm in neural solvers for vehicle routing problems (VRPs), while GCNs are almost exclusively paired with non-autoregressive (NAR) decoding and post-search algorithms. In this work, we revisit the role of decoding strategies and model properties in neural VRP solvers, and challenge the conventional pairing of NAR decoding with GCNs. We propose AR-GCN, an efficient and generalizable architecture for both Symmetric and Asymmetric VRPs (SVRPs and AVRPs). Extensive benchmarks across multiple tasks show that AR-GCN achieves advanced generalization performance, particularly on AVRPs (e.g., achieving an optimality gap of 1.64% on ATSP-1K and -5.29% on ACVRP-1K). In particular, AR-GCN requires only 0.628M learnable parameters and 3-epoch training, providing new insights into the design of AR solvers for general VRPs. Our code and data are publicly available at https://github.com/HamJewel/AR-GCN-VRP.",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://www.semanticscholar.org/paper/247d3da8eeba48be553d5a66e47fbe55d46aaeca",
+    "tags": [
+      "vehicle-routing"
+    ],
+    "type": "publication",
+    "doi": "",
+    "arxiv_id": "2612.02972",
+    "citation_count": 0,
+    "score": 30.0
+  },
+  {
+    "id": "s2-4515f40e4080",
+    "title": "Urban UGV–UAV Collaborative Two-Echelon Location Routing Optimization with Payload-Dependent Energy Constraints",
+    "authors": [
+      "Zi-Hao Zou",
+      "Tao Wang",
+      "Jie Li",
+      "Li-Lin Zang",
+      "Yi Zhang",
+      "Zhi-Feng Wang"
+    ],
+    "abstract": "Unmanned ground vehicle (UGV) and unmanned aerial vehicle (UAV) collaborative delivery offers an efficient solution for urban last-mile logistics. However, existing models often rely on predefined satellites and static energy approximations, ignoring the continuous impact of payload variations on vehicle endurance. This paper addresses these limitations by proposing a novel two-echelon location routing problem (2E-LRP) that co-optimizes dynamic satellite locations, sequential UGV road routing, and UAV multi-trip schedules. The framework utilizes a hybrid satellite network and introduces a highly realistic payload-dependent energy consumption model to accurately track energy across both echelons. A two-stage optimization framework is designed to solve this complex model. The first stage utilizes a demand-aware clustering strategy and Regret-2 insertion heuristic to construct a feasible initial solution, followed by a customized Adaptive Large Neighborhood Search (ALNS) algorithm for deep network optimization. Computational experiments and a real-world urban case study validate the solution accuracy and practical scalability, demonstrating that the proposed UGV–UAV system reduces operational time by 68.08% compared to a UGV-only baseline, while reducing total costs by 30.42% and carbon emissions by 52.38% compared to a conventional truck–UAV configuration. This study provides a robust optimization model and an efficient algorithmic framework for the modernization of sustainable urban logistics.",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.3390/systems14121555",
+    "tags": [
+      "stochastic",
+      "supply-chain"
+    ],
+    "type": "publication",
+    "doi": "10.3390/systems14121555",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 45.0
+  },
+  {
+    "id": "s2-6236ad5d05cc",
+    "title": "Multi-agent DQN for coordinated departure optimization of multi-route high-frequency feeder bus services",
+    "authors": [
+      "Dong Xia",
+      "Xi-Xi Qian"
+    ],
+    "abstract": "The uneven spatiotemporal distribution of urban bus service load is seen as a major challenge in modern transit operations. High-frequency feeder bus services with good transfer connectivity represent an effective means to address this issue, as they can reduce passenger waiting times while enabling efficient route-level control. However, this approach entails the inherent difficulty of coordinating departure times across multiple bus routes. To address this problem, a coordinated departure optimization method based on a multi-agent deep Q-network (DQN) is proposed for multi-route high-frequency feeder bus services. Each route is modeled as a cooperative agent, and its headway is jointly optimized by DQN. Subsequently, vehicle type matching, capacity validation, fleet resource compliance verification, and departure time offset coordination are performed sequentially. The shared reward is then designed based on the relative change in the transfer connection success rate. The Chongqing case study shows that the proposed method can improve the transfer connection success rate from 20.8% to over 90%. Meanwhile, under unchanged fleet resource constraints, the proposed scheme also significantly reduces cumulative passenger waiting time, reflecting notable social benefits.",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.1117/12.3136901",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1117/12.3136901",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 35.0
+  },
+  {
+    "id": "s2-687076fa9591",
+    "title": "Research on smart logistics vehicle routing optimization based on a dynamic congestion-aware improved ant colony algorithm",
+    "authors": [
+      "Yi-Jiang Liu"
+    ],
+    "abstract": "To address the problems of high order density, strict delivery time windows, and dynamically changing road congestion in urban smart logistics distribution, traditional vehicle routing algorithms often suffer from insufficient global search capability, weak real-time adjustment ability, and poor load balancing. To improve the routing optimization performance of smart logistics distribution systems, this paper proposes a Dynamic Congestion-Aware Improved Ant Colony Optimization algorithm, named DCA-IACO. Based on the vehicle routing problem, the proposed algorithm introduces road congestion factors, order time-window penalty factors, and vehicle remaining-load factors into the heuristic function of the traditional ant colony algorithm. Meanwhile, an adaptive pheromone updating strategy is designed so that the algorithm can dynamically adjust its search direction according to changes in the delivery environment. In addition, a local 2-opt path perturbation mechanism is introduced to reduce route crossing and redundant detours, thereby improving convergence speed and route quality. Experiments are conducted on a self-built urban logistics simulation dataset with 50, 100, 150, and 200 orders. The proposed method is compared with traditional ACO, genetic algorithm, particle swarm optimization, and Dijkstra-greedy algorithm. The experimental results show that in the 200-order scenario, the total delivery distance of the proposed algorithm is 684.7 km, which is 12.6% lower than that of traditional ACO. The order punctuality rate reaches 96.8%, which is 5.4 percentage points higher than that of traditional ACO. The vehicle load balancing degree reaches 0.91. These results demonstrate that the proposed method can effectively improve routing efficiency and service stability in smart logistics distribution.",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.1117/12.3137270",
+    "tags": [
+      "metaheuristics",
+      "vehicle-routing",
+      "stochastic",
+      "supply-chain"
+    ],
+    "type": "publication",
+    "doi": "10.1117/12.3137270",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 55.0
+  },
+  {
+    "id": "s2-08efc3f06a67",
+    "title": "A physics-guided and SHAP interpretable CatBoost framework for predicting peak deviatoric stress in soil-rock mixtures",
+    "authors": [
+      "Tao Chen",
+      "Meng-Ni Liu",
+      "Zhe-Kai Jiang",
+      "Zi-You Zhang",
+      "Qi Wei",
+      "Wei-Jie Yi",
+      "Ding Xia",
+      "Jun-Wei Ma"
+    ],
+    "abstract": "",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "robust optimization uncertainty",
+    "url": "https://doi.org/10.1007/s10035-026-01732-x",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s10035-026-01732-x",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 25.0
+  },
+  {
+    "id": "s2-09c9dde23da8",
+    "title": "Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3",
+    "authors": [
+      "Jia-Hao Nie",
+      "Yun Xing",
+      "Wen-Bin An",
+      "Yi Yu",
+      "Qi-Xin Zhang",
+      "Yap-peng Tan",
+      "A. Kot",
+      "Ling Shao",
+      "Shi-Jian Lu"
+    ],
+    "abstract": "Cross-Domain Few-Shot Segmentation (CD-FSS) aims to segment target objects in unseen domains using only a few annotated references. Recent Segment Anything Model (SAM)-based methods require less task-specific training but rely on pairwise visual matching, whose reliability decreases when reference and target appearances differ, leading to substantial variation in per-target IoU. SAM3 supports promptable concept segmentation and provides a semantic prompt space for learning a reusable category prototype. This prototype produces stable predictions across targets but cannot fully represent the different appearances. Based on these insights, we propose Dual-level Distillation on SAM3 (D$^2$-SAM3), a lightweight framework that uses self-distillation at complementary category and image levels. (i) Category Prototype Distillation transfers GT-box-prompted predictions into a reusable category prototype; (ii) Visual Residual Distillation calibrates reference-target visual correspondence separately for each category and expresses the resulting visual prediction as a residual relative to the prototype-based prediction; and (iii) Reliability-aware Fusion controls this residual based on correspondence reliability and uncertainty of the prototype-based prediction. Together, they produce a category-stable yet target-adaptive representation. With SAM3 frozen, D$^2$-SAM3 optimizes only approximately 8.2K parameters per category. Extensive experiments demonstrate strong CD-FSS performance, robustness to reference selection, and generalization across tasks and semantic granularities.",
+    "date": "2026-12-02",
+    "source": "Semantic Scholar",
+    "source_detail": "robust optimization uncertainty",
+    "url": "https://www.semanticscholar.org/paper/09c9dde23da8105561ac70e893714aa204478314",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "",
+    "arxiv_id": "2612.03468",
+    "citation_count": 0,
+    "score": 25.0,
+    "mentions_solvers": [
+      "Xpress"
+    ]
+  },
+  {
     "id": "crossref-10.1287-mnsc.2024.08816",
     "title": "Strategic Uncertainty and Probabilistic Sophistication",
     "authors": [
@@ -13712,6 +13958,344 @@
     "score": 35.0
   },
   {
+    "id": "s2-785aba9f65d0",
+    "title": "Research Progress on New Energy Agricultural Machinery",
+    "authors": [
+      "Ya-Fei Wang",
+      "Ming-Hao Wen",
+      "Mohamed Farag Taha"
+    ],
+    "abstract": "Under the agricultural “Dual Carbon” strategy, the implementation of China’s National IV off-road emission standard, and the drive to build a strong agricultural country, electrified agricultural machinery—including pure electric, oil–electric hybrid, hydrogen fuel cell, and alcohol-hydrogen powertrains—has become a core direction for the green and intelligent upgrading of farm equipment. Motors replace or assist diesel engines in driving traction and implements, offering low emissions, low noise and vibration, fast torque response, and convenient integration with intelligent control, and can cover the main operational chain. Drawing on multi-provincial pilot surveys, enterprise prototype reports, and peer-reviewed research, this review systematically organizes the domestic and international industrial status; compares five technical routes within an explicit four-level classification framework and a graded evidence base, using fuel-saving rate, cost, and condition adaptability as the primary screening indices; synthesizes the research and development progress of tractors, harvesting machinery, and small and medium machines; and critically examines key components, vehicle-level intelligent control, field engineering problems, and cost economics. No single route is universally optimal: low- and medium-horsepower pure electric, high-power series hybrid harvesting, and differentiated hybrid and hydrogen demonstration paths are optimal for distinct scenarios. This work provides a theoretical and engineering reference for prototype iteration and industrialization; future research should focus on agricultural-specific components, adaptive energy management, and standardized field testing.",
+    "date": "2026-12-01",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.3390/agriculture16232651",
+    "tags": [
+      "stochastic",
+      "survey"
+    ],
+    "type": "publication",
+    "doi": "10.3390/agriculture16232651",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 45.0
+  },
+  {
+    "id": "s2-687cabb3da6e",
+    "title": "Design and Task Scheduling Optimization of Microsatellites",
+    "authors": [
+      "Emanuele Saccomani",
+      "M. Gemignani",
+      "S. Marcuccio"
+    ],
+    "abstract": "As CubeSat missions and their associated requirements become more complex, systematic approaches for optimizing satellite design are increasingly needed, especially during early project phases, in order to accelerate and improve the overall design process. This work addresses such need through the implementation of a software tool capable of determining an optimal satellite configuration by selecting components from a user-provided database and enforcing user-defined design specifications. The tool is based on the formulation and solution of a multi-dimensional Knapsack Problem (KP), whose output provides a viable baseline configuration of the microsatellite. As a second step, the procedure includes simulation of the orbital dynamics of the resulting design, enabling the computation of a baseline, time-resolved onboard energy profile and supporting verification of the intended system behavior. Treating onboard energy as the limiting resource, a preliminary payload task-scheduling optimization is subsequently performed while satisfying user-defined payload constraints. The KP and the task-scheduling optimizations are formulated as integer linear programming problems, enabling exact solutions to be obtained within practical run times on commercial computing hardware. Both optimization problems are solved through the Branch and Bound method. Particular attention is devoted to constraint definition, so as to incorporate the engineering bounds required to obtain realistic solutions while maintaining a reasonable runtime.",
+    "date": "2026-12-01",
+    "source": "Semantic Scholar",
+    "source_detail": "integer programming branch and bound",
+    "url": "https://doi.org/10.1007/s42496-026-00349-w",
+    "tags": [
+      "linear-programming",
+      "integer-programming",
+      "scheduling"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s42496-026-00349-w",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 50.0
+  },
+  {
+    "id": "s2-0f59ca508d30",
+    "title": "LFD-ORL: Learnable Fuzzy Dominance-Guided Order-Preserving Representation Learning for Monotonic Classification",
+    "authors": [
+      "Jun-Peng Sun",
+      "Wei-Ping Ding",
+      "S. Garcı́a"
+    ],
+    "abstract": "Monotonic classification requires predictions to respect product-order constraints, but multivariate data often contain sparse comparable pairs and noisy ordinal labels, making pairwise supervision incomplete and uncertain. Existing fuzzy monotonic methods generally rely on predefined relations, whereas monotonic neural networks commonly use crisp comparable pairs or order-violation penalties. Consequently, uncertainty-aware dominance modeling and nonlinear order-preserving representation learning remain weakly integrated. This article proposes a learnable fuzzy dominance-guided order-preserving representation learning framework (LFD-ORL). LFD-ORL learns a data-adaptive fuzzy dominance field through feature-specific comparison sharpness parameters and aggregation weights. The learned field describes graded pairwise ordinal evidence, constructs confidence-aware fuzzy neighborhoods for representation learning, and calibrates the monotonic scalar score. A nonnegative monotonic network preserves the order induced by the training-fold-estimated feature directions, while an end-to-end cumulative ordinal layer with strictly ordered thresholds maps the learned score directly to class labels. The resulting model jointly optimizes fuzzy neighborhood preservation, dominance calibration, and ordinal prediction. Experimental results show that LFD-ORL exhibits no measured monotonicity violations on clean datasets with comparable pairs and achieves predictive performance comparable to several baselines. Under the evaluated perturbations, it exhibits particularly small predictive degradation under stronger Gaussian feature noise and preserves clean-reference order consistency. These results indicate a favorable balance among predictive accuracy, structural monotonicity with respect to the estimated directions, and robustness to feature noise.",
+    "date": "2026-12-01",
+    "source": "Semantic Scholar",
+    "source_detail": "robust optimization uncertainty",
+    "url": "https://doi.org/10.1109/TFUZZ.2026.3733874",
+    "tags": [
+      "ml-for-or"
+    ],
+    "type": "publication",
+    "doi": "10.1109/TFUZZ.2026.3733874",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 40.0
+  },
+  {
+    "id": "crossref-10.1016-j.cor.2026.107755",
+    "title": "A connectivity-aware local search with frequency-adaptive memory-guided escape for the minimum 2-fold connected dominating set problem",
+    "authors": [
+      "Zhang, Q.",
+      "Qu, F.",
+      "Li, J.",
+      "Liu, S.",
+      "Li, J.",
+      "Niu, D."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Computers & Operations Research",
+    "source_detail": "Computers & Operations Research",
+    "url": "https://doi.org/10.1016/j.cor.2026.107755",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.cor.2026.107755",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.cor.2026.107756",
+    "title": "Safe mixed-packing heuristics for a structured 2-DVBP bottleneck in virtual machine allocation",
+    "authors": [
+      "Guo, L.",
+      "Yuan, H.",
+      "Lu, C.",
+      "Wu, Y.",
+      "Guo, Y."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Computers & Operations Research",
+    "source_detail": "Computers & Operations Research",
+    "url": "https://doi.org/10.1016/j.cor.2026.107756",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.cor.2026.107756",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.cor.2026.107751",
+    "title": "Learn-to-Construct Cuts in Nested Benders Decomposition with application to large-scale stochastic multi-stage network design and scheduling",
+    "authors": [
+      "Aslani, B.",
+      "Mohebbi, S.",
+      "Ji, R."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Computers & Operations Research",
+    "source_detail": "Computers & Operations Research",
+    "url": "https://doi.org/10.1016/j.cor.2026.107751",
+    "tags": [
+      "network-optimization",
+      "scheduling",
+      "decomposition"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.cor.2026.107751",
+    "score": 40.0
+  },
+  {
+    "id": "crossref-10.1016-j.orl.2026.107587",
+    "title": "The One Match Per Round Random Knockout Tournament",
+    "authors": [
+      "Gao, S.",
+      "Ross, S.",
+      "Zhang, Z."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Operations Research Letters",
+    "source_detail": "Operations Research Letters",
+    "url": "https://doi.org/10.1016/j.orl.2026.107587",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.orl.2026.107587",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.orl.2026.107586",
+    "title": "Decision-dependent information discovery for robust cardinality-constrained combinatorial optimization problems",
+    "authors": [
+      "Chen, X.",
+      "Poss, M."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Operations Research Letters",
+    "source_detail": "Operations Research Letters",
+    "url": "https://doi.org/10.1016/j.orl.2026.107586",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.orl.2026.107586",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.orl.2026.107585",
+    "title": "The exact region between Chatterjee’s ξ and Blomqvist’s β",
+    "authors": [
+      "Orenday Lares, J.",
+      "Rockel, M."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Operations Research Letters",
+    "source_detail": "Operations Research Letters",
+    "url": "https://doi.org/10.1016/j.orl.2026.107585",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.orl.2026.107585",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1007-s10957-026-03160-6",
+    "title": "Riemannian Optimization with Finite-Difference Gradient Approximations",
+    "authors": [
+      "Taminiau, T.",
+      "Massart, E.",
+      "Grapiglia, G."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Journal of Optimization Theory and Applications",
+    "source_detail": "Journal of Optimization Theory and Applications",
+    "url": "https://doi.org/10.1007/s10957-026-03160-6",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s10957-026-03160-6",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1007-s10957-026-03158-0",
+    "title": "Differentiation and Covering Constants for Hilbert–Schmidt and Quasi-Hilbert–Schmidt Operators",
+    "authors": [
+      "Li, J.",
+      "Kong, D.",
+      "Wen, C."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Journal of Optimization Theory and Applications",
+    "source_detail": "Journal of Optimization Theory and Applications",
+    "url": "https://doi.org/10.1007/s10957-026-03158-0",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s10957-026-03158-0",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1007-s10957-026-03162-4",
+    "title": "A New Perturbation Method for Variational Problems",
+    "authors": [
+      "Belcheva, H.",
+      "Zlateva, N."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Journal of Optimization Theory and Applications",
+    "source_detail": "Journal of Optimization Theory and Applications",
+    "url": "https://doi.org/10.1007/s10957-026-03162-4",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s10957-026-03162-4",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1007-s10957-026-03132-w",
+    "title": "Douglas–Rachford for Multioperator Comonotone Inclusions with Applications to Multiblock Optimization",
+    "authors": [
+      "Alcantara, J.",
+      "Dao, M.",
+      "Takeda, A."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Journal of Optimization Theory and Applications",
+    "source_detail": "Journal of Optimization Theory and Applications",
+    "url": "https://doi.org/10.1007/s10957-026-03132-w",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1007/s10957-026-03132-w",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.healthpol.2026.105854",
+    "title": "Facing the European Health Data Space challenge: A virtual data-based access model launched in 2025 in the Czech Republic",
+    "authors": [
+      "Komenda, M.",
+      "Tichopád, A.",
+      "Klimeš, D.",
+      "Dušek, L.",
+      "Válek, V."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Health Policy",
+    "source_detail": "Health Policy",
+    "url": "https://doi.org/10.1016/j.healthpol.2026.105854",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.healthpol.2026.105854",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.healthpol.2026.105853",
+    "title": "Creating a UK smokefree generation in 2026: An analysis of process, actors and determinants of future success",
+    "authors": [
+      "McNally, L."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Health Policy",
+    "source_detail": "Health Policy",
+    "url": "https://doi.org/10.1016/j.healthpol.2026.105853",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.healthpol.2026.105853",
+    "score": 25.0
+  },
+  {
+    "id": "crossref-10.1016-j.healthpol.2026.105851",
+    "title": "Effects of Eliminating Cost Sharing Under Japan’s Public Assistance Program on Service–Specific Dental Utilization: A Quasi-Experimental Study",
+    "authors": [
+      "Shiota, C.",
+      "Kusama, T.",
+      "Tamada, Y.",
+      "Oda, F.",
+      "Maeda, M.",
+      "Osaka, K.",
+      "Fukuda, H.",
+      "Takeuchi, K."
+    ],
+    "abstract": "",
+    "date": "2026-12-01",
+    "source": "Health Policy",
+    "source_detail": "Health Policy",
+    "url": "https://doi.org/10.1016/j.healthpol.2026.105851",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.healthpol.2026.105851",
+    "score": 25.0
+  },
+  {
     "id": "crossref-10.1287-mnsc.2025.02654",
     "title": "When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies",
     "authors": [
@@ -14396,6 +14980,74 @@
     "score": 35.0
   },
   {
+    "id": "s2-1e3986065402",
+    "title": "QUBO Formulation of the Two-­Echelon Vehicle Routing Problem: An Application to Forest Industry Logistics",
+    "authors": [
+      "R. Rogulin"
+    ],
+    "abstract": "\n The\n aim\n of this study is to formulate the two-echelon vehicle routing problem (2E-VRP) as a quadratic unconstrained binary optimization (QUBO) problem. All constraints are incorporated into the objective function as penalty terms. The construction of the Q matrix is described, and a penalty coefficient selection rule is proposed to ensure that the global minimum of the QUBO formulation is feasible. The formulation is evaluated using compact and full-scale instances of forest industry logistics networks in the Ural and Siberian Federal Districts of Russia. Its correctness is verified by an exact solution of the linearized problem, which matches a rigorous lower bound on transportation costs, and by exhaustive enumeration of a micro-instance (N = 38). Simulated annealing and a genetic algorithm operating on the Q matrix fail to identify feasible solutions for either the compact or the full-scale instance. In contrast, the proposed Feasible-First heuristic finds an optimal solution to the compact instance in 0.05 s and a feasible solution to the fullscale instance in 0.16 s, with a cost 4.6% above the rigorous lower bound. These findings may be useful for logistics departments of forest industry enterprises, developers of transportation planning systems, and researchers working on quantum and quantum-inspired optimization solvers.\n",
+    "date": "2026-11-30",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.26794/2304-022x-2026-16-4-89-106",
+    "tags": [
+      "metaheuristics",
+      "vehicle-routing",
+      "supply-chain"
+    ],
+    "type": "publication",
+    "doi": "10.26794/2304-022x-2026-16-4-89-106",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 50.0
+  },
+  {
+    "id": "s2-59df9d6902eb",
+    "title": "Event-Triggered Rescheduling for Electric Vehicle Pickup-and-Delivery Routing with Vehicle-to-Grid Integration Under Electricity Price Uncertainty",
+    "authors": [
+      "Xin-Ze Shi",
+      "Ming Cheng",
+      "Wei Liu"
+    ],
+    "abstract": "The integration of electric freight fleets with power grids creates opportunities for vehicle-to-grid (V2G) services, but intraday electricity-price deviations can undermine routes and energy schedules based on day-ahead forecasts. This paper studies an electric vehicle pickup-and-delivery problem with time windows and V2G services under electricity-price uncertainty. A mixed-integer linear programming model jointly optimizes routing, service timing, charging, and discharging to maximize fleet profit. An event-triggered rescheduling mechanism freezes completed operations and reoptimizes the remaining plan using progressively revealed electricity prices. For large instances, a tailored adaptive large neighborhood search combines V2G-oriented operators, a price-aware revenue estimator, upper-confidence-bound operator selection, and simulation-based energy adjustment. Experiments on Li and Lim benchmark-derived instances under five electricity-price scenarios show an overall mean instance-level profit improvement of 4.07% over static execution, with the largest scenario-level mean improvement reaching 6.76%. Compared with periodic re-optimization, event-triggered execution reduces cumulative online computation time by 64.25% across four representative comparisons while maintaining a mean profit difference of only 0.16%. Sensitivity analyses show that monitoring frequency and battery-energy economics influence the profitability and computational requirements of rescheduling. The results demonstrate that price-responsive rescheduling improves fleet profitability while event-triggered optimization reduces unnecessary online computation under progressively revealed electricity prices.",
+    "date": "2026-11-30",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.3390/su182312214",
+    "tags": [
+      "linear-programming",
+      "integer-programming",
+      "scheduling",
+      "stochastic"
+    ],
+    "type": "publication",
+    "doi": "10.3390/su182312214",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 55.0
+  },
+  {
+    "id": "s2-d830c66f2010",
+    "title": "Quantum Speedups for Integer Linear Programming",
+    "authors": [
+      "Brandon Augustino",
+      "Shouvanik Chakrabarti"
+    ],
+    "abstract": "We give a quantum algorithm for integer linear programming (ILP), which, given a rational matrix $A$ with $n$ columns and a rational vector $b$, asks to find $x\\in\\mathbb{Z}^n$ with $Ax\\leq b$, or show that none exists. For input length $L$ and any fixed failure probability, it uses at most $2^{O(n)}(\\log(2n))^{n}\\operatorname{poly}(L)$ gates. To our knowledge, it is the first quantum algorithm in the literature to beat the best previously published classical worst-case bound for general ILP, $2^{O(n)}(\\log(2n))^{4n}\\operatorname{poly}(L)$, due to Reis and Rothvoss (FOCS 2023). Our algorithm searches the tree of their subspace-flatness recursion, using lattice sparsification to give each branch a short address, reversibly decodable without listing the others. We also improve the classical bound to $2^{O(n)}(\\log(2n))^{2n}\\operatorname{poly}(L)$: a rank-weighted variant of Dadush's Gaussian hyperplane descent, which needs no stable filtration, constructs subspaces along which the recursion branches only $O(\\log^2(2n))$ ways per dimension it removes, compared with $O(\\log^4(2n))$ for Reis and Rothvoss. The quantum speedup is thus quadratic up to $2^{O(n)}$ factors, and holds instance by instance. With high probability, the quantum gate count is at most $2^{O(n)}\\operatorname{poly}(L)$ times the square root of the time of the address-ordered depth-first classical reference run of the recursion, with our improved flatness routine and the same random setup. For bounded equation form $Ax=b$, $0\\leq x\\leq u$, with positive integer bounds $u_i$, a quantum algorithm uses at most $2^{O(n)}(\\prod_i\\log_2(u_i+1))^{1/2}\\operatorname{poly}(L)$ gates for feasibility and optimization, accelerating the algorithm of Dadush, Eisenbrand, and Rothvoss (Mathematical Programming, 2025).",
+    "date": "2026-11-30",
+    "source": "Semantic Scholar",
+    "source_detail": "integer programming branch and bound",
+    "url": "https://www.semanticscholar.org/paper/d830c66f2010627d2c95c0fba2c160908d91cae1",
+    "tags": [
+      "linear-programming"
+    ],
+    "type": "publication",
+    "doi": "",
+    "arxiv_id": "2611.41559",
+    "citation_count": 0,
+    "score": 30.0
+  },
+  {
     "id": "crossref-10.1080-01605682.2026.2756434",
     "title": "Sensitivity analysis and weight stability intervals for use with Compromise Programming",
     "authors": [
@@ -14503,6 +15155,30 @@
     "type": "publication",
     "doi": "10.1080/02331934.2026.2764449",
     "score": 30.0
+  },
+  {
+    "id": "s2-c83c75710576",
+    "title": "Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs",
+    "authors": [
+      "M. Fischetti"
+    ],
+    "abstract": "Given an infeasible Mixed-Integer Linear Program (MILP), we look for an infeasible subsystem of minimum cardinality. In the setting of the 2027 Land-Doig MIP Competition (MIPcc27), the elements that can be relaxed -- which we call atoms -- are the linear constraints, the variable bounds and the integrality requirements, each at unit cost. The problem has an implicit MILP hitting-set formulation: for every point violating a set of atoms, every infeasible subsystem must keep at least one of them. Our focus is on the lower bound on the minimum cardinality, which tells how far a given subsystem can be from a minimum one. A dominance argument removes all bound atoms of integer variables. The hitting-set MILP is solved by a branch-and-cut scheme using fractional separation followed by a cut-shortening step. We tested the method with Gurobi and SCIP on the 30 public instances of the competition with at most 1,000 atoms; lower and upper bounds match on about half of them. Exact certificates confirm both bounds for one run on 12 of the 16 instances where the lower bound valid in exact arithmetic also reaches the upper bound, and on one instance they show that a subsystem accepted by the checker is feasible in exact arithmetic. An ablation shows the effectiveness of fractional separation and cut shortening.",
+    "date": "2026-11-28",
+    "source": "Semantic Scholar",
+    "source_detail": "integer programming branch and bound",
+    "url": "https://www.semanticscholar.org/paper/c83c7571057612b306fd36dc0636a04edb0836dd",
+    "tags": [
+      "integer-programming"
+    ],
+    "type": "publication",
+    "doi": "",
+    "arxiv_id": "2611.39046",
+    "citation_count": 0,
+    "score": 25.0,
+    "mentions_solvers": [
+      "Gurobi",
+      "SCIP"
+    ]
   },
   {
     "id": "crossref-10.1007-s00291-026-00885-8",
@@ -305961,47 +306637,5 @@
     "doi": "10.48550/arXiv.2609.06570",
     "arxiv_id": "2609.06570v1",
     "score": 35.0
-  },
-  {
-    "id": "crossref-10.1007-s00291-026-00873-y",
-    "title": "Neighborhood-reduction local search for large-scale patient path scheduling in multi-department examinations",
-    "authors": [
-      "Wang, Y.",
-      "Zhang, H.",
-      "Wei, Z.",
-      "Wilbaut, C.",
-      "Hanafi, S."
-    ],
-    "abstract": "",
-    "date": "2026-09-05",
-    "source": "OR Spectrum",
-    "source_detail": "OR Spectrum",
-    "url": "https://doi.org/10.1007/s00291-026-00873-y",
-    "tags": [
-      "scheduling",
-      "healthcare-or"
-    ],
-    "type": "publication",
-    "doi": "10.1007/s00291-026-00873-y",
-    "score": 50.0
-  },
-  {
-    "id": "crossref-10.1007-s10479-026-07412-6",
-    "title": "Swiss-system chess tournaments and unfairness",
-    "authors": [
-      "Csató, L.",
-      "Krumer, A."
-    ],
-    "abstract": "Abstract\n                  The Swiss system is an increasingly popular competition format as it provides a favourable trade-off between the number of matches and ranking accuracy. However, there is no empirical study on the potential unfairness of Swiss-system chess tournaments if an odd number of rounds is played. To analyse this issue, our paper compares the number of points scored in the tournament between players who played one game more with the white pieces and players who played one game fewer with the white pieces. Using data from 28 highly prestigious competitions, we find that players with an extra white game score significantly more points. In particular, the advantage exceeds the value of a draw in the four Grand Swiss tournaments. A potential solution to this unfairness could be organising Swiss-system chess tournaments with an even number of rounds, and guaranteeing a balanced colour assignment for all players using a recently proposed pairing mechanism.",
-    "date": "2026-09-05",
-    "source": "Annals of Operations Research",
-    "source_detail": "Annals of Operations Research",
-    "url": "https://doi.org/10.1007/s10479-026-07412-6",
-    "tags": [
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.1007/s10479-026-07412-6",
-    "score": 40.0
   }
 ]
