@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:26:48.922399+00:00",
+  "publications": [
+    {
+      "id": "crossref-10.1287-mnsc.2025.02917",
+      "title": "Understanding Negative Risk-Return Trade-Offs",
+      "authors": [
+        "Yang, A."
+      ],
+      "abstract": "The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory parameter learner, generating state-dependent variance forecast errors and risk premia. When calibrated to survey-based measures of volatility expectations, the model generates regime-dependent risk-premium predictability that closely matches the data.\n                  This paper was accepted by Lukas Schmid, finance.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02917 .",
+      "date": "2026-12-07",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2025.02917",
+      "tags": [
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2025.02917",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.11068",
+      "title": "General model and batch scheduling approach for inter- and intraday scheduling of outpatient chemotherapy appointments",
+      "authors": [
+        "J. C. A. Faasse",
+        "J. T. van Essen",
+        "U. J. Corredoira",
+        "P. Veenstra",
+        "M. Mulder",
+        "S. F. Petit"
+      ],
+      "abstract": "Cancer care is facing major challenges, due to high expected increases in cancer incidence and personnel shortages. To maintain a high quality of care, automated scheduling procedures could improve resource utilization and reduce the scheduling workload. In this work, we focus on scheduling outpatient systemic therapy appointments (including chemotherapy) and provide a general model that includes all steps of blood collection, blood analysis, consultation, drug preparation, and infusion, while allowing for heterogeneous patient pathways and multiple treatment cycles per patient. The scheduling problem is formulated as a deterministic Mixed-Integer Linear Program for inter- and intraday multi-appointment scheduling and resource assignments, which is solved using a commercial solver. A batch scheduling approach is developed to study the effect of the number of patients that is scheduled simultaneously, reflecting different options for integration in clinical workflows. A case study is performed based on the systemic therapy outpatient clinic of a Dutch Academic Medical Center. Results from computational experiments indicate that good schedules can be obtained with respect to all included objectives on efficiency, patients' time spent in the hospital and staff workload, and that scheduling larger batches of patients simultaneously leads to schedules of higher quality.",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.11068v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "scheduling",
+        "healthcare-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.11068",
+      "arxiv_id": "2612.11068v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.11039",
+      "title": "Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling",
+      "authors": [
+        "Haijun Zou",
+        "Ruisong Zhou",
+        "Zaiwen Wen"
+      ],
+      "abstract": "Neural constructive methods have shown considerable promise for solving the flexible job-shop scheduling problem, yet they still frequently produce suboptimal schedules, and the origins of such constructive suboptimality remain underexplored. By analyzing the construction process through a potential function, we find that a trained model preserves future optimal reachability at most steps, whereas only a small number require correction. Motivated by this observation, we propose LoCo, a local correction framework that draws global solution-quality information from potential values to provide local guidance for training and generation, thereby mitigating constructive suboptimality in existing neural schedulers. By formulating a local correction training objective induced by potential values, LoCo fine-tunes the trained model with process-level supervision signals to rectify its own suboptimal decisions. During generation, LoCo additionally couples a verifier with a complementary refiner for selective correction of decisions proposed by the fine-tuned model that may impair solution quality. Experiments show that LoCo consistently improves different state-of-the-art neural constructive backbones across various evaluation scenarios.",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.11039v1",
+      "tags": [
+        "math.OC",
+        "scheduling",
+        "stochastic",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.11039",
+      "arxiv_id": "2612.11039v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.10713",
+      "title": "Iterative Decision-Based Scenario Reduction for Large-Scale Two-Stage Stochastic Programs",
+      "authors": [
+        "Qingyang Wang",
+        "Lixin Tang",
+        "Stefan Minner"
+      ],
+      "abstract": "Two-stage stochastic programs often require many scenarios to capture uncertainty, which can make the extensive form computationally intractable. Scenario reduction improves tractability by selecting a small representative subset of scenarios with adjusted probabilities and solving the reduced problem as a surrogate. We propose an iterative decision-based scenario reduction algorithm. Instead of a fixed pool of first-stage solutions, it maintains a compact elite set of such solutions that is refined together with the representative subset. In each iteration, the algorithm solves the reduced problem, evaluates the resulting candidate solutions over the full scenario set, and admits to the elite set those that are near optimal and mutually distinct. The recourse costs at the elite solutions define a scenario distance, which yields a computable upper bound on the evaluation error of the reduced problem over the elite set, and representative scenarios are exchanged only if this bound decreases. A sequential screening strategy discards low-quality candidates on a small scenario sample before full evaluation. The algorithm uses a fixed number of representatives or chooses it given an accuracy target and a prescribed maximum. Experiments on facility location, production routing, and multicommodity network design problems with 500 scenarios show that it attains the lowest or tied-lowest cost on the full scenario set among established distribution-based and optimization-based methods in 12 of 15 configurations and is within 0.4% of the best method otherwise, while selecting the scenarios 3.5 to 38 times faster than the optimization-based method. With 1,000 to 5,000 scenarios, it attains the lowest or tied-lowest cost in all nine configurations, and its selection time increases by less than 40% from 500 to 5,000 scenarios, whereas that of the optimization-based method grows up to sixfold.",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.10713v1",
+      "tags": [
+        "math.OC",
+        "network-optimization",
+        "stochastic",
+        "facility-location"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.10713",
+      "arxiv_id": "2612.10713v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.11681",
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "abstract": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation with a graph encoder-decoder model, enabling the generation of target-aware and neighboring-context adaptive backdoor triggers across variable-sized graph structures. To further improve attack stealthiness and robustness, we design a gradient-based adaptive mask generator that selects the most attack-effective features while preserving local neighborhood similarity. Comprehensive experiments spanning eleven benchmark datasets, three victim GNN models and multiple defense pipelines demonstrate that BadGNN delivers state-of-the-art performance across diverse settings.",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.11681v1",
+      "tags": [
+        "cs.LG",
+        "stochastic",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.11681",
+      "arxiv_id": "2612.11681v1",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2024.07984",
+      "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+      "authors": [
+        "Lane, J.",
+        "Boussioux, L.",
+        "Ayoubi, C.",
+        "Chen, Y.",
+        "Lin, C.",
+        "Spens, R.",
+        "Wagh, P.",
+        "Wang, P."
+      ],
+      "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment.\n                  This paper was accepted by Anindya Ghose, information systems.\n                  Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .",
+      "date": "2026-12-07",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2024.07984",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2024.07984",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2024.06088",
+      "title": "Capturing Firm Economic Events",
+      "authors": [
+        "Bochkay, K.",
+        "Chychyla, R.",
+        "Joffre, A.",
+        "Krupa, J."
+      ],
+      "abstract": "A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them.\n                  This paper was accepted by Eric So, accounting.\n                  Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program.\n                  Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .",
+      "date": "2026-12-07",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2024.06088",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2024.06088",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1287-trsc.2025.0497",
+      "title": "Equilibrium-Constrained Estimation of Recursive Logit Path Choice Models",
+      "authors": [
+        "Tran, H.",
+        "Mai, T.",
+        "Ha, M."
+      ],
+      "abstract": "The recursive logit (RL) path choice model provides a flexible framework for modeling sequential decision making in transportation and choice networks, with important applications in route choice analysis, multiple discrete choice problems, and activity-based travel demand modeling. Despite its versatility, estimation of the RL model typically relies on nested fixed-point (NFXP) algorithms that are computationally expensive and prone to numerical instability. We propose a new approach that reformulates the maximum likelihood estimation problem as an optimization problem with equilibrium constraints, where both the structural parameters and the value functions are treated as decision variables. We further show that this formulation can be equivalently transformed into a conic optimization problem with exponential cones, enabling efficient solution using modern conic solvers such as MOSEK. Experiments on synthetic and real-world data sets demonstrate that our convex reformulation achieves accuracy comparable to traditional methods while offering significant improvements in computational stability and efficiency, thereby providing a practical and scalable alternative for RL model estimation.\n                  Funding: This work was supported by Quỹ Đổi mới sáng tạo Vingroup (Vingroup Innovation Foundation (VINIF) [Grant VINIF.2024.DA072].\n                  Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0497 .",
+      "date": "2026-12-07",
+      "source": "Transportation Science",
+      "source_detail": "Transportation Science",
+      "url": "https://doi.org/10.1287/trsc.2025.0497",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/trsc.2025.0497",
+      "score": 50.0,
+      "mentions_solvers": [
+        "MOSEK"
+      ]
+    },
+    {
+      "id": "arxiv-2612.11373",
+      "title": "Directional Rank Conditions and Multiplier-Independent Second-Order Optimality in Nonlinear Programming",
+      "authors": [
+        "Roberto Andreani",
+        "Gabriel Haeser",
+        "Mariana da Rosa",
+        "Thiago P. Silveira"
+      ],
+      "abstract": "Second-order necessary optimality conditions describe the curvature of the Lagrangian along critical directions, but neither their strong nor their weak form is guaranteed under the Mangasarian-Fromovitz constraint qualification. We prove that, under the constrained constant rank of the subspace component condition, any locally equivalent reduction satisfying the Mangasarian-Fromovitz condition preserves the critical cone, the critical subspace, and, through suitable multiplier correspondences, the Lagrangian quadratic forms on the linearized cone. Consequently, the strong second-order necessary condition transfers in both directions, for some and for every multiplier. Combined with a rank-plus-one assumption, this yields the weak second-order necessary condition for some multiplier at local minimizers, extending the known result under the Mangasarian-Fromovitz condition. Under the same constrained condition, we prove that the strong second-order necessary condition holds for every multiplier at a local minimizer whenever at most one active inequality outside the subspace component is tangent to each nonzero critical direction; this bound is sharp. We introduce a strong variant of the constrained condition, strictly weaker than the strong constant rank of the subspace component condition. It implies the Reformulated-McCormick condition, yielding the strong second-order necessary condition for every multiplier at local minimizers and multiplier invariance of the Lagrangian quadratic form along critical directions at any Karush-Kuhn-Tucker point. Finally, every feasible accumulation point of a second-order safeguarded augmented Lagrangian method at which the new condition holds satisfies the Karush-Kuhn-Tucker conditions and the weak second-order necessary condition for every Lagrange multiplier.",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.11373v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.11373",
+      "arxiv_id": "2612.11373v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.11297",
+      "title": "A supervised learning filter for column selection in column generation-and-enumeration algorithm",
+      "authors": [
+        "Sabrina Akniou",
+        "Zsuzsanna R{ó}ka",
+        "Nicolas Jozefowiez",
+        "Pierre Laroche",
+        "Anass Nagih"
+      ],
+      "abstract": "In set partitioning formulations where columns are sequences, column generation followed by enumeration produces candidate column sets that can reach several tens of millions of elements, of which only a few belong to an optimal solution. We propose XGBEnum, a supervised filter based on boosted decision trees. It ranks each enumerated column based on its attributes and its overlap with the linear and integer solutions of the restricted master problem, then retains only a fixed fraction of the columns before solving the final integer linear program. The learning takes into account the strong class imbalance through a weighted loss function, subsampling, and cross-validation grouped by instance. On instances of the vehicle routing problem with time windows, retaining 15% of the columns, XGBEnum achieves the optimal value on 93.55% of test instances, compared to 77.63% for ranking by reduced cost, with a maximum optimality gap of 0.84% instead of 3.31%. The total solver time is 1.56 times lower than with this ranking. To identify the source of this gain, we analyze the importance of the features, and find that the reduced cost and the two overlap features alone account for more than half of the total gain of the model. A parameter-free rule, derived from this analysis, achieves 89.25%. Most of the gain comes from overlap with the restricted master problem solutions, but learning provides a gain and eliminates large gaps. Without problem-specific features, the filter still achieves 90.97%, suggesting that it can be transposed to other set partitioning problems.",
+      "date": "2026-12-07",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.11297v1",
+      "tags": [
+        "cs.LG",
+        "vehicle-routing",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.11297",
+      "arxiv_id": "2612.11297v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:41:08.370325+00:00",
+  "generated_at": "2026-12-08T19:26:48.359634+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -264,7 +264,7 @@
       ],
       "pypi_package": "highspy",
       "github_repo": "ERGO-Code/HiGHS",
-      "github_stars": 1975,
+      "github_stars": 1977,
       "description": "High-performance open-source solver for LP, MIP, and QP. Fastest open-source LP solver. Actively developed with frequent releases. Interior point method (HiPO) added in 2026.",
       "when_to_use": [
         "Need a free solver with no licensing restrictions",
@@ -345,13 +345,13 @@
         }
       ],
       "recent_changes": "Patch release v1.16.1 fixes:\r\n\r\n## Code changes\r\n\r\n- MIP presolve and solver bugs that could give a wrong \"infeasible\" or a suboptimal \"optimal\" result ([PR #3819](https://github.com/ERGO-Code/HiGHS/p",
-      "github_open_issues": 173,
+      "github_open_issues": 167,
       "github_recent_prs": [
+        "Respect presolve_rule_off for MIP dominated-columns pass",
+        "Fix hardcoded version information for HConfig in bazel ",
+        "Fix 3635",
         "Improvements to HiPO memory management",
-        "Update index.md",
-        "Remove flaky test",
-        "Fix 3629",
-        "Fix 3885"
+        "Update index.md"
       ],
       "pypi_monthly_downloads": -93
     },
@@ -382,7 +382,7 @@
       ],
       "pypi_package": "PySCIPOpt",
       "github_repo": "scipopt/scip",
-      "github_stars": 689,
+      "github_stars": 690,
       "description": "Non-commercial solver for MIP, MINLP, and Constraint Integer Programming. Part of the SCIP Optimization Suite (includes SoPlex LP solver, ZIMPL modeling language, GCG decomposition framework). Strong on MINLP. Extensible via plugins.",
       "when_to_use": [
         "MINLP or nonlinear integer programming",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14517,
+      "github_stars": 14525,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 148,
+      "github_open_issues": 143,
       "github_recent_prs": [
-        "[cp-sat] Fix int_mod LS violation when target equals modulo and expr % modulo == 0",
-        "routing: rework java wrapper",
-        "routing: improve python wrapper",
-        "[cp-sat] Require identical start+size==end for fixed_size in SchedulingConstraintHelper",
-        "[cp-sat] Round continuous variable bounds outward in ConvertVariableToCpVariable"
+        "cmake: bump highs to v1.16.1",
+        "[cp-sat] Close job shops at the scheduling relaxation lower bound",
+        "[flatzinc] Support negative index bases in ortools_inverse",
+        "[cp-sat] Batch tasks with the same eligible predecessors in the NoOverlap precedence sweeps",
+        "[cp-sat] Prevent int64 overflow in CumulativeDualFeasibleEnergyConstraint"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -666,13 +666,13 @@
         }
       ],
       "recent_changes": "## What's Changed\r\n* Fix compiler warnings by @svigerske in https://github.com/coin-or/Cbc/pull/503\r\n* Fix SOS2 branching by @svigerske in https://github.com/coin-or/Cbc/pull/504\r\n* Fix clang warnings",
-      "github_open_issues": 59,
+      "github_open_issues": 61,
       "github_recent_prs": [
+        "List ThirdParty-Papilo as an optional dependency in config.yml",
+        "Detect PaPILO in configure and offer -preprocess papilo with it",
         "Stronger knapsack derived cuts",
         "Fix legacy node selection and dive scheduling",
-        "Fix threaded RINS/VND scheduling and enable noimprove by default",
-        "Fix Cbc_savedSolutionObj returning negated cost when maximizing",
-        "Preserve original LP duals in default continuous solves"
+        "Fix threaded RINS/VND scheduling and enable noimprove by default"
       ]
     },
     {
@@ -1131,14 +1131,14 @@
         "python"
       ],
       "recent_changes": "This patch release moves the sparsediffpy requirement to >= 0.10.0, < 0.11.0. With the old pin, DNLP (solve(nlp=True)) used sparsediffpy releases whose Hessian computation is O(n²) (#3683). It also ba",
-      "github_stars": 6421,
-      "github_open_issues": 177,
+      "github_stars": 6423,
+      "github_open_issues": 183,
       "github_recent_prs": [
-        "Start building wheels for python 3.15",
-        "Fix DQCP zero-bound recursion and stale values",
-        "Add IRR DQCP atom",
-        "Explain how to diagnose unknown DQCP curvature",
-        "Canonical parameter API: Parameter maps [2/5]"
+        "atoms: give cummax a gradient of the right shape",
+        "Support separable convex quadratic objectives in PDLP",
+        "Recover dual variables for continuous CBC solves",
+        "Fix Dcp2Cone subexpression cache collisions in GeoMean, perspective, and SuppFuncAtom",
+        "Expose the Clarabel solution through CuClarabel extra_stats"
       ],
       "pypi_monthly_downloads": -25
     },
@@ -1319,14 +1319,14 @@
         "metaheuristic"
       ],
       "recent_changes": "This release is jam-packed with performance improvements, bug fixes, and we've also brought a feature or two. Our quickstarts have been fully converted to use the new service module, and we have also ",
-      "github_stars": 1893,
-      "github_open_issues": 125,
+      "github_stars": 1895,
+      "github_open_issues": 124,
       "github_recent_prs": [
+        "fix(maps): request each location only once from the map service",
+        "docs: [docs-drift] csperf",
+        "docs: remove the cumulative demand shadow variable from vehicle routing",
         "fix: fail fast on a fixed loop in the single directional parent graph",
-        "chore: solver service - compute settings with pod pool support",
-        "fix: keep a completed run from being marked active again (#2730)",
-        "deps: bump the patch group with 3 updates",
-        "deps: bump the patch group with 3 updates"
+        "chore: solver service - compute settings with pod pool support"
       ]
     },
     {
@@ -1384,14 +1384,14 @@
         "algebraic"
       ],
       "recent_changes": "## Highlights of the 6.11 release series\r\n\r\n- Add support for Python 3.15\r\n- Updates to support new solver versions including XPRESS 10.0,\r\n  Gurobi 14.0, and HiGHS 1.16\r\n- Significant improvement in ",
-      "github_stars": 2579,
-      "github_open_issues": 382,
+      "github_stars": 2580,
+      "github_open_issues": 385,
       "github_recent_prs": [
+        "ParmEst: Add error for singular FIM",
+        "Make implicit index sets from dict / dict views ordered",
+        "ParmEst: Separate and solve experiments for objective_at_theta",
         "[Dependent on PR #3996] Parmest: Fix bug in regularized objective calculation",
-        "Add decision rule and worst-case parameter realization to PyROS results",
-        "HiGHS (testing): tracking changes in HiGHS log output",
-        "Amend PyROS solver termination conditions",
-        "Support `Reference()` on untransformed `DerivativeVar` and `Integral` components"
+        "Add decision rule and worst-case parameter realization to PyROS results"
       ],
       "pypi_monthly_downloads": -36
     },
