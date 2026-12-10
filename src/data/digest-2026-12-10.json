@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:57:37.294231+00:00",
+  "publications": [
+    {
+      "id": "arxiv-2612.14527",
+      "title": "No room at the parcel locker? Multi-period vehicle routing with stochastic pickup times",
+      "authors": [
+        "Ze Zhou",
+        "Balazs Kulcsar"
+      ],
+      "abstract": "Parcel lockers consolidate last-mile deliveries, but a compartment remains occupied until the customer collects the parcel, and the collection time is uncertain. Deposits made on one day may therefore restrict the capacity available on later days. We study the multi-period vehicle routing problem with lockers and stochastic pickup times, in which customers on a prescribed delivery day are either served at home or assigned to eligible lockers. Routes and assignments are determined before pickup times are observed, and a joint chance constraint bounds the probability of locker overflow over an extended horizon. Under unit parcel demands and independent, identically distributed dwell times, we prove that each locker's reliability depends only on its daily deposit counts and that joint reliability factorises across lockers. A finite dynamic program evaluates the resulting occupancy probabilities exactly, and a logarithmic transformation turns the joint chance constraint into a single linear risk-budget constraint over precomputed deposit trajectories. This yields a compact mixed-integer formulation of the true chance-constrained problem and an equivalent route-based reformulation whose columns specify a vehicle tour together with its complete daily locker deposits; both are strengthened by an assignment-level convex hull. The exact solution approach combines column generation with a deterministic resource-constrained pricing problem, reduced-cost column completion, and integer optimisation with exact reliability certification. On 40 instances with 40--60 customers and four or six lockers, the route-based method certifies optimality for all instances within a 3,600-second limit, compared with 17 for the compact formulation solved by a commercial solver, and reduces the aggregate capped computing time by 89.4\\%, at the price of higher memory use.",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.14527v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "vehicle-routing",
+        "stochastic",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.14527",
+      "arxiv_id": "2612.14527v1",
+      "score": 60.0
+    },
+    {
+      "id": "crossref-10.1007-s00291-026-00871-0",
+      "title": "The vehicle routing problem with drones and time windows: minimizing route duration",
+      "authors": [
+        "Schmidt, J."
+      ],
+      "abstract": "Abstract\n                  \n                    The vehicle routing problem with drones and time windows (VRP-DTW) is a generalization of the vehicle routing problem with drones, in which each customer is associated with a predefined time window that specifies the delivery time for the customer’s shipment. Most literature on the VRP-DTW considers the minimization of the total routing cost as objective function, which is the standard objective for vehicle routing problems. However, the presence of time windows gives rise to the analysis of alternative objective functions, such as minimizing the completion time or route duration. We present a branch-price-and-cut algorithm to solve the VRP-DTW with the objective to minimize the sum of route durations over all routes. The column-generation pricing problem is modeled as a shortest path problem with resource constraints (SPPRC) that can handle the implications of non-robust cuts and branching decisions. The SPPRC is solved using an effective dynamic programming labeling algorithm on an artificial network. Non-robust capacity cuts and dynamic\n                    ng\n                    -neighborhood extensions are used to strengthen the linear relaxation. In a computational study, we investigate the algorithmic components and show that the proposed algorithm can solve instances with up to 30 customers to proven optimality within two hours of computation time. The remaining gap between primal and dual bound over all considered instances is less than 0.5 on average. We also present managerial insights that analyze the impact of combined truck-and-drone routing compared to classical truck routing, and show that minimizing the route duration leads to considerable time savings compared to minimizing the completion time.",
+      "date": "2026-12-10",
+      "source": "OR Spectrum",
+      "source_detail": "OR Spectrum",
+      "url": "https://doi.org/10.1007/s00291-026-00871-0",
+      "tags": [
+        "network-optimization",
+        "vehicle-routing"
+      ],
+      "type": "publication",
+      "doi": "10.1007/s00291-026-00871-0",
+      "score": 60.0
+    },
+    {
+      "id": "crossref-10.1287-opre.2025.2572",
+      "title": "A Finite Time Analysis of Quantile Temporal Difference Algorithm for Distributional Reinforcement Learning",
+      "authors": [
+        "Wang, L."
+      ],
+      "abstract": "Quantile temporal difference (QTD) learning estimates return quantiles under a fixed policy, providing a distributional view of performance. We present a finite-time analysis of QTD covering both synchronous sampling from a generative model and asynchronous sampling along a single Markovian trajectory. We formulate QTD as a nonlinear stochastic approximation to a quantile Bellman equation. Under an interior growth condition on the return cumulative distribution functions, we show that the synchronous population update is a strict descent direction for the supremum-norm error whenever this error exceeds an explicit threshold. For asynchronous updates along a single trajectory, we derive an expected Lyapunov drift bound under geometric mixing. By controlling excursions outside the return support, we bound the expected squared \\(\\ell_\\infty\\) error of the unprojected last iterate and translate this bound into a distributional guarantee. For a fixed model, when the interior CDF growth rate is uniformly bounded away from zero, \\(\\widetilde O(\\epsilon^{-2})\\) transitions suffice in either setting to achieve an expected maximum \\(1\\)-Wasserstein distance of at most \\(\\epsilon\\) across states.",
+      "date": "2026-12-10",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2025.2572",
+      "tags": [
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2025.2572",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-opre.2024.1065",
+      "title": "Robustness of Online Inventory Balancing to Inventory Shocks",
+      "authors": [
+        "Feng, Y.",
+        "Niazadeh, R.",
+        "Saberi, A."
+      ],
+      "abstract": "In classic adversarial online resource allocation problems, such as matching, AdWords, or assortment planning, customers (demand) arrive online, while products (supply) are given offline with a fixed initial inventory. To ensure acceptable revenue guarantees given the uncertainty in future customer arrivals, the decision maker must balance consumption across different products. Motivated by this, the famous policy—inventory balancing (IB) is introduced and studied in the literature and has proved to be optimal or near-optimal competitive in almost all classic settings. However, an important feature that these classic models do not capture are various forms of possible \\emph{inventory shocks} on the supply side, which plays an important role in several real-world applications of online assortment and could significantly impact the revenue performance of the IB algorithm. Motivated by this paradigm, we introduce and study a new variant of online assortment planning with inventory shocks. Our model considers both adversarial exogenous shocks (where supply increases over time in unpredictable fashion) and allocation-coupled endogenous shocks (where an inventory reduction is triggered by the algorithms and is re-adjusted after a usage duration)—combination of which can cause non-monotonic inventory fluctuations. As our main result, we show the robustness of the inventory balancing strategy against inventory shocks and such fluctuations by designing a new family of optimal competitive IB-type algorithms, called Batched Inventory Balancing (BIB). We develop a novel randomized primal-dual method to bound the competitive ratio of our BIB algorithm against any feasible policy. We show that with the proper choice of a certain parameter, this competitive ratio is asymptotically optimal and converges to (1-1/e) as the initial inventories converge to infinity—in contrast to the original IB which no longer achieves the optimal competitive ratio in this new model. Moreover, we characterize BIB’s competitive ratio in its general form (parametric by the penalty function it uses) and show that it matches exactly the competitive ratio of IB in the special case without shocks. To this end, we use a refined analysis that reduces the dual construction to a combinatorial problem called the “interval assignment problem.” Our solution to this problem is algorithmic and might be of independent interest.",
+      "date": "2026-12-10",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2024.1065",
+      "tags": [
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2024.1065",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1007-s10479-026-07458-6",
+      "title": "Efficient nurse rostering via feasibility restoration and lexicographic optimization",
+      "authors": [
+        "Kim, J.",
+        "Kim, H.",
+        "Lim, S.",
+        "Kim, B."
+      ],
+      "abstract": "",
+      "date": "2026-12-10",
+      "source": "Annals of Operations Research",
+      "source_detail": "Annals of Operations Research",
+      "url": "https://doi.org/10.1007/s10479-026-07458-6",
+      "tags": [
+        "scheduling",
+        "healthcare-or",
+        "multi-objective"
+      ],
+      "type": "publication",
+      "doi": "10.1007/s10479-026-07458-6",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.15305",
+      "title": "A GPU-Mirror-Prox Solver for Continuous Network Routing and Design",
+      "authors": [
+        "Ngan Ha Duong",
+        "George Iosifidis",
+        "Ruth Misener",
+        "Georgios Paschos",
+        "Neil Yorke-Smith"
+      ],
+      "abstract": "Motivated by the success of GPU-based first-order solvers such as cuPDLPx, we revisit the problem of multi-commodity routing and network design (MCND) which arises in transportation and communication systems, among many other domains. We study the generalized continuous version of MCND with a path-based formulation, convex costs and resource constraints, where modelling flexibility comes with poor scaling in the number of paths. We propose a context-specific GPU Mirror-Prox solver (GPU-MP) adapted to the geometry of routing and resource decisions; and we enhance it with restarts, fast initialization and congestion-based steps to improve its performance. The mirror map, data layout and CUDA kernels are co-designed so that all operations remain closed-form and GPU-parallelizable. GPU-MP benefits from Mirror-Prox's $\\mathcal{O}(1/T)$ minimax convergence and logarithmic dependency on paths. It outperforms industry-grade solvers: experiments on a middle-mile logistics problem show that GPU-MP remains memory-feasible on large instances where Gurobi and cuPDLPx run out of memory, outperforms them in medium instances, and is comparable in smaller ones. Our approach represents the first design and implementation of a GPU realisation of Mirror-Prox for such MCND problems, highlighting the benefits of tailored GPU-FOMs.",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.15305v1",
+      "tags": [
+        "math.OC",
+        "network-optimization",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.15305",
+      "arxiv_id": "2612.15305v1",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Gurobi"
+      ]
+    },
+    {
+      "id": "arxiv-2612.14888",
+      "title": "A Continuous Reformulation for MBNLPs Satisfying Constraint Qualifications",
+      "authors": [
+        "Andreas Horländer",
+        "Martin Schmidt",
+        "Johannes Thürauf"
+      ],
+      "abstract": "We study general mixed-binary nonlinear optimization problems (MBNLPs) and present a continuous reformulation of this class of problems. Our main contribution is to show that the reformulation (under mild assumptions) satisfies standard constraint qualifications such as the Abadie constraint qualification, the Mangasarian-Fromovitz constraint qualification, and the linear independence constraint qualification. To the best of our knowledge, this observation has not yet been reported in the literature. As a by-product, we obtain Karush-Kuhn-Tucker conditions for the original MBNLP. Finally, we perform a numerical study on benchmark instances from the MINLPLib, in which we evaluate solving the continuous reformulation with a nonlinear optimization solver in terms of solution times and solution quality, and compare it to solving the original problem with a state-of-the-art MINLP solver.",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.14888v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.14888",
+      "arxiv_id": "2612.14888v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.14838",
+      "title": "Adaptive Hyper-parameter Transfer for Adaptive Step Sizes",
+      "authors": [
+        "Davide Pucci",
+        "Leonardo Galli",
+        "Matteo Lapucci",
+        "Holger Rauhut"
+      ],
+      "abstract": "To cope with the costs of tuning hyper-parameters to train increasingly large neural networks, \\textit{hyper-parameter transfer} suggests to perform the exhaustive search on a smaller, surrogate network and applying the best-performing hyper-parameters to train the large, target model. While the existing literature has been focusing on achieving zero-shot hyper-parameter transfer for a learning rate that is constant throughout training, in this paper we focus on the ambitious goal of transferring a whole sequence of adaptive step sizes from the training of the small network to that of the target one. We tackle this challenge by first studying the behavior of the step sizes yielded by monotone and nonmonotone line searches when training neural networks with different widths/depths. In general, we find out that there does not exist a fixed transfer parameter that allows to re-align their dynamics, least of all the value 1 (i.e., the zero-shot transfer parameter). We thus develop an adaptive transfer method that performs a line search on the small network, scales the resulting step size by an adaptive transfer parameter, and employs this value directly as an adaptive learning rate on the target network. By introducing an adaptive transfer parameter defined as the ratio of the gradient norms of the two loss functions, we establish the same convergence guarantees as classical gradient descent on smooth nonconvex functions without performing a line search on the target model. We test the proposed adaptive transfer algorithm against state-of-the-art stochastic line searches applied directly on the target model and show that the former is very competitive with the latter, especially in terms of per-epoch runtime.",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.14838v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.14838",
+      "arxiv_id": "2612.14838v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.14832",
+      "title": "A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems",
+      "authors": [
+        "Silvia Alonzo"
+      ],
+      "abstract": "Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation remains: a plausible, executable output does not guarantee that the mathematical model represents the original problem. We design and evaluate a hybrid LLM-expert pipeline that treats human time as a quantity to be minimized at a given level of accuracy, rather than as an implicit variable. The framework organizes the process into five stages (text enrichment, modeling and review, code generation with self-repair, independent programmatic validation, and learning through dual memory) and governs the transfer of control to the expert through explicit handoff rules derived from error taxonomies in the literature. Accuracy, human time, efficiency, stage-specific handoff rate and correction cost make the trade-off measurable. The evaluation uses twenty original IP and MILP problems with certified optimum, spanning ten domains and two difficulty levels, and compares the expert alone, three autonomous LLMs from different capability and cost tiers, and the three corresponding hybrid pipelines; a paired ablation isolates the effect of reusing accumulated corrections, and a real planning case addresses transferability. The contribution is an explicit allocation of tasks between model and expert: automation handles the repetitive and verifiable part of formulation, while the expert addresses the points where domain judgment is decisive.",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.14832v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.14832",
+      "arxiv_id": "2612.14832v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.14593",
+      "title": "Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs",
+      "authors": [
+        "Haoshuo Fu",
+        "Masood S. Mortazavi"
+      ],
+      "abstract": "Beginning with Volker Strassen's discovery, which reduced the rank for $2 \\times 2 \\times 2$ matrix multiplication from $8$ to $7$, a variety of schemes have been developed and used to discover rank reductions -- some direct and some dependent on earlier reductions. The problem poses challenges related to the large exploration space and the plethora of symmetries involved. In the present work, we first review and advance a scheme for finding reductions by random walks on (term-rewriting) ``flip graphs''. Next, inspired by reinforcement learning ideas, we develop a model for inferring more effective tours of flip graphs. We train a decision transformer using successful and efficient random-walk sequences that reduce the $2 \\times 2 \\times 2$ multiplication rank from $8$ to $7$. We use the trained decision transformer to infer rank reductions in other small-format matrix multiplications such as $2 \\times 3 \\times 3$, $2 \\times 3 \\times 4$, and $3 \\times 3 \\times 3$. This transition proves that our model has generalization capabilities, and that our scheme can be an effective method for rank reduction in a range of formats. Furthermore, our model significantly decreases the number of steps required to arrive at reduced ranks.",
+      "date": "2026-12-09",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.14593v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.14593",
+      "arxiv_id": "2612.14593v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}

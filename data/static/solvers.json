@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:16:20.157964+00:00",
+  "generated_at": "2026-12-10T23:57:36.890854+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -345,13 +345,13 @@
         }
       ],
       "recent_changes": "Patch release v1.16.1 fixes:\r\n\r\n## Code changes\r\n\r\n- MIP presolve and solver bugs that could give a wrong \"infeasible\" or a suboptimal \"optimal\" result ([PR #3819](https://github.com/ERGO-Code/HiGHS/p",
-      "github_open_issues": 168,
+      "github_open_issues": 165,
       "github_recent_prs": [
-        "Improvements to HiPO factorisation",
-        "Now able to solve unconstrained MIPs directly",
-        "Respect presolve_rule_off for MIP dominated-columns pass",
-        "Fix hardcoded version information for HConfig in bazel ",
-        "Fix 3635"
+        "Stop strengthening a cover when the step is zero",
+        "Add Metal to HiPDLP (revised version of #3923)",
+        "Metal HiPDLP: graded-unroll SpMV kernels, fused Halpern blend (on top of #3923)",
+        "Add metal",
+        "Skip the 32-bit x86 SSE2 flags for Emscripten"
       ],
       "pypi_monthly_downloads": -93
     },
@@ -458,7 +458,7 @@
         }
       ],
       "recent_changes": "Features\r\n--------\r\n\r\n- added command line option `-t` to specify the number of threads, which triggers concurrent solving via `SCIPsolveConcurrent()`\r\n\r\nPerformance improvements\r\n--------------------",
-      "github_open_issues": 95,
+      "github_open_issues": 88,
       "github_recent_prs": [
         "messagePrintInfo passes file output to the dialog callback instead of the info callback",
         "Fix copy-paste errors in error messages and documentation",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14528,
+      "github_stars": 14535,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 140,
+      "github_open_issues": 137,
       "github_recent_prs": [
+        "Precompute decomposed product variables in AppendNoOverlap2dRelaxation",
+        "routing: add unit tests verifying FillDimensionValuesFromDimension and FillPrePostVisitValues do not copy evaluators",
         "[cp-sat] Enforce non-negative interval size in CopyInterval when enforcement is dropped",
         "[cp-sat] Fix NoOverlap2D energy cut generator clearing rectangles per rectangle",
-        "[cp-sat] Fix the at-most-one reason of an enforced PB constraint",
-        "cmake: bump highs to v1.16.1",
-        "[cp-sat] Close job shops at the scheduling relaxation lower bound"
+        "[cp-sat] Fix the at-most-one reason of an enforced PB constraint"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -666,13 +666,13 @@
         }
       ],
       "recent_changes": "## What's Changed\r\n* Fix compiler warnings by @svigerske in https://github.com/coin-or/Cbc/pull/503\r\n* Fix SOS2 branching by @svigerske in https://github.com/coin-or/Cbc/pull/504\r\n* Fix clang warnings",
-      "github_open_issues": 68,
+      "github_open_issues": 55,
       "github_recent_prs": [
-        "CSV statistics: write the whole result, and the root objectives' sign (#833, 2.10)",
-        "-debugCuts: no checks in heuristics' sub-models (#846)",
-        "CSV statistics: add the final bound, fix the root objectives' sign (#833)",
-        "Cast the parameter index in CbcParameters::operator[] (#672)",
-        "Link GLPK when CoinUtils has it, and fix the GMPL file names (#604)"
+        "Branch when a near-integral node point is infeasible once rounded",
+        "Bound propagation: keep huge bounds infinite, loosen continuous bounds",
+        "Rebuild integer objects after preprocessing again (semi-continuous models)",
+        "Switch off the mini branch and bound when there are lazy constraints",
+        "cbc: apply -moreSpecial to the root LP (#381)"
       ]
     },
     {
@@ -1132,13 +1132,13 @@
       ],
       "recent_changes": "This patch release moves the sparsediffpy requirement to >= 0.10.0, < 0.11.0. With the old pin, DNLP (solve(nlp=True)) used sparsediffpy releases whose Hessian computation is O(n²) (#3683). It also ba",
       "github_stars": 6426,
-      "github_open_issues": 185,
+      "github_open_issues": 183,
       "github_recent_prs": [
+        "Use public SparseDiffPy bindings for the diff-engine backend",
+        "fix: preserve elementwise tangent shapes in linearize",
+        "Pass explicit cone types to COPT loadCone and loadExpCone",
         "Add QICS conic solver interface (LP, SOCP, SDP)",
-        "DOC: explain variable offsets returned by InverseData",
-        "atoms: give cummax a gradient of the right shape",
-        "Support separable convex quadratic objectives in PDLP",
-        "Recover dual variables for continuous CBC solves"
+        "DOC: explain variable offsets returned by InverseData"
       ],
       "pypi_monthly_downloads": -25
     },
@@ -1319,14 +1319,14 @@
         "metaheuristic"
       ],
       "recent_changes": "This release is jam-packed with performance improvements, bug fixes, and we've also brought a feature or two. Our quickstarts have been fully converted to use the new service module, and we have also ",
-      "github_stars": 1897,
-      "github_open_issues": 125,
+      "github_stars": 1898,
+      "github_open_issues": 122,
       "github_recent_prs": [
-        "perf(collectors): memorize the item count of a consecutive sequence",
-        "chore: enforce ordering of build items that add files to model descri…",
-        "perf(neighborhoods): fix a small regression in ListSwap and PillarChange",
-        "feat: allow disabling value range check in ConstraintVerifier",
-        "fix(maps): request each location only once from the map service"
+        "docs: [docs-drift] chore/maps-preview-api",
+        "chore: solver service added SOLVING_CANCELED to SolvingStatus enum",
+        "feat(service-json): add x-nonNegativeDuration and x-positiveDuration schema extensions",
+        "feat(maps): send the organization id with every maps-service call",
+        "perf(collectors): memorize the item count of a consecutive sequence"
       ]
     },
     {
@@ -1385,13 +1385,13 @@
       ],
       "recent_changes": "## Highlights of the 6.11 release series\r\n\r\n- Add support for Python 3.15\r\n- Updates to support new solver versions including XPRESS 10.0,\r\n  Gurobi 14.0, and HiGHS 1.16\r\n- Significant improvement in ",
       "github_stars": 2581,
-      "github_open_issues": 384,
+      "github_open_issues": 385,
       "github_recent_prs": [
+        "HiGHS: only update mutable linear coefficients that changed",
         "Docs: update Principles and Contribution guides",
         "Let cbc's appsi implementation handle cbc development builds",
         "ParmEst: Add error for singular FIM",
-        "Make implicit index sets from dict / dict views ordered",
-        "ParmEst: Separate and solve experiments for objective_at_theta"
+        "Make implicit index sets from dict / dict views ordered"
       ],
       "pypi_monthly_downloads": -36
     },
@@ -1449,14 +1449,14 @@
         "algebraic"
       ],
       "recent_changes": "## JuMP v1.32.1\n\n[Diff since v1.32.0](https://github.com/jump-dev/JuMP.jl/compare/v1.32.0...v1.32.1)\n\n\n**Merged pull requests:**\n- Fix performance of flatten! for large summations (#4264) (@odow)\n- Ad",
-      "github_stars": 2492,
+      "github_stars": 2493,
       "github_open_issues": 14,
       "github_recent_prs": [
+        "Preserve real array constants when converting to MOI",
         "[docs] Expand on model access after read_from_file",
         "Fix spacing issues in docs",
         "Fix LP objective sensitivity for free nonbasic variables",
-        "Add a battery complementarity tutorial for HiGHS, Ipopt, and CCOpt",
-        "Fix a type instability in VariableInfo"
+        "Add a battery complementarity tutorial for HiGHS, Ipopt, and CCOpt"
       ]
     },
     {
