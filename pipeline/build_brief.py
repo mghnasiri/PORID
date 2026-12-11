@@ -73,7 +73,8 @@ def build_trends_section(trends: dict | None, publications: list | None = None) 
         name = s["display_name"]
         count = s["current_quarter_count"]
         prev = s["previous_quarter_count"]
-        vel = s["velocity"]
+        # "new" subdomains (no previous-quarter baseline) have velocity None
+        vel = s.get("velocity") or 0
         pct = round(vel * 100)
         kws = s.get("top_keywords", [])[:3]
 
