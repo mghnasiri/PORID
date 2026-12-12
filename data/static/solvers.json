@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:22:37.885364+00:00",
+  "generated_at": "2026-12-12T23:01:11.272524+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -264,7 +264,7 @@
       ],
       "pypi_package": "highspy",
       "github_repo": "ERGO-Code/HiGHS",
-      "github_stars": 1984,
+      "github_stars": 1988,
       "description": "High-performance open-source solver for LP, MIP, and QP. Fastest open-source LP solver. Actively developed with frequent releases. Interior point method (HiPO) added in 2026.",
       "when_to_use": [
         "Need a free solver with no licensing restrictions",
@@ -345,7 +345,7 @@
         }
       ],
       "recent_changes": "Patch release v1.16.1 fixes:\r\n\r\n## Code changes\r\n\r\n- MIP presolve and solver bugs that could give a wrong \"infeasible\" or a suboptimal \"optimal\" result ([PR #3819](https://github.com/ERGO-Code/HiGHS/p",
-      "github_open_issues": 163,
+      "github_open_issues": 165,
       "github_recent_prs": [
         "Added (void)name in three deprecated methods",
         "Now writing a zero cost in MPS files for columns that are empty but appear in the Hessian",
@@ -458,7 +458,7 @@
         }
       ],
       "recent_changes": "Features\r\n--------\r\n\r\n- added command line option `-t` to specify the number of threads, which triggers concurrent solving via `SCIPsolveConcurrent()`\r\n\r\nPerformance improvements\r\n--------------------",
-      "github_open_issues": 85,
+      "github_open_issues": 84,
       "github_recent_prs": [
         "messagePrintInfo passes file output to the dialog callback instead of the info callback",
         "Fix copy-paste errors in error messages and documentation",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14537,
+      "github_stars": 14550,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 138,
+      "github_open_issues": 141,
       "github_recent_prs": [
+        "docs(java): update Java source-build guide to require JDK 21",
         "sat: add a lexicographic optimization sample",
         "cmake rework + add util/line_reader and few cleanup",
         "CP-SAT: restrict PB at-most-one reason shortcut to unenforced constraints",
-        "bazel: bump notebook_requirements to fix some security alerts",
-        "routing(java): map std::vector<string> into List<String> instead of S…"
+        "bazel: bump notebook_requirements to fix some security alerts"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -1132,13 +1132,13 @@
       ],
       "recent_changes": "This patch release moves the sparsediffpy requirement to >= 0.10.0, < 0.11.0. With the old pin, DNLP (solve(nlp=True)) used sparsediffpy releases whose Hessian computation is O(n²) (#3683). It also ba",
       "github_stars": 6427,
-      "github_open_issues": 183,
+      "github_open_issues": 194,
       "github_recent_prs": [
-        "Type scalar inputs to CVXPY promotion and casting",
-        "Document how to exclude masked observations in CVXPY",
-        "Raise DCPError for non-DCP problems that contain partial_optimize",
-        "Fix elementwise gradients under broadcasting",
-        "fix: preserve labels in copy, tree_copy, and partial_optimize"
+        "Give the SOC dual of a vector `X` the shape of `X`",
+        "Solve unconstrained QPs with SCS",
+        "Drop id-keyed caches when deep copying expressions and problems",
+        "Treat an identity-axes transpose as a no-op in the DIFFENGINE converter",
+        "Fix log_sum_exp._column_grad overflow/underflow by computing in log space"
       ],
       "pypi_monthly_downloads": -25
     },
@@ -1319,7 +1319,7 @@
         "metaheuristic"
       ],
       "recent_changes": "This release is jam-packed with performance improvements, bug fixes, and we've also brought a feature or two. Our quickstarts have been fully converted to use the new service module, and we have also ",
-      "github_stars": 1899,
+      "github_stars": 1902,
       "github_open_issues": 122,
       "github_recent_prs": [
         "docs: [docs-drift] chore/maps-preview-api",
@@ -1385,7 +1385,7 @@
       ],
       "recent_changes": "## Highlights of the 6.11 release series\r\n\r\n- Add support for Python 3.15\r\n- Updates to support new solver versions including XPRESS 10.0,\r\n  Gurobi 14.0, and HiGHS 1.16\r\n- Significant improvement in ",
       "github_stars": 2582,
-      "github_open_issues": 386,
+      "github_open_issues": 387,
       "github_recent_prs": [
         "ParmEst: Fix and clarify error in residual counting for SSE with unknown measurement error.",
         "HiGHS: only update mutable linear coefficients that changed",
@@ -1401,8 +1401,8 @@
       "vendor": "JuMP Community",
       "website": "https://jump.dev",
       "docs_url": "https://jump.dev/JuMP.jl/stable/",
-      "current_version": "1.32.1",
-      "release_date": "2026-10-07",
+      "current_version": "1.33.0",
+      "release_date": "2026-12-12",
       "license_type": "open-source",
       "license_spdx": "MPL-2.0",
       "open_source": true,
@@ -1448,15 +1448,15 @@
         "julia",
         "algebraic"
       ],
-      "recent_changes": "## JuMP v1.32.1\n\n[Diff since v1.32.0](https://github.com/jump-dev/JuMP.jl/compare/v1.32.0...v1.32.1)\n\n\n**Merged pull requests:**\n- Fix performance of flatten! for large summations (#4264) (@odow)\n- Ad",
-      "github_stars": 2494,
-      "github_open_issues": 14,
+      "recent_changes": "## JuMP v1.33.0\n\n[Diff since v1.32.1](https://github.com/jump-dev/JuMP.jl/compare/v1.32.1...v1.33.0)\n\n\n**Merged pull requests:**\n- Fix printing of negative scientific numbers in MIME\"text/latex\" (#427",
+      "github_stars": 2495,
+      "github_open_issues": 13,
       "github_recent_prs": [
+        "Document automatic differentiation backends for nonlinear solvers",
         "Preserve real array constants when converting to MOI",
         "[docs] Expand on model access after read_from_file",
         "Fix spacing issues in docs",
-        "Fix LP objective sensitivity for free nonbasic variables",
-        "Add a battery complementarity tutorial for HiGHS, Ipopt, and CCOpt"
+        "Fix LP objective sensitivity for free nonbasic variables"
       ]
     },
     {
