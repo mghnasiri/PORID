@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T03:26:21.975047+00:00",
+  "publications": [
+    {
+      "id": "crossref-10.1287-ijoc.2024.1064",
+      "title": "Optimization Techniques for Modeling with Piecewise-Linear Functions",
+      "authors": [
+        "Dobrovoczki, P.",
+        "Kis, T."
+      ],
+      "abstract": "In this paper, we develop piecewise-linear (PWL) approximations for multivariate functions and construct compact mixed-integer linear programming (MILP) formulations to represent the resulting PWL models. We propose an iterative method for constructing a PWL approximation of a Lipschitz-continuous multivariate function f with Lipschitz-constant L by repeated simplicial partitioning of its domain. Upon termination, the method guarantees an absolute error bound. We further show that it terminates if, in every iteration, the Lipschitz-constant of the PWL approximation is bounded by cL for some constant c depending only on f. This condition is guaranteed for bivariate functions, but no general higher-dimensional criterion is known. On the modeling side, we extend existing techniques for representing PWL functions in MILPs, achieving formulations that are more effective than those produced by state-of-the-art approaches. The central idea underlying our method is that the resulting MILP formulation emerges from the solution of challenging combinatorial optimization problems, for which we design effective heuristic algorithms. The practical performance of our approach is demonstrated through a series of computational experiments, including an application to a short-term hydropower scheduling problem.\n                  History: Accepted by Alice E. Smith, Pascal Van Hentenryck, Computational Modeling: Methods &amp; Analysis.\n                  Funding: This work was supported by Nemzeti Kutatási, Fejlesztési és Innovaciós Alap [Grant TKP2021-NKTA-01 NRDIO].\n                  Supplemental Material: The software that supports the findings of this study is available within the paper and its Supplemental Information ( https://pubsonline.informs.org/doi/suppl/10.1287/ijoc.2024.1064 ) as well as from the IJOC GitHub software repository ( https://github.com/INFORMSJoC/2024.1064 ). The complete IJOC Software and Data Repository is available at https://informsjoc.github.io/ .",
+      "date": "2026-12-14",
+      "source": "INFORMS Journal on Computing",
+      "source_detail": "INFORMS Journal on Computing",
+      "url": "https://doi.org/10.1287/ijoc.2024.1064",
+      "tags": [
+        "linear-programming",
+        "integer-programming",
+        "scheduling",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1287/ijoc.2024.1064",
+      "score": 60.0
+    },
+    {
+      "id": "crossref-10.1002-net.70092",
+      "title": "Integrating Machine Learning Tour Cost Estimators Into a Parallelized Metaheuristic for Joint Order Batching and Picker Routing",
+      "authors": [
+        "Bomsdorf, S.",
+        "Schneider, M.",
+        "Siddig, M."
+      ],
+      "abstract": "ABSTRACT\n                  The single picker routing problem (SPRP) is a variant of the well‐known traveling salesperson problem, which aims to find the minimum‐cost picking tour for a predefined list of items that need to be picked in a warehouse. Given the significant impact of order picking on total fulfillment costs, effective solution methods for the SPRP and higher‐level problems that include the SPRP can yield considerable cost reductions. However, integrating optimal routing into higher‐level problems remains computationally expensive. To address this, we introduce regression‐based tour cost estimators for the SPRP, utilizing a warehouse‐specific feature reduction method. Tested on a new data set extending established benchmark instances for the SPRP, our best neural network estimator achieves prediction times of 0.2 ms with an average estimation error of 0.12% relative to exact costs. We incorporate these estimators into a hybrid metaheuristic framework using large neighborhood and tabu search for the joint order batching and picker routing problem (JOBPRP). This framework is specifically designed to combine classical metaheuristics with machine‐learning‐based tour cost estimators: it exploits parallel predictions to mitigate runtime overhead that is inherent to iterative predictions. In computational studies, the most accurate estimator speeds up the framework by up to a factor of 30 relative to optimal routing on the large‐scale instances, while it yields no gain on the smallest ones. The average gap of the metaheuristic framework to the best known solutions is two to three percentage points higher than that of the state‐of‐the‐art branch‐price‐and‐cut heuristics. We describe under which conditions integrating tour cost estimators into metaheuristics is promising.",
+      "date": "2026-12-14",
+      "source": "Networks",
+      "source_detail": "Networks",
+      "url": "https://doi.org/10.1002/net.70092",
+      "tags": [
+        "metaheuristics",
+        "ml-for-or",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1002/net.70092",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2022.03711",
+      "title": "Promoting Generics: Effects on Pharmaceutical Quality",
+      "authors": [
+        "Bavafa, H.",
+        "Blanco, C.",
+        "Noh, I."
+      ],
+      "abstract": "Generic drugs are a cornerstone of affordable healthcare. To facilitate competition and drive down drug prices, Congress enacted the Generic Drug User Fee Amendments (GDUFA) in 2012, a landmark legislation that armed the U.S. Food and Drug Administration (FDA) with resources to improve the timeliness of generic drug application reviews. Although GDUFA succeeded in shortening the total application review time, the possibility that this policy may have inadvertently weakened scrutiny of applicant manufacturing and quality-control capabilities has not received empirical examination. This study finds evidence that generic drugs approved after GDUFA experience 23.6%–37.6% higher recall rates compared with those approved before GDUFA, depending on the estimation model. One explanation for this finding is the decrease in preapproval inspections of applicant manufacturing facilities after the policy’s implementation; these inspections, we demonstrate, help reduce recalls in the subsequent manufacturing stage. Consistent with this mechanism, we further show that the adverse drug quality impact of the policy is less pronounced for generic drugs produced by the original brand-name manufacturer or its affiliate making the original drug with the same active pharmaceutical ingredient, but more pronounced for drugs in therapeutic areas that involve higher manufacturing risk due to greater complexity and/or tighter regulatory requirements. Our welfare analysis indicates that, once recall costs are taken into account, positive net welfare is achieved at higher levels of generic entry than anticipated in prior work, highlighting the importance of integrating quality oversight into efforts to accelerate generic entry. We provide recommendations for policymakers to enhance the policy.\n                  This paper was accepted by Carri Chan, healthcare management.\n                  Funding: This study is (partially) supported by a Korea University Business School Research Grant.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.03711 .",
+      "date": "2026-12-14",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2022.03711",
+      "tags": [
+        "healthcare-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2022.03711",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261518314",
+      "title": "EXPRESS: 40 Years of The Psychology of Waiting: A Celebration and Update of Maister’s Eight Propositions",
+      "authors": [
+        "Arveson, A.",
+        "Yang, C.",
+        "Froehle, C.",
+        "Victorino, L.",
+        "Dixon, M.",
+        "Walsman, M."
+      ],
+      "abstract": "We conduct a 40-year retrospective analysis of David Maister’s seminal 1985 chapter, “The Psychology of Waiting Lines,” and its influence on service operations research. By systematically assessing 1,497 citations and closely examining 201 peer-reviewed journal articles, we evaluate how Maister’s eight propositions have been operationalized, tested, and extended across disciplines, including operations management, marketing, healthcare, and hospitality. While empirical support varies across propositions, Maister’s work remains deeply embedded in contemporary scholarship. We reorganize Maister’s eight propositions into a tripartite framework that distinguishes operational levers (queue and service design features that managers can manipulate), intervening psychological states (e.g., attention, uncertainty, anxiety, perceived control, fairness, and perceived progress), and wait-related outcomes (e.g., perceived waiting time, satisfaction, abandonment, and willingness to wait). This reframing clarifies why studies of the same proposition often yield divergent findings and reveals the propositions as overlapping pathways rather than parallel claims. This framework provides a stronger foundation for the next generation of scholarship on waiting that is both more expansive and more precise. Additional discussion and an exploration of how technology continues to influence the psychology of waiting appear in the E-Companion to this article.",
+      "date": "2026-12-14",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261518314",
+      "tags": [
+        "healthcare-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261518314",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "s2-0256e3386ee7",
+      "title": "Optimizing Rechargeable Uavs for Sustainable Data Harvesting in Wsns",
+      "authors": [
+        "Priyadharshini R.",
+        "Thamizhthendral P. M."
+      ],
+      "abstract": "A novel data-gathering strategy for Wireless Sensor Networks (WSNs) is introduced, in which an Unmanned Aerial Vehicle (UAV) collects aggregated data from cluster heads while an Unmanned Ground Vehicle (UGV), equipped with additional power sources, provides energy support. This approach aims to reduce mission duration and energy consumption. The problem is formulated as a coordinated routing challenge with battery constraints, addressed using a hybrid Micro Air Vehicle Link (MAVlink) protocol. Compared to conventional methods, this strategy offers improved efficiency, reduced energy use, and greater scalability. The hybrid MAVlink protocol ensures smooth data transmission between UAVs and UGVs, optimizing energy use and minimizing mission time. This approach has significant implications for diverse applications such as environmental monitoring, surveillance, and smart city initiatives. By streamlining data collection, it enhances the overall performance and lifespan of WSNs. This solution has the potential to transform wireless sensor networks, facilitating real-time data gathering and improving decision-making across various fields.",
+      "date": "2026-12-15",
+      "source": "Semantic Scholar",
+      "source_detail": "vehicle routing problem",
+      "url": "https://doi.org/10.26634/jcs.15.2.11288",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.26634/jcs.15.2.11288",
+      "arxiv_id": "",
+      "citation_count": 0,
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2024.05539",
+      "title": "Agent Selection and Belief Polarization in Distributive Bargaining",
+      "authors": [
+        "Hagmann, D.",
+        "Feiler, D."
+      ],
+      "abstract": "Many negotiations—from legal disputes to labor contracts—are conducted through agents rather than directly by principals. Although significant attention has been given to the misalignment of interests between principals and agents, little is known about how the process of selecting an agent affects bargaining outcomes. Across four preregistered experiments (n = 4,385), we show that principals systematically choose agents who go on to make overly aggressive offers. Principals on each side preferentially select agents whose beliefs about fair and achievable outcomes are especially favorable to their respective side. Thus, they send pairs of agents to the bargaining table whose expectations are strongly opposed and who are, therefore, more likely to reach impasse. Agent selection leads to worse outcomes than if principals chose randomly or negotiated on their own behalf, and outcomes could be improved by unilaterally selecting less aggressive agents. We document these patterns across distinct bargaining environments: an ultimatum-style settlement task and a real-time, open-ended negotiation.\n                  This paper was accepted by Dorothea Kübler, behavioral economics and decision analysis.\n                  Funding: This research was supported by internal funding from Dartmouth College.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05539 .",
+      "date": "2026-12-14",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2024.05539",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2024.05539",
+      "score": 40.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2024.04803",
+      "title": "Consumers’ Reactions to Corporate ESG Performance: Evidence from Store Visits",
+      "authors": [
+        "Duan, T.",
+        "Li, F.",
+        "Michaely, R."
+      ],
+      "abstract": "We investigate end consumers’ attitudes toward firms’ ESG behavior, and the ability of consumers to affect firms’ ESG policies, using microlevel data. We find that consumers care about firms’ approach toward ESG, and consumers’ behavior can impact firms’ attitudes. Further, the reduction in store visits after ESG incidents is more evident for ESG-conscious consumers, such as those living in democratic counties, counties with a higher fraction of educated and younger residents, and counties where the majority of residents express concern about climate change. Online shopping interest data yields similar results. Using abnormally hot temperature as a shock to residents’ awareness of sustainability issues, we show that the effect is plausibly causal.\n                  This paper was accepted by Bo Becker, finance.\n                  Funding: T. Duan acknowledges the financial support from Lille Economics Management [UMR 9221]. F. W. Li acknowledges the financial support from Singapore Green Finance Centre at Singapore Management University. R. Michaely acknowledges financial support from the HKU Jockey Club Enterprise Sustainability Global Research Institute.\n                  Supplemental Material: The internet appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04803 .",
+      "date": "2026-12-14",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2024.04803",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2024.04803",
+      "score": 40.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2023.03103",
+      "title": "Nonprofit Organization Boards as Platforms for Political Connections: Evidence from a Quasi-Natural Experiment",
+      "authors": [
+        "Shi, W.",
+        "Li, J.",
+        "Zhang, P.",
+        "Pan, Y."
+      ],
+      "abstract": "We reveal a novel avenue of corporate political strategy by exploring whether firm executives leverage directorships at nonprofit organizations (NPOs) to cultivate political connections. When regulatory constraints limit firms from building overt political connections, they might turn to more opaque channels to re-establish them. Using China’s “Rule 18” anticorruption initiative as our research context, we find that executives from firms that lose political directors on corporate boards are more likely to hold directorships on NPO boards with government officials. These postshock appointments are more likely to occur in NPOs that offer greater opportunities for interaction or have lower public visibility. This effect is weaker among firms whose executives already hold political appointments, stronger among firms with greater prior donations, and weaker where competition for NPO board seats is more intense. We also find that treated firms with executive NPO directorships experience weaker postshock declines in government subsidies. We find no evidence that the increase is concentrated among NPOs that depend more heavily on donations or that had room to add directors. Our study offers new insights into the role of NPOs in corporate political strategy and highlights how NPO boards can serve as institutionally permissible, yet relatively less visible, platforms for rebuilding relational political connections.\n                  This paper was accepted by Alfonso Gambardella, business strategy.\n                  Funding: This work was supported by the National Natural Science Foundation of China [Grants 72572182, 72372014, and 72102242], GuangDong Basic and Applied Basic Research Foundation [Grant 2024A1515012276], the Major Project of the National Social Science Fund of China [Grant 24ZDA012], and the Fundamental Research Funds for the Central Universities [Grant 2025CDJSKPT04].\n                  Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2023.03103 .",
+      "date": "2026-12-14",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2023.03103",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2023.03103",
+      "score": 40.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2024.05263",
+      "title": "Can Banning AI-Generated Content Save User-Generated Q&amp;A Platforms?",
+      "authors": [
+        "Wang, X.",
+        "Zheng, J."
+      ],
+      "abstract": "The rapid diffusion of generative artificial intelligence (GenAI), exemplified by ChatGPT, has prompted many online content platforms, especially question-and-answer (Q&amp;A) communities, to restrict AI-generated content (AIGC). Yet the ecosystem-level consequences of such interventions remain poorly understood, in part because GenAI reshapes platform activity through multiple channels. We develop a conceptual framework that distinguishes between an internal channel, through which GenAI augments and democratizes within-platform content production, and an external channel, through which users substitute toward off-platform AI services. Whereas GenAI’s introduction activates both channels, an AIGC ban selectively reverses the internal channel while leaving external substitution intact. We exploit the staggered adoption of AIGC bans across the Stack Exchange network and employ generalized synthetic control methods to show that banning AIGC leads to significant declines in the quantity and quality of answers, followed by contractions in question quantity and quality and reduced problem-solving effectiveness. These effects are not driven solely by the mechanical removal of AI-generated content, but arise from incomplete human replacement of lower average quality—the reversal of AI-enabled content democratization—and from negative cross-side spillovers from diminished answer supply, particularly for high-quality inquiries. Consistently, these effects are stronger in science, technology, engineering, and mathematics (STEM)-related forums, where GenAI is more capable, and among low-status users, who are more sensitive to answer availability and quality. A complementary design disentangles the positive effects of the internal channel from the negative impact of external substitution. Our findings contribute to research on generative AI and user-generated content and provide guidance for AI governance and content moderation.\n                  This paper was accepted by D. J. Wu, information systems.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05263 .",
+      "date": "2026-12-14",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2024.05263",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2024.05263",
+      "score": 40.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2025.03652",
+      "title": "Strategic Implications of Firm Corporate Social Responsibility Preferences",
+      "authors": [
+        "Großmann, L.",
+        "Inderst, R.",
+        "Sartzetakis, E."
+      ],
+      "abstract": "Growing evidence suggests that markets are increasingly shaped by consumer and corporate preferences for more sustainable outcomes. We develop a model in which firms can reduce emissions by choosing a cleaner production technology and examine how different types of firms’ corporate social responsibility (CSR) preferences affect pricing and abatement decisions. When CSR concerns are narrowly tied to a firm’s own emission reductions, this softens price competition and steers demand to the potentially more polluting rival. Such leakage can more than offset the firm’s own abatement. Broader CSR preferences tied to industry-wide emissions can lead to more aggressive pricing, inducing even purely profit-oriented rivals to increase their abatement activities. This prediction is consistent with recent empirical evidence documenting complementarities in firms’ CSR strategies. We derive implications for corporate strategy and the design of policy in markets characterized by socially responsible firms and consumers.\n                  This paper was accepted by Caroline Flammer, sustainability.",
+      "date": "2026-12-14",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2025.03652",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2025.03652",
+      "score": 40.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
