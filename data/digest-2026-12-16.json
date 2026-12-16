@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:54:50.339671+00:00",
+  "publications": [
+    {
+      "id": "s2-0256e3386ee7",
+      "title": "Optimizing Rechargeable Uavs for Sustainable Data Harvesting in Wsns",
+      "authors": [
+        "Priyadharshini R.",
+        "Thamizhthendral P. M."
+      ],
+      "abstract": "A novel data-gathering strategy for Wireless Sensor Networks (WSNs) is introduced, in which an Unmanned Aerial Vehicle (UAV) collects aggregated data from cluster heads while an Unmanned Ground Vehicle (UGV), equipped with additional power sources, provides energy support. This approach aims to reduce mission duration and energy consumption. The problem is formulated as a coordinated routing challenge with battery constraints, addressed using a hybrid Micro Air Vehicle Link (MAVlink) protocol. Compared to conventional methods, this strategy offers improved efficiency, reduced energy use, and greater scalability. The hybrid MAVlink protocol ensures smooth data transmission between UAVs and UGVs, optimizing energy use and minimizing mission time. This approach has significant implications for diverse applications such as environmental monitoring, surveillance, and smart city initiatives. By streamlining data collection, it enhances the overall performance and lifespan of WSNs. This solution has the potential to transform wireless sensor networks, facilitating real-time data gathering and improving decision-making across various fields.",
+      "date": "2026-12-15",
+      "source": "Semantic Scholar",
+      "source_detail": "vehicle routing problem",
+      "url": "https://doi.org/10.26634/jcs.15.2.11288",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.26634/jcs.15.2.11288",
+      "arxiv_id": "",
+      "citation_count": 0,
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1287-ijoc.2024.1078",
+      "title": "Reinforcement Learning-Based Graph Downsampling for Social Recommendation",
+      "authors": [
+        "Li, D.",
+        "Sun, J.",
+        "Li, X.",
+        "Gao, C.",
+        "Feng, F.",
+        "Yuan, K."
+      ],
+      "abstract": "Social recommendations leverage users’ social network information to facilitate product recommendations. To enhance recommendation effectiveness, downsampling methods have been introduced to capture informative signals from social networks. This study proposes a novel reinforcement learning (RL)–based method for downsampling-based recommendations. The exploration is directed by a reward function that prefers downsampled networks with recommendation results that are similar to those of the original network. The reward function is calculated based on user and item representations generated from downsampled social networks and user–item interaction networks with graph recommenders through neural networks. To improve RL efficiency, we introduce a simplified recommender into the framework. We also mask multiple links based on the user/item representations generated at the same stage. The proposed model significantly outperforms state-of-the-art graph downsampling and RL-based methods for social recommendation.\n                  History: Accepted by Ram Ramesh, Area Editor for Data Science &amp; Machine Learning.\n                  Funding: This work is supported by the National Natural Science Foundation of China (72271083, 72342011, 72431005, 72271084, and 72472044), the Research Grants Council of the Hong Kong Special Administrative Region, China (GRF 11501722), and the Start-up Grant of The Hong Kong Polytechnic University.\n                  Supplemental Material: The software that supports the findings of this study is available within the paper and its Supplemental Information ( https://pubsonline.informs.org/doi/suppl/10.1287/ijoc.2024.1078 ) as well as from the IJOC GitHub software repository ( https://github.com/INFORMSJoC/2024.1078 ). The complete IJOC Software and Data Repository is available at https://informsjoc.github.io/ .",
+      "date": "2026-12-15",
+      "source": "INFORMS Journal on Computing",
+      "source_detail": "INFORMS Journal on Computing",
+      "url": "https://doi.org/10.1287/ijoc.2024.1078",
+      "tags": [
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1287/ijoc.2024.1078",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.23656",
+      "title": "CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation",
+      "authors": [
+        "Quang Anh Pham",
+        "Tien Anh Mai",
+        "Akshat Kumar"
+      ],
+      "abstract": "Cross-domain offline reinforcement learning (RL) improves policy learning in a data-limited target domain by leveraging offline data from a source domain with different transition dynamics. However, directly combining data from the two domains can introduce biased Bellman updates and lead to negative transfer. Existing methods typically address this through reward modification, and source-data filtering, but these correction mechanisms are often designed separately from the underlying offline RL objective. In contrast, we propose CrossDICE, a principled formulation that derives reward, data corrections directly from the target-domain offline RL objective. We first formulate CrossDICE as an optimization over stateaction visitation distributions under Bellman flow constraints, then derive an equivalent dual formulation. This reformulation has several benefits (a) it allows in-sample value-learning objective over source and target datasets; (b) it introduces closed-form reward corrections for source-target visitation mismatch, and transition-density-ratio weights that correct source-domain Bellman backups toward their target-domain counterpart. Thus, CrossDICE derives soft corrections directly aligned with the target-domain objective, rather than decoupled penalties or hard filtering. Extensive experiments across a broad range of cross-domain benchmarks demonstrate that CrossDICE outperforms state-of-the-art methods.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.23656v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.23656",
+      "arxiv_id": "2612.23656v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.23560",
+      "title": "Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab",
+      "authors": [
+        "Jacob Whitehill",
+        "Xinyan Wang",
+        "Stephen Lam"
+      ],
+      "abstract": "We investigate how to apply physics informed neural networks (PINNs) to model the neutron flux over a 1-d slab during a reactor transient. In an idealized reactor scenario in which the true neutron flux $φ$ and one-family delayed precursor $C$ can be derived analytically via a manufactured solution , we show that (1) standard PINN training, along with many variants (such as dynamically reweighted loss terms, different model sizes and designs, and gradient surgery), fails due to the neural network collapsing to a near-constant solution, even with L-BFGS post-training. Here, successful PINN training is achieved with (2) a multiplicative ansatz for $φ$ that enforces the initial and boundary conditions by definition along with (3) decoupling the training of $φ$ and $C$ by estimating the pre-cursor via Gaussian quadrature. Using the proposed method, the neutron flux $φ$ was estimated with a relative error of less than $2.5\\times 10^{-3}$ w.r.t.~ground-truth values. Finally, (4) we show a proof-of-concept of training a single PINN to estimate the flux over an entire family of possible flux transients and then illustrate how the inverse problem can be solved, using a small set of flux sensors to recover the specific transient and the full spatiotemporal flux field.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.23560v1",
+      "tags": [
+        "cs.AI",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.23560",
+      "arxiv_id": "2612.23560v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.23512",
+      "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+      "authors": [
+        "Naen Xu",
+        "Wanqing Cui",
+        "Yibo Hu",
+        "Shixin Hong",
+        "Hengyu An",
+        "Meiguang Jin",
+        "Junfeng Ma",
+        "Chunyi Zhou",
+        "Yuyuan Li",
+        "Tianyu Du"
+      ],
+      "abstract": "Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have emerged as the predominant approach to augmenting LLMs, yet they face critical limitations: compression-based memory discards retrieval-critical context, fixed single-turn access policies cannot adapt to question complexity, and sparse terminal rewards provide no per-step feedback to distinguish productive retrieval actions from redundant ones. We observe that the fundamental abstraction for long-horizon memory utilization is not a fixed retrieval workflow driven by LLMs, but an adaptive exploration process in which an autonomous agent iteratively queries memory and decides when gathered evidence is sufficient. We propose MemForage, an end-to-end agent for long-horizon dialogue QA trained through reinforcement learning to learn adaptive multi-turn foraging strategies over structured memory. MemForage couples a hierarchical episodic memory that preserves conversations without destructive compression, a multi-turn adaptive foraging agent whose search depth adjusts to question complexity, and a reward shaping mechanism comprising an abstention penalty, a redundancy penalty, and a consolidation bonus that provides fine-grained credit assignment. Our 7B-parameter MemForage achieves state-of-the-art performance on the LoCoMo benchmark, improving 4.84 F1 and 2.76 accuracy points over the strongest baseline, with the learned strategies transferring zero-shot to LongMemEval. Our work establishes a new paradigm for adaptive memory utilization in long-horizon dialogues.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "cs.CL",
+      "url": "http://arxiv.org/abs/2612.23512v1",
+      "tags": [
+        "cs.CL",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.23512",
+      "arxiv_id": "2612.23512v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.23516",
+      "title": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
+      "authors": [
+        "Zhaobo Zheng",
+        "Navid Salami Pargoo",
+        "Kumar Akash",
+        "Teruhisa Misu"
+      ],
+      "abstract": "Can an individual's internal state be inferred in the absence of direct observation? This question is increasingly critical in multimodal interaction settings where privacy constraints, occlusion, or sensor failure render self-centric sensing unreliable or unavailable. In this paper, we introduce a novel task formulation for multimodal interaction analysis, termed human-as-a-sensor, in which the state of a target individual is inferred exclusively from the multimodal behavior of their teammates. We investigate this problem in the context of group collaboration, focusing on the estimation of individual engagement and emergent leadership. To address the inherent challenges of this setting, we propose a Latent Group State Model (LGSM), a structured framework that first encodes teammates' multimodal signals into a shared latent representation capturing group interaction dynamics, and subsequently performs target-conditioned inference. We evaluate the proposed formulation and model on a multimodal dataset of three-person teams. Our results demonstrate that LGSM significantly outperforms conventional machine learning, deep learning, and vision-language model baselines in the others-only setting. Analyses indicate that performance gains are most pronounced in interaction-dense segments, that multimodal fusion plays a critical role in improvements. Rather than substituting direct sensing, the proposed formulation offers a complementary paradigm for privacy-aware and robust multimodal interaction analysis in scenarios where direct observation is infeasible or intentionally restricted.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.23516v1",
+      "tags": [
+        "cs.LG",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1145/3776574.3831226",
+      "arxiv_id": "2612.23516v1",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1007-s10479-026-07493-3",
+      "title": "Strategic supply chain network design for a semiconductor integrated device manufacturer under tariff uncertainty: a scenario-based two-stage stochastic programming approach",
+      "authors": [
+        "Kang, M.",
+        "Choi, C."
+      ],
+      "abstract": "",
+      "date": "2026-12-15",
+      "source": "Annals of Operations Research",
+      "source_detail": "Annals of Operations Research",
+      "url": "https://doi.org/10.1007/s10479-026-07493-3",
+      "tags": [
+        "network-optimization",
+        "stochastic",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1007/s10479-026-07493-3",
+      "score": 45.0
+    },
+    {
+      "id": "arxiv-2612.23616",
+      "title": "A Necessary Stochastic Maximum Principle for Coupled Forward-Backward Stochastic Differential Equations with Semi-Markovian Switching",
+      "authors": [
+        "Hailing Dong",
+        "Yuanzhuo Song",
+        "Chuoyuan Tang"
+      ],
+      "abstract": "This paper establishes a necessary stochastic maximum principle for coupled forward-backward stochastic differential equations with finite-state semi-Markov switching and a convex control domain. The switching process is constructed from a Markov renewal process with a general kernel, allowing dependence between the holding time and the next state conditional on the current state. New semimartingale decompositions of the semi-Markov process and its transition-counting processes are derived. A martingale representation theorem under the filtration jointly generated by the semi-Markov process and an independent Brownian motion is given by these compensated counting processes. This representation enables a standard formulation of backward stochastic differential equations in this filtration, for which well-posedness is established. These results provide the foundation for the variational analysis underlying the necessary stochastic maximum principle.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.23616v1",
+      "tags": [
+        "math.OC",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.23616",
+      "arxiv_id": "2612.23616v1",
+      "score": 45.0
+    },
+    {
+      "id": "arxiv-2612.23655",
+      "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+      "authors": [
+        "Jian Sun",
+        "Min Hu",
+        "Zongjun Zang",
+        "Yu Wang",
+        "Junhao Chen",
+        "Zhiqian Yang",
+        "En Zhang",
+        "Bowen Wang"
+      ],
+      "abstract": "Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests on. A patient's account mixes clinical evidence (symptoms and their time course) with self-reported diagnoses, emotional expression and unrelated details. We introduce a placebo-controlled audit that measures the influence of each information type on one scale, pairing every targeted edit with a control edit to remove the effect of editing. Across ten models, a diagnosis named by the patient was the strongest non-clinical influence and often outweighed an individual criterion, whereas emotional expression had little influence once editing was controlled; which symptoms were reported mattered more than how long they had lasted. Instructions, criteria lists and existing diagnostic agents did not remove the self-label influence, because their deciding models still read the whole account. We propose the Evidence-Bottleneck Agent, which extracts typed notes sentence by sentence, links each note to its source and gives the deciding model only the resulting evidence record. On MentalBench, LingxiDiag and E-DAIC, the agent reduced the influence of self-reported diagnoses and irrelevant sentences. Across four readers on MentalBench, the influence of a wrong self-label fell from 1.62--3.60 to 0.00--0.18 log-odds units, while time-course sensitivity and accuracy increased. Two psychiatrists judged more than 91% of the notes accurate and the criterion judgements consistent with their own. Restricting what the deciding model reads was more effective than instructing it what to ignore, and the record lets clinicians check what each diagnosis rests on. The code is publicly available.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.23655v1",
+      "tags": [
+        "cs.AI",
+        "healthcare-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.23655",
+      "arxiv_id": "2612.23655v1",
+      "score": 45.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.23645",
+      "title": "Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools",
+      "authors": [
+        "Yingzhe Tong",
+        "Weifei Zang",
+        "Weilai Guo",
+        "Jiyuan Li",
+        "Mingrui Li",
+        "Chang Liu",
+        "Songhui Guo"
+      ],
+      "abstract": "Agents increasingly delegate work to external software. A diagnostic tool can deliver exactly the inventory an operator requested while also reading sensitive configuration returned by the same query. We study how a resource owner can constrain such effects when the agent delegates correctly and the tool's implementation is opaque. In Stillbound, the owner grants access to objects, fields, and operations. The tool chooses how to complete the task. A gateway constructs the view the tool may see and the changes it may make. When an operation creates a lasting obligation, the gateway also checks whether earlier requests could still break it. We derive this check for atomic replacement of a resource's tags. An unmodified diagnostic tool produced different authorized views under different owner policies. In a separate forwarding test with two language models, all 24 delivered reports retained the running state and image identity. A protected value reached the receiver in all six endpoint-only reports and in none of the eighteen reports produced with field projection. In migration, a gateway that checked only current access deleted the source version before an earlier write revoked access to the recovery copy. Stillbound kept the source version in that case and allowed immediate retirement when the pending write preserved access.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "cs.CR",
+      "url": "http://arxiv.org/abs/2612.23645v1",
+      "tags": [
+        "cs.CR",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.23645",
+      "arxiv_id": "2612.23645v1",
+      "score": 45.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
