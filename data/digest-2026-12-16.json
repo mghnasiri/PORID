@@ -1,7 +1,93 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:54:50.339671+00:00",
+  "generated_at": "2026-12-16T17:54:54.790950+00:00",
   "publications": [
+    {
+      "id": "arxiv-2612.25117",
+      "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
+      "authors": [
+        "Taoyuan Yu",
+        "Kui Wang",
+        "Jian Zhong",
+        "Zongdian Li",
+        "Tao Yu",
+        "Chen Chen"
+      ],
+      "abstract": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.",
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "source_detail": "eess.SY",
+      "url": "http://arxiv.org/abs/2612.25117v1",
+      "tags": [
+        "eess.SY",
+        "linear-programming",
+        "integer-programming",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.25117",
+      "arxiv_id": "2612.25117v1",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-opre.2024.1390",
+      "title": "Online Mechanism Design with Predictions: Maximizing Revenue from a Dynamic Set of Buyers",
+      "authors": [
+        "Balkanski, E.",
+        "Gkatzelis, V.",
+        "Tan, X.",
+        "Zhu, C."
+      ],
+      "abstract": "In the framework of “algorithms with predictions”, algorithms are augmented with a machine-learned prediction and the goal is to obtain improved guarantees when the prediction is correct (consistency), while simultaneously guaranteeing some worst-case bounds when the prediction is arbitrarily wrong (robustness). The majority of the work on this framework has focused on online algorithms with predictions regarding the future input. A subsequent line of work has focused on mechanism design, where the prediction is regarding the private information of strategic agents. In this paper, we initiate the study of online mechanism design with predictions, which combines the challenges of online algorithms with predictions and mechanism design with predictions. We consider the well-studied problem of designing a revenue-maximizing auction to sell a single item to strategic bidders who arrive and depart over time. We study the learning-augmented version of this problem where the auction designer is given a prediction regarding the maximum value over all agents. Our main result is a strategyproof mechanism whose revenue guarantees are α-consistent with respect to the highest value and (1-α&lt;sup&gt;2&lt;/sup&gt;)/4-robust with respect to the second-highest value, for α ∈ [0,1]. We show that this trade-off is optimal within a broad family of auctions.",
+      "date": "2026-12-16",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2024.1390",
+      "tags": [
+        "game-theory"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2024.1390",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-opre.2023.0341",
+      "title": "Optimal Control of Multiclass Fluid Queueing Networks: A Machine Learning Approach",
+      "authors": [
+        "Bertsimas, D.",
+        "Kim, C."
+      ],
+      "abstract": "We propose a machine learning approach to the optimal control of multiclass fluid queueing networks (MFQNETs) that provides explicit and insightful control policies. We prove that a piecewise constant optimal policy exists for MFQNET control problems, with segments separated by hyperplanes passing through the origin. Motivated by this structure, we use Optimal Classification Trees with hyperplane splits (OCT-H) to learn explicit control policies from numerical solutions of MFQNET control problems. Furthermore, we show that both the theoretical results and the proposed algorithm extend to robust MFQNETs with uncertain service and arrival rates. We report experimental results with up to 33 servers and 99 classes that demonstrate that the learned policies achieve 100\\% classification accuracy on the test set. While the offline training of OCT-H can take days in large networks, the online application takes milliseconds.",
+      "date": "2026-12-16",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2023.0341",
+      "tags": [
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2023.0341",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1002-nav.70117",
+      "title": "Decentralized Sensor Network Localization Using Matrix‐Parametrized Proximal Splitting",
+      "authors": [
+        "Barkley, P.",
+        "Bassett, R."
+      ],
+      "abstract": "ABSTRACT\n                  We present a novel application of a recently developed matrix‐parametrized proximal‐splitting method to sensor network localization, the problem of estimating the locations of a set of devices using only noisy pairwise distance information. The decentralized computation required by our approach respects the communication structure between sensors specified by the problem, thereby allowing individual sensors to estimate their location using only local computations and communication with their neighbors. Our proposed method experimentally outperforms a competing method for decentralized computation—the alternating direction method of multipliers—with respect to convergence rate and memory use. As an independent methodological contribution, we propose using the Sinkhorn–Knopp algorithm in a completely decentralized manner to construct the matrices which parametrize our proposed splitting method. We show that parameters selected using this method perform similarly to those selected via existing parameter selection methods while requiring far less computation. Unlike centralized interior point solution methods, our first‐order splitting method allows for efficient warm starting, and we demonstrate improvements in convergence using rough estimates of sensor location to warm start our algorithm. We also find that early termination of the algorithm provides more accurate location estimates than the minimizer of the node‐based semidefinite relaxation of the localization problem.",
+      "date": "2026-12-16",
+      "source": "Naval Research Logistics",
+      "source_detail": "Naval Research Logistics",
+      "url": "https://doi.org/10.1002/nav.70117",
+      "tags": [
+        "linear-programming"
+      ],
+      "type": "publication",
+      "doi": "10.1002/nav.70117",
+      "score": 55.0
+    },
     {
       "id": "s2-0256e3386ee7",
       "title": "Optimizing Rechargeable Uavs for Sustainable Data Harvesting in Wsns",
@@ -146,105 +232,6 @@
       "doi": "10.1145/3776574.3831226",
       "arxiv_id": "2612.23516v1",
       "score": 50.0
-    },
-    {
-      "id": "crossref-10.1007-s10479-026-07493-3",
-      "title": "Strategic supply chain network design for a semiconductor integrated device manufacturer under tariff uncertainty: a scenario-based two-stage stochastic programming approach",
-      "authors": [
-        "Kang, M.",
-        "Choi, C."
-      ],
-      "abstract": "",
-      "date": "2026-12-15",
-      "source": "Annals of Operations Research",
-      "source_detail": "Annals of Operations Research",
-      "url": "https://doi.org/10.1007/s10479-026-07493-3",
-      "tags": [
-        "network-optimization",
-        "stochastic",
-        "supply-chain"
-      ],
-      "type": "publication",
-      "doi": "10.1007/s10479-026-07493-3",
-      "score": 45.0
-    },
-    {
-      "id": "arxiv-2612.23616",
-      "title": "A Necessary Stochastic Maximum Principle for Coupled Forward-Backward Stochastic Differential Equations with Semi-Markovian Switching",
-      "authors": [
-        "Hailing Dong",
-        "Yuanzhuo Song",
-        "Chuoyuan Tang"
-      ],
-      "abstract": "This paper establishes a necessary stochastic maximum principle for coupled forward-backward stochastic differential equations with finite-state semi-Markov switching and a convex control domain. The switching process is constructed from a Markov renewal process with a general kernel, allowing dependence between the holding time and the next state conditional on the current state. New semimartingale decompositions of the semi-Markov process and its transition-counting processes are derived. A martingale representation theorem under the filtration jointly generated by the semi-Markov process and an independent Brownian motion is given by these compensated counting processes. This representation enables a standard formulation of backward stochastic differential equations in this filtration, for which well-posedness is established. These results provide the foundation for the variational analysis underlying the necessary stochastic maximum principle.",
-      "date": "2026-12-15",
-      "source": "arXiv",
-      "source_detail": "math.OC",
-      "url": "http://arxiv.org/abs/2612.23616v1",
-      "tags": [
-        "math.OC",
-        "decomposition"
-      ],
-      "type": "publication",
-      "doi": "10.48550/arXiv.2612.23616",
-      "arxiv_id": "2612.23616v1",
-      "score": 45.0
-    },
-    {
-      "id": "arxiv-2612.23655",
-      "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
-      "authors": [
-        "Jian Sun",
-        "Min Hu",
-        "Zongjun Zang",
-        "Yu Wang",
-        "Junhao Chen",
-        "Zhiqian Yang",
-        "En Zhang",
-        "Bowen Wang"
-      ],
-      "abstract": "Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests on. A patient's account mixes clinical evidence (symptoms and their time course) with self-reported diagnoses, emotional expression and unrelated details. We introduce a placebo-controlled audit that measures the influence of each information type on one scale, pairing every targeted edit with a control edit to remove the effect of editing. Across ten models, a diagnosis named by the patient was the strongest non-clinical influence and often outweighed an individual criterion, whereas emotional expression had little influence once editing was controlled; which symptoms were reported mattered more than how long they had lasted. Instructions, criteria lists and existing diagnostic agents did not remove the self-label influence, because their deciding models still read the whole account. We propose the Evidence-Bottleneck Agent, which extracts typed notes sentence by sentence, links each note to its source and gives the deciding model only the resulting evidence record. On MentalBench, LingxiDiag and E-DAIC, the agent reduced the influence of self-reported diagnoses and irrelevant sentences. Across four readers on MentalBench, the influence of a wrong self-label fell from 1.62--3.60 to 0.00--0.18 log-odds units, while time-course sensitivity and accuracy increased. Two psychiatrists judged more than 91% of the notes accurate and the criterion judgements consistent with their own. Restricting what the deciding model reads was more effective than instructing it what to ignore, and the record lets clinicians check what each diagnosis rests on. The code is publicly available.",
-      "date": "2026-12-15",
-      "source": "arXiv",
-      "source_detail": "cs.AI",
-      "url": "http://arxiv.org/abs/2612.23655v1",
-      "tags": [
-        "cs.AI",
-        "healthcare-or"
-      ],
-      "type": "publication",
-      "doi": "10.48550/arXiv.2612.23655",
-      "arxiv_id": "2612.23655v1",
-      "score": 45.0,
-      "mentions_solvers": [
-        "Xpress"
-      ]
-    },
-    {
-      "id": "arxiv-2612.23645",
-      "title": "Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools",
-      "authors": [
-        "Yingzhe Tong",
-        "Weifei Zang",
-        "Weilai Guo",
-        "Jiyuan Li",
-        "Mingrui Li",
-        "Chang Liu",
-        "Songhui Guo"
-      ],
-      "abstract": "Agents increasingly delegate work to external software. A diagnostic tool can deliver exactly the inventory an operator requested while also reading sensitive configuration returned by the same query. We study how a resource owner can constrain such effects when the agent delegates correctly and the tool's implementation is opaque. In Stillbound, the owner grants access to objects, fields, and operations. The tool chooses how to complete the task. A gateway constructs the view the tool may see and the changes it may make. When an operation creates a lasting obligation, the gateway also checks whether earlier requests could still break it. We derive this check for atomic replacement of a resource's tags. An unmodified diagnostic tool produced different authorized views under different owner policies. In a separate forwarding test with two language models, all 24 delivered reports retained the running state and image identity. A protected value reached the receiver in all six endpoint-only reports and in none of the eighteen reports produced with field projection. In migration, a gateway that checked only current access deleted the source version before an earlier write revoked access to the recovery copy. Stillbound kept the source version in that case and allowed immediate retirement when the pending write preserved access.",
-      "date": "2026-12-15",
-      "source": "arXiv",
-      "source_detail": "cs.CR",
-      "url": "http://arxiv.org/abs/2612.23645v1",
-      "tags": [
-        "cs.CR",
-        "supply-chain"
-      ],
-      "type": "publication",
-      "doi": "10.48550/arXiv.2612.23645",
-      "arxiv_id": "2612.23645v1",
-      "score": 45.0
     }
   ],
   "software": [],
