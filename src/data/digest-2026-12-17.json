@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:09:58.724169+00:00",
+  "publications": [
+    {
+      "id": "crossref-10.1177-10591478261520446",
+      "title": "EXPRESS: Meals on Autonomous Wheels: Delivery with Vehicle-Customer Coordination",
+      "authors": [
+        "Li, D.",
+        "Wang, K.",
+        "Zhang, R."
+      ],
+      "abstract": "With rapid advances in autonomous driving technology, autonomous meal delivery has emerged as a promising solution for efficient urban logistics. In this paper, we introduce a vehicle-customer coordination mechanism in which autonomous vehicles serve as mobile lockers, enabling flexible parking and encouraging customers to travel to designated meeting points to pick up their meals. To achieve such coordination, it is essential to jointly optimize autonomous vehicle delivery routes and customer movements. We formalize this problem as the Autonomous Vehicle-Customer Coordination Delivery Problem (AVCCDP), which is nondeterministic polynomial-time (NP)-hard. The AVCCDP provides a general framework that accommodates two order-fulfillment strategies: the order batching policy (OBP) and the order postponement policy (OPP). The former groups orders into batches for dispatch, whereas the latter allows certain orders to be postponed to improve delivery efficiency. To solve the AVCCDP, we propose a compact mixed-integer programming (MIP) formulation and develop a branch-and-price framework that incorporates a tailored relabeling algorithm and several algorithmic enhancements. Extensive experiments demonstrate the effectiveness of the proposed branch-and-price approach. Furthermore, we evaluate a rapid estimation method for coordination benefits and extend the AVCCDP to incorporate stochastic customer choices. The estimation method predicts revenue gains with a mean absolute percentage error of 4.18% under the best grouping scheme. Results from the extended model with customer choice further confirm that the benefits of coordination remain robust even when some customers decline relocation requests. Finally, a case study using simulated orders and Phoenix's real urban road network demonstrates the potential benefits of the proposed coordination scheme. Specifically, it increases revenue by an average of 5.13% (up to 12.25%), shortens delivery time by 7.76% (up to 14.02%), and reduces the late-delivery rate by 4.27% (up to 8.70%), with greater benefits under fleet shortages. Moreover, coordination complements the OPP strategy by mitigating order buildup and reducing delayed dispatches by 34.82% on average. Ultimately, these improvements lead to a win-win outcome in which platforms enhance service efficiency while customers benefit from faster deliveries.",
+      "date": "2026-12-17",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261520446",
+      "tags": [
+        "integer-programming",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261520446",
+      "score": 60.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "crossref-10.1287-opre.2024.1390",
+      "title": "Online Mechanism Design with Predictions: Maximizing Revenue from a Dynamic Set of Buyers",
+      "authors": [
+        "Balkanski, E.",
+        "Gkatzelis, V.",
+        "Tan, X.",
+        "Zhu, C."
+      ],
+      "abstract": "In the framework of “algorithms with predictions”, algorithms are augmented with a machine-learned prediction and the goal is to obtain improved guarantees when the prediction is correct (consistency), while simultaneously guaranteeing some worst-case bounds when the prediction is arbitrarily wrong (robustness). The majority of the work on this framework has focused on online algorithms with predictions regarding the future input. A subsequent line of work has focused on mechanism design, where the prediction is regarding the private information of strategic agents. In this paper, we initiate the study of online mechanism design with predictions, which combines the challenges of online algorithms with predictions and mechanism design with predictions. We consider the well-studied problem of designing a revenue-maximizing auction to sell a single item to strategic bidders who arrive and depart over time. We study the learning-augmented version of this problem where the auction designer is given a prediction regarding the maximum value over all agents. Our main result is a strategyproof mechanism whose revenue guarantees are α-consistent with respect to the highest value and (1-α&lt;sup&gt;2&lt;/sup&gt;)/4-robust with respect to the second-highest value, for α ∈ [0,1]. We show that this trade-off is optimal within a broad family of auctions.",
+      "date": "2026-12-16",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2024.1390",
+      "tags": [
+        "game-theory"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2024.1390",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1287-opre.2023.0341",
+      "title": "Optimal Control of Multiclass Fluid Queueing Networks: A Machine Learning Approach",
+      "authors": [
+        "Bertsimas, D.",
+        "Kim, C."
+      ],
+      "abstract": "We propose a machine learning approach to the optimal control of multiclass fluid queueing networks (MFQNETs) that provides explicit and insightful control policies. We prove that a piecewise constant optimal policy exists for MFQNET control problems, with segments separated by hyperplanes passing through the origin. Motivated by this structure, we use Optimal Classification Trees with hyperplane splits (OCT-H) to learn explicit control policies from numerical solutions of MFQNET control problems. Furthermore, we show that both the theoretical results and the proposed algorithm extend to robust MFQNETs with uncertain service and arrival rates. We report experimental results with up to 33 servers and 99 classes that demonstrate that the learned policies achieve 100\\% classification accuracy on the test set. While the offline training of OCT-H can take days in large networks, the online application takes milliseconds.",
+      "date": "2026-12-16",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2023.0341",
+      "tags": [
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2023.0341",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1002-nav.70117",
+      "title": "Decentralized Sensor Network Localization Using Matrix‐Parametrized Proximal Splitting",
+      "authors": [
+        "Barkley, P.",
+        "Bassett, R."
+      ],
+      "abstract": "ABSTRACT\n                  We present a novel application of a recently developed matrix‐parametrized proximal‐splitting method to sensor network localization, the problem of estimating the locations of a set of devices using only noisy pairwise distance information. The decentralized computation required by our approach respects the communication structure between sensors specified by the problem, thereby allowing individual sensors to estimate their location using only local computations and communication with their neighbors. Our proposed method experimentally outperforms a competing method for decentralized computation—the alternating direction method of multipliers—with respect to convergence rate and memory use. As an independent methodological contribution, we propose using the Sinkhorn–Knopp algorithm in a completely decentralized manner to construct the matrices which parametrize our proposed splitting method. We show that parameters selected using this method perform similarly to those selected via existing parameter selection methods while requiring far less computation. Unlike centralized interior point solution methods, our first‐order splitting method allows for efficient warm starting, and we demonstrate improvements in convergence using rough estimates of sensor location to warm start our algorithm. We also find that early termination of the algorithm provides more accurate location estimates than the minimizer of the node‐based semidefinite relaxation of the localization problem.",
+      "date": "2026-12-16",
+      "source": "Naval Research Logistics",
+      "source_detail": "Naval Research Logistics",
+      "url": "https://doi.org/10.1002/nav.70117",
+      "tags": [
+        "linear-programming"
+      ],
+      "type": "publication",
+      "doi": "10.1002/nav.70117",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.26895",
+      "title": "Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight",
+      "authors": [
+        "Arsyi Aziz",
+        "Jan Groot",
+        "Alex Zongo",
+        "Peng Wei"
+      ],
+      "abstract": "Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional decentralized autonomous flight. We formulate separation assurance as a constrained Markov decision process (CMDP) with soft constraints and train the policy using PPO-Lagrangian. A cross-attention network parameterizes the policy to generate heading, speed, and altitude advisories in a continuous action space. To promote generalization, training scenarios were randomized across traffic patterns, aircraft initial conditions, and conflict geometries. The learned policies were evaluated both within the training distribution and on a separate suite of 84 evaluation episodes. Across these environments, the conflict-constrained policies achieved high flight-completion rates and relatively low conflict rates. On the evaluation suite, these policies achieved lower conflict rates and lower or comparable loss-of-separation rates than the geometric Modified Voltage Potential (MVP) method. However, MVP maintained greater separation during loss-of-separation events, with shallower incursions. These results indicate that MARL can learn effective free-flight behavior, although further improvement in separation robustness is necessary before safety-critical deployment.",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "source_detail": "cs.RO",
+      "url": "http://arxiv.org/abs/2612.26895v1",
+      "tags": [
+        "cs.RO",
+        "stochastic",
+        "ml-for-or",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.26895",
+      "arxiv_id": "2612.26895v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.26761",
+      "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+      "authors": [
+        "Ruijun Deng",
+        "Xin Du",
+        "Zhihui Lu",
+        "Qiang Duan",
+        "Shih-Chia Huang",
+        "Jie Wu"
+      ],
+      "abstract": "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently, FL and SL are combined in hybrid SL-FL (SFL) frameworks to exploit both methods' advantages to facilitate ubiquitous intelligence in the Internet of Things (IoT), for example, smart finance. Despite its significant impact on the performance and costs of SFL, model decomposition that splits an ML model into the client-server pair has not been sufficiently studied, especially for SFL in a large-scale dynamic IoT environment. In this paper, we propose a new SFL framework HSFL with lightweight model decomposition method to offload a part of model training to the edge server. Specifically, we develop a method for estimating the training latency of HSFL and design a metric for measuring privacy leakage in HSFL, based on which we formulate model decomposition in HSFL as an optimization problem with privacy protection as a constraint. Then, we transform the formulated problem into a contextual bandit problem and design an efficient algorithm to solve it. We have conducted thorough evaluations of the proposed HSFL framework through extensive experiments on a prototype testbed and a simulation platform. The experimental results validate the superiority of HSFL over the state-of-the-art benchmarks in terms of training latency, efficiency, scalability, and privacy protection.",
+      "date": "2026-12-16",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.26761v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "decomposition",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.26761",
+      "arxiv_id": "2612.26761v1",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261520106",
+      "title": "EXPRESS: Toward a World of Gender Equality: The Importance of Board Gender Diversity Regulation to Supply Chain Contracting",
+      "authors": [
+        "Chen, X.",
+        "Chen, Y.",
+        "Xiao, M.",
+        "Zhang, X."
+      ],
+      "abstract": "In this study, we investigate the relationship between regulations addressing corporate boards’ gender diversity and firms’ ability to form contractual relationships with customers. Leveraging the staggered, worldwide adoption of board gender diversity (BGD) regulation, we document a positive association between the regulation and the number of customers and contracts of regulated firms. The association is stronger when customers experience greater scrutiny pressure, more supply chain disruption risks, and higher contracting barriers. It is also stronger in countries with stricter BGD enforcement, higher penalties for non-compliance, and a mandatory mode of intervention. Our validation tests show that BGD regulation promotes gender-diverse management, which in turn strengthens supply chain contracting. Further, BGD regulation enables firms to expand their customer base in both domestic and international markets and extend the duration of supply chain relationships and contract length. Collectively, our findings reveal that BGD regulation functions beyond corporate boards, facilitating more resilient global supply chain collaboration.",
+      "date": "2026-12-17",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261520106",
+      "tags": [
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261520106",
+      "score": 55.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "crossref-10.1287-opre.2024.1103",
+      "title": "Socially Responsible Pricing",
+      "authors": [
+        "Chen, H.",
+        "Hu, M.",
+        "Peng, J."
+      ],
+      "abstract": "When customers have heterogeneous private valuations, the price a firm charges divides the resulting social welfare between the firm’s profit and consumer surplus. We study a pricing scheme incorporating corporate social responsibility (CSR) that extends the \\(\\alpha\\)-fairness framework through two parameters: inequality aversion, \\(\\alpha\\), which captures how strongly the firm prefers an even split of social welfare between itself and consumers, and the weight on consumer surplus, \\(\\theta\\), which reflects how much profit it is willing to give up for consumers. We characterize optimal CSR pricing and show that, for a given \\(\\theta\\), a greater \\(\\alpha\\) moves the price to narrow the gap between profit and consumer surplus, weakly raising the price when \\(\\theta\\) is high enough that profit is below consumer surplus and weakly lowering it otherwise. Moreover, a little CSR goes a long way: each unit of profit the firm sacrifices generates at least one unit of additional consumer surplus. We derive tight distribution-free lower and upper bounds on profit, consumer-surplus, and social-welfare ratios over admissible valuation distributions with increasing failure rates, which let a firm assess a CSR scheme’s profit loss and welfare gains when the distribution is unknown. Although the performance ratios vary monotonically with inequality aversion for a given valuation distribution, their worst-case guarantees can peak at intermediate values, so moderate inequality aversion may be the most robust choice for some consumer-surplus weights and performance metrics. We extend the analysis to oligopoly pricing under multinomial logit and linear demand. Competition reinforces the consumer benefit of CSR: increasing one firm’s weight on consumer surplus weakly drives down all equilibrium prices, and whenever the marginal loss-for-surplus ratio is well defined, the resulting consumer-surplus gain strictly exceeds the adopting firm’s profit loss at the margin. Thus, a single firm can lower prices across the market without waiting for others to adopt CSR, gaining demand and reducing its rivals’ profits while benefiting their customers.",
+      "date": "2026-12-16",
+      "source": "Operations Research",
+      "source_detail": "Operations Research",
+      "url": "https://doi.org/10.1287/opre.2024.1103",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/opre.2024.1103",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2024.07861",
+      "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+      "authors": [
+        "Nikpayam, H.",
+        "Kremer, M.",
+        "de Véricourt, F."
+      ],
+      "abstract": "We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirical support for its key behavioral mechanisms and predictions. We find that DMs are able to reap (some) benefits from their private knowledge in the absence of organizational context, but when decisions are judged by a manager, they often fail to override an algorithm when they have more precise evidence to the contrary (i.e., they lower performance in the very informational state that in many settings, provides the most compelling reason for keeping the human in the loop in the first place).\n                  This paper was accepted by Elena Katok, operations management.\n                  Funding: This work was supported by the Deutsche Forschungsgemeinschaft [Grant 494799258].\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07861 .",
+      "date": "2026-12-16",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2024.07861",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2024.07861",
+      "score": 50.0
+    },
+    {
+      "id": "crossref-10.1287-mnsc.2025.00523",
+      "title": "How Do Group Size and Group Relative Performance Information Affect Honesty in Managerial Reporting?",
+      "authors": [
+        "Shefchik Bhaskar, L.",
+        "Mallon, T.",
+        "Sprinkle, G.",
+        "Way, D."
+      ],
+      "abstract": "The revelation of private information is an important agency friction in firms, and prior research finds that managers’ honesty is greater when they are grouped for reporting and profit-sharing purposes. Using a laboratory experiment, we examine how two important group-level control choices, group size and group relative performance information (RPI), influence managerial honesty. We find that honesty is significantly lower in larger groups than in smaller groups and that the effect of RPI on honesty depends on group size. Whereas RPI mitigates decreases in honesty over time in smaller groups, RPI exacerbates decreases in honesty over time in larger groups. Process-level analyses provide evidence consistent with our theory that social norms for honesty weaken and self-interested norms strengthen as group size increases and as RPI signals the relatively dishonest reporting of others. Our study contributes to the managerial accounting literature by highlighting the joint effects on honesty of group size and group RPI, demonstrating how the relative costs and benefits of forming smaller or larger groups for reporting purposes are influenced in important ways by the presence of group RPI.\n                  This paper was accepted by Ranjani Krishnan, accounting.\n                  Funding: G. Sprinkle and L. Shefchik Bhaskar appreciate the generous financial support of the Indiana University Kelley School of Business Stan Pressler Faculty Fellowship and Weimer Faculty Fellowship.\n                  Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00523 .",
+      "date": "2026-12-16",
+      "source": "Management Science",
+      "source_detail": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2025.00523",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/mnsc.2025.00523",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
