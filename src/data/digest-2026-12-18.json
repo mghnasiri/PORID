@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:45:33.945391+00:00",
+  "publications": [
+    {
+      "id": "arxiv-2612.28475",
+      "title": "Regulation-Constrained Multi-Stage Stochastic Decision Learning for Strategic Retailers",
+      "authors": [
+        "Murari Jha",
+        "Ankit Singhal"
+      ],
+      "abstract": "In decentralized markets, strategic retailers arbitrage multi-stage auctions under regulatory mandates while exploiting imbalance incentives. This letter proposes E2E-MSDL, an end-to-end multi-stage stochastic decision-learning formulation that integrates multi-stage forecasting under uncertainty with sequential procurement optimization. Stage~0 learns risk-averse weeks-ahead forward hedges; Stage~1 uses a bi-directional day-ahead neural forecaster to optimize bids across five conventional and green spot markets; Stage~2 uses a strictly causal intraday neural forecaster to adjust two-way real-time bids around locked day-ahead schedules; and Stage~3 evaluates final settlement cost under regulatory rules and CVaR(0.95) tail risk. Formulating Stages~1 and~2 as chained, differentiable quadratic programs with Karush--Kuhn--Tucker backpropagation lets Stage-3 settlement losses train upstream forecasters and forward hedges jointly for downstream profit rather than point accuracy alone. Across 315 out-of-sample days on the Indian Energy Exchange data, E2E-MSDL outperforms the scenario tree, stochastic dual dynamic programming, predict-then-optimize, and deep reinforcement learning.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "eess.SY",
+      "url": "http://arxiv.org/abs/2612.28475v1",
+      "tags": [
+        "eess.SY",
+        "stochastic",
+        "ml-for-or",
+        "supply-chain",
+        "constraint-programming",
+        "game-theory"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.28475",
+      "arxiv_id": "2612.28475v1",
+      "score": 65.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261520446",
+      "title": "EXPRESS: Meals on Autonomous Wheels: Delivery with Vehicle-Customer Coordination",
+      "authors": [
+        "Li, D.",
+        "Wang, K.",
+        "Zhang, R."
+      ],
+      "abstract": "With rapid advances in autonomous driving technology, autonomous meal delivery has emerged as a promising solution for efficient urban logistics. In this paper, we introduce a vehicle-customer coordination mechanism in which autonomous vehicles serve as mobile lockers, enabling flexible parking and encouraging customers to travel to designated meeting points to pick up their meals. To achieve such coordination, it is essential to jointly optimize autonomous vehicle delivery routes and customer movements. We formalize this problem as the Autonomous Vehicle-Customer Coordination Delivery Problem (AVCCDP), which is nondeterministic polynomial-time (NP)-hard. The AVCCDP provides a general framework that accommodates two order-fulfillment strategies: the order batching policy (OBP) and the order postponement policy (OPP). The former groups orders into batches for dispatch, whereas the latter allows certain orders to be postponed to improve delivery efficiency. To solve the AVCCDP, we propose a compact mixed-integer programming (MIP) formulation and develop a branch-and-price framework that incorporates a tailored relabeling algorithm and several algorithmic enhancements. Extensive experiments demonstrate the effectiveness of the proposed branch-and-price approach. Furthermore, we evaluate a rapid estimation method for coordination benefits and extend the AVCCDP to incorporate stochastic customer choices. The estimation method predicts revenue gains with a mean absolute percentage error of 4.18% under the best grouping scheme. Results from the extended model with customer choice further confirm that the benefits of coordination remain robust even when some customers decline relocation requests. Finally, a case study using simulated orders and Phoenix's real urban road network demonstrates the potential benefits of the proposed coordination scheme. Specifically, it increases revenue by an average of 5.13% (up to 12.25%), shortens delivery time by 7.76% (up to 14.02%), and reduces the late-delivery rate by 4.27% (up to 8.70%), with greater benefits under fleet shortages. Moreover, coordination complements the OPP strategy by mitigating order buildup and reducing delayed dispatches by 34.82% on average. Ultimately, these improvements lead to a win-win outcome in which platforms enhance service efficiency while customers benefit from faster deliveries.",
+      "date": "2026-12-17",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261520446",
+      "tags": [
+        "integer-programming",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261520446",
+      "score": 60.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.28446",
+      "title": "Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint",
+      "authors": [
+        "Tatyana Chernonog",
+        "Noam Goldberg"
+      ],
+      "abstract": "A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types. The product-type constraint leads to a mixed-integer program. We show that the problem is NP-hard for any demand distribution, and that its cardinality-constrained special case is NP-hard for bounded or discrete demand distributions. We derive a convex conic formulation for triangular demand, which otherwise has a nonconvex cubic objective, and mixed-integer second-order cone formulations, strengthened by the perspective reformulation, for uniform, triangular, and distribution-free demands. The distribution-free model is extended with a mean-normalized variance penalty that, for independent demands, upper-bounds the variance of total profit under every demand distribution with given means and variances. We further propose a Lagrangian cut method that decomposes the problem by product for any fixed product selection. The Lagrangian cut method outperforms state-of-the-art solvers applied to the conic formulations, while the perspective reformulation is effective for uniform demand. On real, publicly available retail data, the variance-penalized distribution-free model outperforms the uniform and triangular demand models and, with fixed training windows, marginally outperforms an empirical data-driven benchmark extended with the fixed-cost budget.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.28446v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "supply-chain",
+        "decomposition",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.28446",
+      "arxiv_id": "2612.28446v1",
+      "score": 60.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261520106",
+      "title": "EXPRESS: Toward a World of Gender Equality: The Importance of Board Gender Diversity Regulation to Supply Chain Contracting",
+      "authors": [
+        "Chen, X.",
+        "Chen, Y.",
+        "Xiao, M.",
+        "Zhang, X."
+      ],
+      "abstract": "In this study, we investigate the relationship between regulations addressing corporate boards’ gender diversity and firms’ ability to form contractual relationships with customers. Leveraging the staggered, worldwide adoption of board gender diversity (BGD) regulation, we document a positive association between the regulation and the number of customers and contracts of regulated firms. The association is stronger when customers experience greater scrutiny pressure, more supply chain disruption risks, and higher contracting barriers. It is also stronger in countries with stricter BGD enforcement, higher penalties for non-compliance, and a mandatory mode of intervention. Our validation tests show that BGD regulation promotes gender-diverse management, which in turn strengthens supply chain contracting. Further, BGD regulation enables firms to expand their customer base in both domestic and international markets and extend the duration of supply chain relationships and contract length. Collectively, our findings reveal that BGD regulation functions beyond corporate boards, facilitating more resilient global supply chain collaboration.",
+      "date": "2026-12-17",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261520106",
+      "tags": [
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261520106",
+      "score": 55.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.29361",
+      "title": "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes",
+      "authors": [
+        "Hang Zhang",
+        "Xiangru Xu"
+      ],
+      "abstract": "Forward invariance ensures that trajectories starting in a prescribed set remain in that set for all future time. Verifying this property for neural network control systems (NNCSs) is challenging due to the nonlinear closed-loop dynamics induced by neural network controllers. This paper develops an optimization-based approach for verifying forward invariance of constrained zonotopes (CZs) for discrete-time linear plants controlled by ReLU feedforward neural networks. Using an exact hybrid zonotope (HZ) representation of the one-step forward reachable set, forward invariance is equivalent to containment of its convex hull in the prescribed CZ. We derive an exact mixed-integer linear programming (MILP) formulation for CZ containment and sufficient linear programming (LP) conditions based on MILP relaxations and global affine mappings between CZ factor spaces. These conditions operate directly on CZ representations without conversion to other set representations. We also establish conditions under which the affine-mapping LP test is necessary and sufficient. Furthermore, we develop a lift-and-project construction of a nested hierarchy of CZ overapproximations of the convex hull of an HZ, which becomes exact at the final level. Combining these results yields a sound, complete, and finitely terminating algorithm for forward invariance verification. Numerical examples evaluate the conservatism and computational costs of the proposed containment conditions, illustrate the progressive tightening of the convex-hull approximations, and demonstrate forward invariance verification for an NNCS.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.29361v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "integer-programming",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.29361",
+      "arxiv_id": "2612.29361v1",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261520107",
+      "title": "EXPRESS: Generative AI on Digital Content Platforms: Implications for Content Creation, Advertising, and Innovation",
+      "authors": [
+        "Li, Q.",
+        "Zha, Y.",
+        "Huang, T.",
+        "Liang, L."
+      ],
+      "abstract": "Integrating generative AI (GenAI) into content creation has fundamentally transformed how creators engage with digital platforms. This study examines the effects of GenAI on the dynamics between a content platform and multiple creators with varying skills. In the presence of GenAI, the platform can strategically adjust its advertising level and creator payout to influence creators’ creation decisions across two dimensions: content quality and adoption of GenAI. Using a game-theoretic framework, we find that the efficiency of GenAI—measured by its automation level and algorithmic accuracy—changes creators’ risk–reward trade-offs and substantially affects creators’ content creation strategies. Creators do not use low-efficiency GenAI to produce high-quality content, while only moderate-skilled creators use high-efficiency GenAI to produce high-quality content. GenAI can lead to a reduction in the platform’s advertising and payout, especially when GenAI is highly efficient. Building on this core strategic interaction, we further show that high-efficiency GenAI may reduce creators’ innovation incentives and highly automated GenAI can decrease content novelty. Interestingly, GenAI does not harm the platform’s profit but tends to disadvantage creators, especially those with high skills. Only high-efficiency GenAI with a low augmentation effect will benefit creators, leading to a win-win outcome for both the platform and creators. High-efficiency GenAI can exacerbate inequality among creators, whereas low-efficiency GenAI can mitigate it. Our results also reveal that low-efficiency GenAI never harms consumer surplus, whereas highly automated GenAI may reduce it. When GenAI’s augmentation effect and automation level are both low, or when GenAI is highly efficient but exhibits a moderate level of automation, it may reduce social welfare. These insights provide valuable guidance for content platforms, creators, AI companies, and governments.",
+      "date": "2026-12-17",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261520107",
+      "tags": [
+        "general-or"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261520107",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.28940",
+      "title": "Optimization-Based Approaches to Disruptions and Deep Uncertainty in Energy Systems: A Systematic Literature Review",
+      "authors": [
+        "Ghazaleh Saboori",
+        "Giovanni Misitano",
+        "Soumen Atta",
+        "Erin Baker",
+        "Babooshka Shavazipour"
+      ],
+      "abstract": "Energy systems face disruptions, from extreme weather and technological failures to cyberattacks and geopolitical shocks, whose consequences and timing are often unpredictable in advance, potentially pushing decision-making into deep uncertainty. Despite growing interest in robustness, resilience, and antifragility as coping strategies, the optimization literature on energy systems lacks two things: a structured connection between disruption sources and the uncertainty levels they generate, and a concrete, implementable guidance on which strategy is most appropriate given a problem's characteristics and decision-maker preferences.   We address these gaps through a systematic review study. Our contributions are threefold. First, we map disruption sources to uncertainty levels, identifying which disruption types generate which uncertainty level and why. Second, we conduct a terminological inspection of the reviewed literature, examining whether studies claiming these concepts apply them according to operational definitions of each concept. Third, building on this mapping and the inspection, we derive a flowchart for selecting coping strategies, operationalizing the choice between robustness, resilience, and antifragility as a function of uncertainty level, system characteristics, and decision-maker preferences. We find that antifragility is frequently claimed but rarely operationalized in the reviewed studies: only one study demonstrates measurable benefit from disorder. In the reviewed optimization-based literature, robustness-oriented formulations are most common, whereas resilient and antifragile approaches within multi-objective, deep uncertainty frameworks remain early-stage, defining a clear direction for future research.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.28940v1",
+      "tags": [
+        "math.OC",
+        "multi-objective",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.28940",
+      "arxiv_id": "2612.28940v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.28938",
+      "title": "Parameterized Complexity of Bilevel Linear Optimization",
+      "authors": [
+        "Christoph Buchheim",
+        "Lowig T. Duer"
+      ],
+      "abstract": "Bilevel linear optimization is NP-hard in general, but recent work has identified the dimensions of the follower's problem as a source of tractability: the problem can be solved in polynomial time for every fixed number of follower constraints and, in the optimistic scenario, for every fixed number of follower variables. We refine these results from the viewpoint of parameterized complexity. If the follower's linear program is given in natural form, i.e., with inequality constraints and free variables, the problem is fixed-parameter tractable with respect to the number of follower constraints in both the optimistic and the pessimistic scenario. In contrast, the optimistic problem is W[P]-complete with respect to the number of follower variables, so that the known polynomial-time algorithms for a fixed number of follower variables cannot be turned into fixed-parameter algorithms unless FPT = W[P]. For a follower's linear program in standard form, the roles of the two parameters are interchanged in the optimistic scenario: the problem is fixed-parameter tractable with respect to the number of follower variables and W[P]-hard with respect to the number of follower constraints. We complement these results by investigating the dimension or the dual dimension of the follower's problem as a further parameter. Our results show that the form of the follower's linear program, usually regarded as a matter of convenience, is decisive for the parameterized complexity of bilevel linear optimization.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.28938v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "stochastic"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.28938",
+      "arxiv_id": "2612.28938v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.28674",
+      "title": "Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem",
+      "authors": [
+        "Hendrik Weber",
+        "Rainer Kolisch"
+      ],
+      "abstract": "We address the Algorithm Selection Problem (ASP) for the Resource-Constrained Project Scheduling Problem (RCPSP). The objective is to learn a model capable of selecting, for each problem instance, the priority rule that minimizes the makespan. Our study investigates the effectiveness of graph neural networks (GNNs) that operate on the precedence graph representation in combination with precomputed instance features. We formulate the ASP as a classification task and additionally consider two cost-sensitive loss functions. We evaluate 36 GNN configurations across three message-passing mechanisms and four portfolio sizes on instances from twelve benchmark sets. Our results demonstrate that instance-specific algorithm selection consistently outperforms the strategy of applying the single best rule across all instances: every GNN configuration achieves a significantly lower mean normalized makespan, closing between 15 and 33% of the gap to the virtual best solver, depending on the portfolio size. However, the studied design choices have only a negligible effect on performance, and the GNNs improve only slightly upon tabular baseline models. Our analysis suggests that the models primarily learn to recognize which benchmark set an instance originates from, rather than exploiting instance-specific structure.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.28674v1",
+      "tags": [
+        "math.OC",
+        "scheduling",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.28674",
+      "arxiv_id": "2612.28674v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.28591",
+      "title": "A survey of AMLs in stochastic programming",
+      "authors": [
+        "Roberto Rossi"
+      ],
+      "abstract": "Algebraic modelling languages (AMLs) let analysts state mathematical programs innotation close to the mathematics and pass them to many solvers. Stochastic programs add random variables, decision stages, chance constraints and risk measures. Classical AMLs have no constructs for these. This survey reviews forty years of literature on stochastic AMLs. In particular, we review eighteen approaches to modelling stochastic programs, from the SMPS exchange format (1987) to recent Julia and Python libraries. We express one running example, a stochastic lot-sizing problem, in twelve of them. We then compare how each takes uncertainty as input, how it encodes nonanticipativity, and how it solves the model. Three findings stand out. Most approaches keep the decision-information staging structure outside the equations, making it difficult to trace it. Few accept a general joint law instead of scenario paths or independent per-stage distributions, and few embed expectations, risk measures or chance constraints in expressions. Additionally, the underpinning solution method often shapes the modelling abstractions in the language. Our analysis identifies six desirable features a stochastic AML should display. No existing approach offers all of them. In our conclusions, we reflect on how to overcome existing AMLs limitations, and we sketch a blueprint for an enhanced language, in which stages, constraints, distributions and risk operators are stated at a high level of abstraction, whilst the choice of the most appropriate solution route is left to the compiler in line with Freuder's Holy Grail of programming: the user states the problem, the computer solves it.",
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.28591v1",
+      "tags": [
+        "math.OC",
+        "stochastic",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.28591",
+      "arxiv_id": "2612.28591v1",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
