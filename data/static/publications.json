@@ -1,5 +1,24 @@
 [
   {
+    "id": "crossref-10.1080-03155986.2026.2761790",
+    "title": "Automating idealness proofs for binary programs with application to rectangle packing",
+    "authors": [
+      "Fravel, J.",
+      "Hildebrand, R."
+    ],
+    "abstract": "",
+    "date": "2026-12-18",
+    "source": "INFOR",
+    "source_detail": "INFOR",
+    "url": "https://doi.org/10.1080/03155986.2026.2761790",
+    "tags": [
+      "general-or"
+    ],
+    "type": "publication",
+    "doi": "10.1080/03155986.2026.2761790",
+    "score": 30.0
+  },
+  {
     "id": "crossref-10.1177-10591478261520446",
     "title": "EXPRESS: Meals on Autonomous Wheels: Delivery with Vehicle-Customer Coordination",
     "authors": [
@@ -8395,6 +8414,35 @@
     "score": 40.0
   },
   {
+    "id": "s2-f79a66c2208b",
+    "title": "An Automatic Deterministic Work Measure for Optimization Solvers",
+    "authors": [
+      "Mohammed Ghannam",
+      "Dominik Kamp",
+      "Gioni Mexi",
+      "M. Pfetsch",
+      "Sebastian Pokutta"
+    ],
+    "abstract": "Computational benchmarks of optimization solvers typically use solving time to compare performance. However, solving time depends on the computational work performed by the solver as well as hardware, system load, and the compiler used. Counts such as simplex iterations or branch-and-bound nodes provide additional insight, but capture only part of a solver's work. We therefore propose counting loop iterations across solver components, using these loop counts as a deterministic, hardware-independent measure of computational work. To obtain these counts, we developed rucks, a tool that parses source code into syntax trees to identify loops, automatically inserts counters, and efficiently aggregates their counts during execution. We evaluate its behavior on linear and mixed-integer programming solvers, where loop counts track running-time differences more closely than simplex iteration and node counts, both across instances and between solvers. Within individual solvers, their tracking accuracy exceeds that of SCIP's and CP-SAT's native work measures and, in MIP experiments, is comparable to that of Xpress's native work units. The instrumentation adds less than 5% overhead on average. Within a solver, loop counts can also serve as a deterministic clock for imposing work limits or coordinating parallel search. We demonstrate the latter by using accumulated loop counts to determine when concurrent SCIP workers exchange information. Compared with SCIP's native work-based clock, this reduces solve time by 16.6 % and, on instances solved by all settings, waiting time per synchronization by 72.7%.",
+    "date": "2026-12-16",
+    "source": "Semantic Scholar",
+    "source_detail": "integer programming branch and bound",
+    "url": "https://www.semanticscholar.org/paper/f79a66c2208bd273423a95451d7473a0fd415b4b",
+    "tags": [
+      "integer-programming",
+      "constraint-programming"
+    ],
+    "type": "publication",
+    "doi": "",
+    "arxiv_id": "2612.26822",
+    "citation_count": 0,
+    "score": 35.0,
+    "mentions_solvers": [
+      "Xpress",
+      "SCIP"
+    ]
+  },
+  {
     "id": "s2-0256e3386ee7",
     "title": "Optimizing Rechargeable Uavs for Sustainable Data Harvesting in Wsns",
     "authors": [
@@ -14700,6 +14748,83 @@
     "score": 40.0
   },
   {
+    "id": "s2-139aa82835c9",
+    "title": "Spatial Confidence-Driven Joint Scheduling for Collaborative Perception in V2X Systems",
+    "authors": [
+      "Jie Mei",
+      "Kan Zheng",
+      "Xin-Yue Wei",
+      "Lei Lei"
+    ],
+    "abstract": "Collaborative perception (CP) enhances driving safety for connected and autonomous vehicles (CAVs) by enabling the sharing of complementary perceptual information, yet its performance is constrained by vehicle-to-everything (V2X) communications. This article proposes a spatial confidence-driven joint scheduling scheme for feature-level CP. Each CAV generates its own spatial confidence map (SCM) from its locally extracted features, that is, a per-grid self-assessment that assigns a confidence score to each spatial grid, where lower scores indicate higher perceptual uncertainty and a greater need for complementary information from other CAVs. At each CP interval, a centralized roadside gNB aggregates the current SCMs to perform joint scheduling of collaborative CAV (co-CAV) selection, spatial bird’s-eye-view (BEV) feature-grid filtering, and radio resource allocation. This joint scheduling is formulated as a combinatorial optimization problem aiming to maximize the instantaneous SCM-based CP gain under communication constraints. To tackle this NP-hard problem, a deterministic two-layer heuristic algorithm is developed: the outer layer employs a bisection search to determine a unified SCM threshold for spatial feature-grid filtering, while the inner layer greedily selects co-CAVs for each ego-CAV and determines the corresponding radio resource allocation. Experiments on the OPV2V dataset evaluate the CP performance using average precision (AP) at intersection-over-union (IoU) thresholds of 0.5 and 0.7 under dynamic V2V channel conditions, V2V bandwidths of 5, 10, 20, and 40 MHz, and collaboration scales of $N=1,2,3$ , where $N$ denotes the number of co-CAVs selected for each ego-CAV. The results show that, in the evaluated settings, the proposed scheme efficiently exploits limited V2V bandwidth and maintains CP performance. With a 20-MHz V2V bandwidth and $N=2$ , it reaches 95.3% and 94.1% of the ideal upper bound in terms of AP@IoU = 0.5 and AP@IoU = 0.7, respectively, while achieving higher AP than standalone perception even at 5 MHz.",
+    "date": "2026-12-15",
+    "source": "Semantic Scholar",
+    "source_detail": "combinatorial optimization heuristic",
+    "url": "https://doi.org/10.1109/JIOT.2026.3745682",
+    "tags": [
+      "scheduling"
+    ],
+    "type": "publication",
+    "doi": "10.1109/JIOT.2026.3745682",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 40.0
+  },
+  {
+    "id": "s2-081ec830ec36",
+    "title": "Hierarchical Game Theory and Multiagent DRL-Based UAV Antijamming Packet Routing",
+    "authors": [
+      "Bin-Shan Yang",
+      "Kui Xu",
+      "Chun-Guo Li",
+      "Chen Wei",
+      "Xiao-Chen Xia",
+      "Lu Yu",
+      "Lu-Feng Qiao",
+      "Shu Xu"
+    ],
+    "abstract": "This article proposes an antijamming packet routing algorithm for uncrewed aerial vehicles (UAVs) based on game theory and multiagent deep reinforcement learning (DRL). During the data collection phase, a hierarchical game-theoretic framework is constructed for UAV deployment. The confrontation between UAVs and the ground jammer is modeled as a Stackelberg game, and the resource competition subgame among UAVs is formulated as a congestion game. This framework effectively mitigates malicious interference from the ground jammer. During the routing phase, we propose an adaptive enhanced DQN (AE-DQN) routing strategy, which transforms the cooperative routing problem of multiple UAVs into a partially observable Markov decision process (POMDP) problem. AE-DQN uniquely combines physical-layer channel state information and network-layer queue state information, enabling joint optimization through DRL. In order to improve the updating efficiency of neural network parameters, this study introduces an adaptive mechanism based on link packet loss rate. The link quality fluctuation in an interference environment can be dealt with by dynamically adjusting the action selection strategy. Furthermore, dueling networks, noisy networks, prioritized replay, and a multistep reward mechanism are integrated into DQN to enhance the convergence stability of the algorithm. Simulation results show that AE-DQN improves queue balance and transmission efficiency while ensuring link stability.",
+    "date": "2026-12-15",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.1109/JIOT.2026.3735109",
+    "tags": [
+      "ml-for-or",
+      "game-theory"
+    ],
+    "type": "publication",
+    "doi": "10.1109/JIOT.2026.3735109",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 45.0
+  },
+  {
+    "id": "s2-11c2673bb734",
+    "title": "Priority-Aware Heterogeneous Multiagent Cooperative Path Planning for Low-Altitude Internet of Vehicles",
+    "authors": [
+      "Ming Yan",
+      "Hao-Rong Guo",
+      "Chien Aun Chan",
+      "André F. Gygax",
+      "Fang-Fang Yin",
+      "Jian-He Du",
+      "Chun-Guo Li"
+    ],
+    "abstract": "Collaborative path planning for uncrewed aerial vehicles (UAVs) and ground vehicles is important for the low-altitude Internet of Vehicles (IoV), where dynamic tasks, heterogeneous resources, and safety constraints challenge conventional routing methods. This article studies a heterogeneous collaborative delivery system consisting of depot-dispatched UAVs, vehicle-coordinated UAVs, and ground vehicles. The formulation jointly considers dynamic order arrivals and priority escalation, load-dependent energy consumption and replenishment, soft time windows, and airspace feasibility. To solve the resulting dynamic scheduling problem, we propose a priority-biased heterogeneous multiagent proximal policy optimization (PBH-MAPPO) method. The learned policy operates at the task-assignment level and incorporates priority-aware and cost-aware logit corrections together with priority-weighted advantage estimation, enabling priority information to influence both action selection and policy optimization. Simulations with different fleet scales, very important person (VIP)-task proportions, and obstacle densities show that PBH-MAPPO achieves a favorable tradeoff among energy consumption, VIP service quality, and task completion efficiency.",
+    "date": "2026-12-15",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.1109/JIOT.2026.3751077",
+    "tags": [
+      "scheduling"
+    ],
+    "type": "publication",
+    "doi": "10.1109/JIOT.2026.3751077",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 40.0
+  },
+  {
     "id": "crossref-10.1287-mnsc.2024.05539",
     "title": "Agent Selection and Belief Polarization in Distributive Bargaining",
     "authors": [
@@ -19336,6 +19461,54 @@
     "arxiv_id": "",
     "citation_count": 0,
     "score": 45.0
+  },
+  {
+    "id": "s2-33dfef917a7b",
+    "title": "MODELLING AND OPTIMISATION OF TRANSPORT AND LOGISTICS ROUTES WITH TIME-DEPENDENT TRAVEL TIMES: ASSESSING THE ACTUAL CONTRIBUTION OF ARTIFICIAL INTELLIGENCE IN THE LOGISTICS MANAGEMENT SYSTEM",
+    "authors": [
+      "S. Bohdanov",
+      "V. Arutiunian"
+    ],
+    "abstract": "Claims about the benefits of artificial intelligence (AI) in route planning are often based on comparisons with weak baselines, so that the effect of better managerial rules is attributed to the forecasting model. The article separates these two sources of improvement from the standpoint of logistics management. Route planning is described as a closed management loop linking data, forecasting, optimisation, managerial decision, execution and control. A capacitated vehicle routing problem is formulated with soft customer time windows, time-dependent travel times that satisfy the first-in-first-out property, and the departure time of each route as a decision variable. A hierarchy of speed forecasts is compared: a constant average speed, an hourly profile, an hour-by-zone table, a gradient boosting model and perfect knowledge of the day’s speeds; all forecasts are combined with the same iterated local search, so differences between methods are not caused by the optimiser. The computational experiment uses a synthetic generator in which the forecasting models do not observe the true structure of traffic: arc-specific road factors, a secondary congestion area, directional peaks and day-to-day shifts of the peaks are hidden from them. On 50 instances with 40 customers, choosing the departure time of each route without any forecast reduces costs by 15.3 % (95 % CI 14.1–16.5 %) compared with a fixed 7:00 departure, and a single departure time calibrated on historical days reduces them by 10.7 %. Gradient boosting is the most accurate forecast (mean absolute error 3.8 versus 6.3 km/h for a constant speed), shortens route duration by 2.6 % and reduces the timing error of the plan from 4.1 to 2.4 %, yet it gives no statistically significant cost reduction over planning without a forecast (0.1 %, CI −0.9–1.1 %); even perfect information yields only 1.1 %. Sensitivity analysis (congestion intensity, time-window density, driver pay scheme, problem size, amount of historical data) shows that the forecast yields a significant gain only without narrow time windows (1.5 %, while a simple hourly profile does at least as well) and for 60 customers (1.4 %), whereas a guaranteed shift payment also shrinks the organisational effect. The main reserve therefore lies in departure-time rules and planning, while the AI forecast is primarily a tool for plan accuracy and customer information. A KPI system that measures forecast accuracy and decision value separately is proposed, and the limitations of synthetic evidence are discussed.",
+    "date": "2026-12-14",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.32782/1814-1161/2026-4-1",
+    "tags": [
+      "metaheuristics",
+      "vehicle-routing",
+      "supply-chain"
+    ],
+    "type": "publication",
+    "doi": "10.32782/1814-1161/2026-4-1",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 50.0
+  },
+  {
+    "id": "s2-7f929b603a08",
+    "title": "Planning Cold-Chain Delivery Routes with Historical IoT Data: Perishability, Driver Workload Equity, and Proactive Backup Vehicles",
+    "authors": [
+      "Saphiah Bajba",
+      "A. Attia",
+      "M. Abdel-Aal",
+      "A. Mohammed"
+    ],
+    "abstract": "Background: Cold-chain carriers record GPS traces, temperature logs, and delivery failures but rarely use them for route planning. This study uses such historical Internet of Things (IoT) data for offline planning. Methods: The data are converted into the parameters of a mixed-integer linear program for the open vehicle routing problem with time windows, which decides routes, dispatch times, a heterogeneous multi-compartment fleet, driver assignment under a duty-time equity tolerance, and backup vehicles for high-risk customers. Freshness loss is in-vehicle time beyond customer-specific thresholds. Plans are evaluated in simulation with explicit recourse costs, and the calibration rules are tested on synthetic histories. Results: In a six-customer case, calibrated thresholds are met at no extra cost, thresholds 20% tighter raise cost by 2.8–15.6%, and a duty-time ratio of 1.10 costs 0.5%. Across ten 10-customer instances, calibrated plans lower expected daily cost by 5.3% versus nominal plans and 2.2% versus nominal plans with a simple backup rule. Histories of 30–365 days yield near-optimal plans. An exact solution is practical for about 10 customers; zone-based planning handles 30–50. Conclusions: Historical IoT data can improve offline cold-chain planning, mainly through failure records and temperature logs; validation on carrier records remains necessary.",
+    "date": "2026-12-14",
+    "source": "Semantic Scholar",
+    "source_detail": "vehicle routing problem",
+    "url": "https://doi.org/10.3390/logistics10120308",
+    "tags": [
+      "integer-programming",
+      "vehicle-routing",
+      "stochastic"
+    ],
+    "type": "publication",
+    "doi": "10.3390/logistics10120308",
+    "arxiv_id": "",
+    "citation_count": 0,
+    "score": 50.0
   },
   {
     "id": "optim-online-c751a011d32c",
@@ -165735,6 +165908,32 @@
     ],
     "type": "publication",
     "doi": "10.1007/s10479-026-07093-1",
+    "score": 30.0
+  },
+  {
+    "id": "crossref-10.1016-j.healthpol.2026.105723",
+    "title": "Effects of hospital planning reforms on access, costs, efficiency, and quality of care in OECD countries: Systematic review and meta-analysis",
+    "authors": [
+      "Charlotte, L.",
+      "Daria, B.",
+      "Karina, L.",
+      "Aliénor, Y.",
+      "Marcel, B.",
+      "Justus, V.",
+      "Alexander, G.",
+      "David, E."
+    ],
+    "abstract": "",
+    "date": "2026-11-01",
+    "source": "Health Policy",
+    "source_detail": "Health Policy",
+    "url": "https://doi.org/10.1016/j.healthpol.2026.105723",
+    "tags": [
+      "healthcare-or",
+      "survey"
+    ],
+    "type": "publication",
+    "doi": "10.1016/j.healthpol.2026.105723",
     "score": 30.0
   },
   {
@@ -317005,541 +317204,5 @@
     "arxiv_id": "",
     "citation_count": 0,
     "score": 35.0
-  },
-  {
-    "id": "crossref-10.1007-s10479-026-07409-1",
-    "title": "Multi-objective sustainable closed-loop agricultural supply chain optimization under uncertainty respecting water circularity: olive products",
-    "authors": [
-      "Attar, A.",
-      "Zahedi, A.",
-      "Salehi-Amiri, A.",
-      "Akbarpour, N."
-    ],
-    "abstract": "Abstract\n                  Driven by economic fluctuation and environmental concerns, the agricultural sector urgently requires integrated closed-loop supply chain (CLSC) models that balance profitability with sustainability. Current literature often overlooks simultaneous economic and environmental objectives, particularly concerning water circularity and reverse logistics in the olive industry. This study addresses this gap by proposing a novel bi-objective mixed integer linear programming model designed to minimize both the total supply chain cost (encompassing procurement, facility setup, operation, storage, and transportation) and total water consumption. Uncertainty regarding product yield, influenced by factors like climate and soil, is systematically incorporated using the possibilistic programming approach. The comprehensive network explicitly models forward flows, reverse logistics, package recovery, and rich wastewater utilization. This complex mathematical problem is solved using four rigorously tuned multi-objective metaheuristics (NSGA-II, NRGA, MOVNS, and MOSA). Applied to a real-world olive network case study, the model demonstrated major reductions in logistics costs, waste production, and water use. A critical finding reveals that the most impactful leverage point for water and cost efficiency lies upstream in cultivation practices (e.g., irrigation management and pest control), rather than downstream industrial recovery, providing actionable guidance for sustainable supply chain management. This research delivers a unified decision framework for water-aware CLSCs under uncertainty.",
-    "date": "2026-09-19",
-    "source": "Annals of Operations Research",
-    "source_detail": "Annals of Operations Research",
-    "url": "https://doi.org/10.1007/s10479-026-07409-1",
-    "tags": [
-      "linear-programming",
-      "metaheuristics",
-      "supply-chain",
-      "multi-objective"
-    ],
-    "type": "publication",
-    "doi": "10.1007/s10479-026-07409-1",
-    "score": 70.0
-  },
-  {
-    "id": "crossref-10.1007-s11590-026-02334-5",
-    "title": "Weighted robust optimality for nonsmooth semi-infinite problems with a fair-learning model",
-    "authors": [
-      "Shahbeyk, S.",
-      "Kabgani, A."
-    ],
-    "abstract": "",
-    "date": "2026-09-19",
-    "source": "Optimization Letters",
-    "source_detail": "Optimization Letters",
-    "url": "https://doi.org/10.1007/s11590-026-02334-5",
-    "tags": [
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.1007/s11590-026-02334-5",
-    "score": 40.0
-  },
-  {
-    "id": "crossref-10.1007-s11081-026-10126-0",
-    "title": "An equilibrium model of trust and security in distributed router networks",
-    "authors": [
-      "Giuffrè, S.",
-      "Marcianò, A."
-    ],
-    "abstract": "",
-    "date": "2026-09-19",
-    "source": "Optimization and Engineering",
-    "source_detail": "Optimization and Engineering",
-    "url": "https://doi.org/10.1007/s11081-026-10126-0",
-    "tags": [
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.1007/s11081-026-10126-0",
-    "score": 40.0
-  },
-  {
-    "id": "crossref-10.1007-s10479-026-07425-1",
-    "title": "Endogenous stabilization of maritime intermodal networks under disruption dynamics: a capacity-geometry framework",
-    "authors": [
-      "Quach, N."
-    ],
-    "abstract": "",
-    "date": "2026-09-19",
-    "source": "Annals of Operations Research",
-    "source_detail": "Annals of Operations Research",
-    "url": "https://doi.org/10.1007/s10479-026-07425-1",
-    "tags": [
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.1007/s10479-026-07425-1",
-    "score": 30.0
-  },
-  {
-    "id": "arxiv-2609.23212",
-    "title": "Bayesian Deck-of-cards-based Ordinal Regression with Sequential Preference Elicitation",
-    "authors": [
-      "Marco Grillo",
-      "Silvano Zappalà"
-    ],
-    "abstract": "The Deck-of-cards-based Ordinal Regression (DOR) infers a value function from a ranking of reference alternatives in which the Decision Maker (DM) inserts blank cards between consecutive levels to express preference intensity. DOR, and its stochastic extension (SMAA-DOR), treat these answers as hard constraints defining a set of compatible value functions. We propose B-DOR, a probabilistic reformulation of DOR in which each pair of adjacent levels yields an ordinal observation, the declared direction and the number of cards, modelled through a cumulative-link likelihood that relates the number of blank cards to the latent value difference between alternatives. Two Bayesian inference algorithms are proposed: BAYES-DOR samples the whole posterior distribution by Hamiltonian Monte Carlo; FTRL-DOR tracks the maximum a posteriori estimate by constrained convex optimization. Moreover, through a multi-step elicitation process, elicitation can be spread over several short sessions reducing the cognitive burden on the DM. Both algorithms enjoy logarithmic regret bounds for prediction that hold for any sequence of DM responses and that guide the choice of the prior hyperparameters. A Monte Carlo study over 768 configurations shows that accuracy grows with the number of sessions, that blank cards add significant information over preference directions alone, that both algorithms maintain good performance under inconsistent answers, and that both outperform DOR and SMAA-DOR. An illustrative application to Italian regional healthcare performance demonstrates the practical applicability of the approach for building composite indicators.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "stat.ML",
-    "url": "http://arxiv.org/abs/2609.23212v1",
-    "tags": [
-      "stat.ML",
-      "healthcare-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23212",
-    "arxiv_id": "2609.23212v1",
-    "score": 40.0,
-    "mentions_solvers": [
-      "Xpress"
-    ]
-  },
-  {
-    "id": "arxiv-2609.23188",
-    "title": "A General Multicriteria Optimization Perspective on Resilience",
-    "authors": [
-      "Stephan Helfrich",
-      "Gabriela Ciolacu",
-      "Jan Boeckmann",
-      "Emilia Grass"
-    ],
-    "abstract": "Resilience is a system's capability to prepare for, resist, absorb, and recover from adverse events. By definition, resilience therefore encompasses multiple criteria that can conflict and may prescribe different decisions. Importantly, a system must also maintain its effectiveness during routine operations and appropriately scale its preparedness for adverse events. Although resilience is inherently multicriteria, existing models often focus on a single criterion and do not explicitly analyze potential conflicts, the associated trade-offs, and their implications for decision-making.   We formulate rebound, resistance, loss, and maximum performance degradation as separate resilience criteria in a general two-stage multicriteria model of network flows over time that integrates preparedness, effectiveness, and response. We show that, in general, such multicriteria optimization models are intractable and develop an enclosure-based heuristic for approximating the nondominated set. Our computational results show that different preparedness instruments and activation timings are associated with different resilience criteria and that the corresponding trade-offs are strongly instance-specific. Thus, resilience should be approached from an explicit multicriteria perspective rather than through a universal, preference-independent scalar index.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "math.OC",
-    "url": "http://arxiv.org/abs/2609.23188v1",
-    "tags": [
-      "math.OC",
-      "network-optimization",
-      "stochastic"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23188",
-    "arxiv_id": "2609.23188v1",
-    "score": 45.0
-  },
-  {
-    "id": "arxiv-2609.23176",
-    "title": "A scenario-cluster-based and enhanced progressive hedging algorithm for the two-stage stochastic quadratic knapsack problem",
-    "authors": [
-      "Ibrahim Dan Dije",
-      "Franklin Djeumou Fomeni",
-      "Leandro C. Coelho",
-      "Janosch Ortmann"
-    ],
-    "abstract": "This paper introduces the two-stage stochastic quadratic knapsack problem (TSSQKP) with uncertainty in profits and weights. To overcome the computational difficulties arising from the combined stochastic, binary, and quadratic structure, we propose a solution framework that integrates an adaptation of the progressive hedging algorithm with clustering-based scenario reduction. The enhanced progressive hedging algorithm (EPHA) incorporates a rounding procedure and a dynamic penalty update strategy driven by the detection of oscillation and stagnation patterns. In parallel, we propose a clustering framework based on opportunity-cost distances between scenarios, from which we derive the medoid lower bound (MLB), the cluster lower bound (CLB) and the cluster upper bound (CUB). To further improve computational efficiency, EPHA is also used to solve the cluster subproblems heuristically; in this case, the resulting upper bound is referred to as the estimated cluster upper bound (ECUB), and the corresponding gaps are interpreted as estimated optimality gaps. Computational experiments on 800 generated TSSQKP instances show that the proposed framework yields smaller gaps than CPLEX under comparable computational conditions. In the EPHA-based clustering framework, the average estimated gaps associated with the CLB, EPHA and MLB 1.65%, 1.88% and 2.41% respectively, compared with an average optimality gap of 35.86% for CPLEX. MLB is fastest to compute, with an average execution time of 420.88s, while EPHA provides a favourable compromise between solution quality and computational effort, reducing the average computational time associated with the cluster bounds by approximately 52.7%, while increasing the average estimated gap by only 0.23 percentage points.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "math.OC",
-    "url": "http://arxiv.org/abs/2609.23176v1",
-    "tags": [
-      "math.OC",
-      "stochastic"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23176",
-    "arxiv_id": "2609.23176v1",
-    "score": 40.0,
-    "mentions_solvers": [
-      "CPLEX"
-    ]
-  },
-  {
-    "id": "arxiv-2609.23170",
-    "title": "Conformal Robustness in Prediction-Driven Decision-Making",
-    "authors": [
-      "Lingjie Zhao",
-      "Hansheng Jiang",
-      "Wei Qi"
-    ],
-    "abstract": "Modern prediction-driven decision systems often rely on black-box predictors, but a point forecast alone does not provide the uncertainty scale required for robust downstream decision-making. We build a score-calibrated robustness framework that converts any fixed point predictor into a decision-relevant uncertainty representation through distribution-free conformal calibration. We use the conformal score, rather than a particular uncertainty set, as the primitive unit of robustness. The same score determines coverage-calibrated uncertainty sets for reliability-based robust optimization and normalizes target violations in a target-oriented formulation, Conformal Robust Satisficing. This formulation induces a conformal fragility measure that quantifies how rapidly performance deteriorates as the realized parameter departs from the forecast on the conformal score scale. For objective-uncertainty problems under standard convexity and duality conditions, we show that the reliability-based and target-oriented formulations parameterize the same score-calibrated robust decision frontier. This equivalence yields a data-driven mapping between reliability levels and acceptable targets and characterizes the marginal cost of robustness. Synthetic experiments validate the theoretical guarantees and illustrate the reliability-target correspondence. A real-data online-grocery case study demonstrates how the interface combines deep-learning demand forecasts with tractable inventory optimization, thereby improving reliability and reducing operational costs. Overall, our work shows that conformal scores endow fixed black-box predictors with an interpretable uncertainty scale for downstream decision-making while enabling reliability guarantees, acceptable-target selection, and fragility analysis within a unified framework.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "stat.ML",
-    "url": "http://arxiv.org/abs/2609.23170v1",
-    "tags": [
-      "stat.ML",
-      "stochastic",
-      "supply-chain"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23170",
-    "arxiv_id": "2609.23170v1",
-    "score": 45.0
-  },
-  {
-    "id": "arxiv-2609.23123",
-    "title": "Composite Adaptive Higher-Order Control Barrier Functions for Joint Frequency-RoCoF Safety in Low-Inertia SIDS Microgrids",
-    "authors": [
-      "Shankar Ramharack",
-      "Jonathan Nancoo",
-      "Rajiv Sahadeo"
-    ],
-    "abstract": "Small Island Developing States (SIDS) face simultaneous frequency nadir and rate-of-change-of-frequency (RoCoF) violations under high renewable penetration. This paper proposes a \\emph{Composite Adaptive Higher-Order Control Barrier Function} (CA-HOCBF) for BESS-coupled virtual synchronous generators that jointly enforces IEEE~1547 frequency ($\\pm0.8$\\,Hz) and ENTSO-E RoCoF ($\\pm1$\\,Hz/s) limits as hard safety constraints under parametric uncertainty. The method unifies three tools: (i)~a dual barrier architecture with a zeroing CBF for frequency and an algebraic RoCoF constraint with a robust inertia-floor fallback; (ii)~a composite energy function coupling logarithmic safety barriers with quadratic parameter and disturbance error terms, which drives safety-weighted adaptation; and (iii)~a disturbance observer integrated into the barrier dynamics. We prove that the closed-form QP is always feasible under a BESS capacity condition and, under explicitly stated assumptions, that the composite energy remains finite along trajectories, rendering the joint safe set forward invariant \\emph{without requiring parameter convergence}. Simulation on a 10\\,MW Caribbean microgrid ($H=2$\\,s, 70\\% renewables) shows the CA-HOCBF eliminates all frequency and RoCoF violations under a compound disturbance, achieving steady-state error of 0.001\\,Hz and RoCoF of 0.50\\,Hz/s, where fixed-gain VSGs suffer a 0.62\\,Hz offset with 2.25\\,Hz/s RoCoF violations.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "eess.SY",
-    "url": "http://arxiv.org/abs/2609.23123v1",
-    "tags": [
-      "eess.SY",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23123",
-    "arxiv_id": "2609.23123v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.23072",
-    "title": "Exact Controllability of Backward-Structured Mean-Field SDEs: Hautus Criteria and Initial-Time Dichotomy",
-    "authors": [
-      "Jingrui Sun",
-      "Lvning Yuan",
-      "Xurun Zuo"
-    ],
-    "abstract": "This paper studies exact controllability of linear mean-field stochastic differential equations with backward-structure. We establish Hautus criteria and uncover a sharp dichotomy between the zero initial time and positive initial times. At time zero, exact controllability is characterized by a Hautus condition for the mean dynamics, with additional control directions generated by the centered stochastic dynamics. At any positive initial time, exact controllability further requires a stochastic Hautus condition for the centered system. Unlike the classical eigenvector-based condition, this stochastic criterion is formulated in terms of positive-semidefinite eigenmatrices of an associated Lyapunov-type operator. The dichotomy arises from the triviality of the initial sigma-field. We also clarify the controllability relations among the corresponding ODE, SDE, and mean-field SDE systems.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "math.OC",
-    "url": "http://arxiv.org/abs/2609.23072v1",
-    "tags": [
-      "math.OC",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23072",
-    "arxiv_id": "2609.23072v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.23028",
-    "title": "C^{2,α} solution to the proportional transaction cost problem with two risky assets",
-    "authors": [
-      "Xinfu Chen",
-      "Shuaijie Qian"
-    ],
-    "abstract": "This paper concerns the variational inequality arising from a specific singular control problem: portfolio selection under proportional transaction costs. This variational inequality is a gradient-constrained partial differential equation (PDE). Generally, the literature only guarantees the W{2,\\infty} regularity of the solution to such a PDE, and counterexamples exist for higher regularity. In this paper, by exploiting the concavity of the value function, we connect this gradient-constrained problem to an obstacle problem, and finally show that the solution is C^{2,α}. This paper concerns a two-dimensional portfolio selection setup, but our approach can potentially be extended to more general multi-dimensional singular control problems when the value function is concave.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "math.OC",
-    "url": "http://arxiv.org/abs/2609.23028v1",
-    "tags": [
-      "math.OC",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23028",
-    "arxiv_id": "2609.23028v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.22986",
-    "title": "On a Closed-Loop Controller for the Coevolutionary Model of Actions and Opinions via Broadcasting Information",
-    "authors": [
-      "Roberta Raineri",
-      "Mengbin Ye",
-      "Lorenzo Zino"
-    ],
-    "abstract": "We deal with controlling a complex social network in which agents have actions and opinions that coevolve, mutually influencing one another. We consider an input consisting in broadcasting information to a target set of agents with the objective of steering the population, initially at a consensus, to a different consensus. For a constant input, we derive a monotone convergence result, building on which we design an algorithm that determines whether a target set is sufficient to achieve the objective and an effective heuristic to optimize the target set. Then, we introduce a feedback control law that, using information on the state of the system, dynamically revises the target set, reducing the effort needed to achieve the objective while guaranteeing convergence to the desired consensus state.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "eess.SY",
-    "url": "http://arxiv.org/abs/2609.22986v1",
-    "tags": [
-      "eess.SY",
-      "metaheuristics"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.22986",
-    "arxiv_id": "2609.22986v1",
-    "score": 40.0
-  },
-  {
-    "id": "arxiv-2609.23197",
-    "title": "Busy Time Minimization with Preemption, Migration, and One Resource Requirement",
-    "authors": [
-      "Gruia Calinescu",
-      "Mozhengfu Liu"
-    ],
-    "abstract": "We study the Busy Machine Time with Preemption and Migration and One Resource Requirement problem, motivated by energy minimization in cloud data centers. Given unlimited identical-capacity machines and jobs with release times, deadlines, processing times, and resource requirements, we allow free preemption and migration at integer times and seek to minimize total machine busy time. The problem is NP-hard, and previous results consist of a 2-approximation, 2-competitive algorithm for the case of uniform heights.   We obtain a 22/9 < 2.445-approximation algorithm and a 2.5-competitive online algorithm, both running in O(n^2 log n) time. Our methods are based on new non-asymptotic performance bounds for the First Fit Decreasing algorithm for Bin Packing, and a new generalization of Span Minimization, the Huge-Tiny Busy Time problem, for which we present an exact offline algorithm and an optimal (3/2)-competitive deterministic online algorithm.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "cs.DS",
-    "url": "http://arxiv.org/abs/2609.23197v1",
-    "tags": [
-      "cs.DS",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23197",
-    "arxiv_id": "2609.23197v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.23163",
-    "title": "Toscani-Fourier Distance on Probability Measures: Wasserstein Control, Topological Equivalence on Model Classes, and Duality",
-    "authors": [
-      "Mehrdad Mohammadi"
-    ],
-    "abstract": "Comparing probability measures in machine learning trades transport geometry against computational cost: Wasserstein distances encode the geometry of $\\mathbb R^d$ but require solving a transport problem, while kernel discrepancies are cheap to evaluate yet depend delicately on their test class. We study the Toscani--Fourier family $\\mathrm T_{s,p}$, the weighted $L^p$ norm of the difference of two characteristic functions, as a continuous Fourier-side discrepancy on $\\mathbb R^d$. For $1\\le p<\\infty$ we show that $d/p<s<1+d/p$ is exactly the window in which $\\mathrm T_{s,p}$ is finite on $\\mathcal P_p(\\mathbb R^d)$, both endpoints already failing for a pair of Dirac measures, and we establish the metric, embedding, and compactness structure of the resulting space, which we prove to be complete. Duality identifies $\\mathrm T_{s,p}$ as an integral probability metric over a homogeneous Fourier--Lebesgue ball, with an explicit extremizer when $1<p<\\infty$. We prove the global bound $\\mathrm T_{s,p}\\lesssim W_p^{\\,s-d/p}$, whose exponent is sharp, show that no global converse of any form can hold, and recover topological equivalence with $W_p$ on bounded-support and uniform-tail classes, together with explicit reverse moduli on bounded-support classes that improve the imported energy-kernel exponent at $p=2$. There, $\\mathrm T_{s,2}$ is a constant multiple of the classical energy distance, which yields an exact finite-sample identity for the mean of the empirical discrepancy; the numerical experiments are otherwise diagnostic.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "stat.ML",
-    "url": "http://arxiv.org/abs/2609.23163v1",
-    "tags": [
-      "stat.ML",
-      "ml-for-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23163",
-    "arxiv_id": "2609.23163v1",
-    "score": 40.0
-  },
-  {
-    "id": "arxiv-2609.22990",
-    "title": "On attention heads and bilinear forms",
-    "authors": [
-      "Andrew O'Desky"
-    ],
-    "abstract": "We study the symmetric and antisymmetric parts of bilinear forms in the attention heads of trained large language models. We introduce an orthogonally invariant profile map from real bilinear forms to a three-dimensional simplex and observe that profiles of trained bilinear forms accumulate near profiles of rank-one bilinear forms. We prove that the symmetric part of a bilinear form in an attention head is the sum of a hyperbolic form and a zero form for a Zariski-dense subset of query-key matrices.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "cs.LG",
-    "url": "http://arxiv.org/abs/2609.22990v1",
-    "tags": [
-      "cs.LG",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.22990",
-    "arxiv_id": "2609.22990v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.23254",
-    "title": "The Price of Self-Calibration: Exact Evidence Budgets and Manufactured Blind Sets in Adaptive Monitoring",
-    "authors": [
-      "Abdou-Raouf Atarmla"
-    ],
-    "abstract": "Self-calibrating monitors adapt their threshold online to guarantee a prescribed long-run false-alarm rate under arbitrary drift. We compute the price of that guarantee, stating every law with its exact domain of validity. First, the guarantee is an accounting identity, insensitive to what the monitor is meant to detect. Two evidence identities make the cost exact for the online quantile tracker: a persistent step of height $δ$ yields excess alarm mass within one alarm of $δ/η$, and exactly $δ/η$ pathwise when $δ$ is a lattice multiple of the gain $η$; a ramp of slope $c$ yields a stationary excess rate of exactly $c/η$, independent of accumulated size, up to a boundary $c=η(1-α)$ coinciding with the alarm-rate cap. Second, the certificate's own fluctuation obeys an exact law: the windowed alarm rate has standard deviation of order $1/L$, not the binomial $1/\\sqrt{L}$, since the windowed mass telescopes to a difference of a tight internal state; the closed-form constant is validated with no fitted parameter. Detectors calibrated on the binomial scale are miscalibrated by $\\sqrt{η\\varphi(q_0)L}$, and correct calibration turns detection windows from quadratic to linear in the inverse fault speed. Third, any monitor required to tolerate a drift class $\\mathcal{D}$ is blind, at any horizon and for any rule, to every fault in $\\mathcal{D}-\\mathcal{D}$; the proof is a deliberately elementary two-point argument and the contribution is the object it identifies: for speed-bounded classes the blind set is exactly the doubled-speed class, and the tracker absorbs a speed class fixed by its own gain, so that under a certification regime declaring absorbed drift normal, the monitor manufactures $\\mathcal{D}$. An exact Gaussian projection bound, sharper than Pinsker and never vacuous, quantifies power outside it.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "cs.LG",
-    "url": "http://arxiv.org/abs/2609.23254v1",
-    "tags": [
-      "cs.LG",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23254",
-    "arxiv_id": "2609.23254v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.23206",
-    "title": "SDC-GON: Singular Decomposition and Consistency-Regularized Green's Operator Networks for Solving Partial Differential Equations",
-    "authors": [
-      "Yingchao Huang",
-      "Xin Wang",
-      "Shanshan Yao",
-      "Fanhua Zeng",
-      "Wei Peng"
-    ],
-    "abstract": "Green's function based operator approximation offers an efficient route for solving linear partial differential equations under varying boundary conditions and source terms. Once the Green's function is learned, solutions for new configurations are obtained through integration rather than by solving the differential equation again. Existing Green's function learning methods face two structural challenges. The first is the singular behavior of the Green's function near the source point, which places a difficult approximation burden on neural networks. The second is the absence of explicit consistency between the learned Green's function and its gradient, although both quantities enter the integral solution representation directly. This work proposes SDC-GON, a Singular Decomposition and Consistency-Regularized Green's Operator Network that addresses both challenges within a unified framework. The Green's function is decomposed into an analytically known singular component and a smooth correction learned by the network, so that the neural approximation targets only the regular part of the response kernel. A self-consistency loss enforces agreement between the gradient and the autodifferentiation gradient of the smooth correction. The method is evaluated on two dimensional Poisson, three dimensional heat conduction, heterogeneous reaction diffusion, and Stokes benchmarks, consistently outperforming the compared baselines across all cases. On the heterogeneous pipe benchmark, SDC-GON achieves a testing error of $3.70\\times10^{-4}$ with a smaller network architecture, compared with $9.60\\times10^{-4}$ for the same-width baseline and $4.63\\times10^{-4}$ for a larger configuration, demonstrating that structural improvements are more effective than increasing model size.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "eess.SY",
-    "url": "http://arxiv.org/abs/2609.23206v1",
-    "tags": [
-      "eess.SY",
-      "ml-for-or",
-      "decomposition"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23206",
-    "arxiv_id": "2609.23206v1",
-    "score": 45.0
-  },
-  {
-    "id": "arxiv-2609.23151",
-    "title": "Task aware Dynamic Movement Primitives for failure detection and recovery in contact rich manipulation",
-    "authors": [
-      "Bhavnashri A",
-      "Sobia Shafi",
-      "Krishnapuram Himavarshini",
-      "Anuj Tiwari"
-    ],
-    "abstract": "Assembly remains a challenging robotic manipulation task in presence of tight tolerances and complex contact interactions. While Learning from Demonstration (LfD) frameworks like Dynamic Movement Primitives (DMPs) can effectively encode trajectories from a single demonstration, they are highly sensitive to variations in initial grasp configurations and external contact forces. Such variations often lead to task failures during the contact rich phases. This paper presents a task aware failure detection and recovery framework that integrates DMP based trajectory generation with real time stage classification. Utilizing Quadratic Discriminant Analysis (QDA) trained on multimodal sensor data, the framework segments execution into approach, alignment, and insertion stages for a Peg in Hole (PiH) assembly operation. By using goal relative position data as features, this classification generalizes to unseen goal positions without requiring retraining, matching the inherent generalization capability of DMPs. Anomaly detection is performed online using a Mahalanobis distance metric computed over force features, isolating contact induced failures from nominal trajectory execution. Upon failure detection, a spiral search recovery policy is triggered to actively realign the peg under contact before resuming the learned DMP insertion. The proposed approach is evaluated on an experimental setup achieving 95% stage classification accuracy, and demonstrates reliable failure recovery under lateral misalignments of up to 3 mm using only a single demonstration.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "eess.SY",
-    "url": "http://arxiv.org/abs/2609.23151v1",
-    "tags": [
-      "eess.SY",
-      "metaheuristics"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23151",
-    "arxiv_id": "2609.23151v1",
-    "score": 40.0
-  },
-  {
-    "id": "arxiv-2609.23137",
-    "title": "TRACS: A Geometry-Aware Framework for Scalable Multi-Agent Path Finding in Warehouses",
-    "authors": [
-      "Siddhant Erande",
-      "Anuj Tiwari"
-    ],
-    "abstract": "Large scale warehouse automation relies on efficient multi agent path finding (MAPF) to coordinate thousands of robots in structured environments. Existing MAPF algorithms primarily improve conflict resolution while representing warehouses as generic navigation graphs, overlooking their inherent geometric structure and traffic patterns. This paper presents TRACS (Traffic aware Routing and Aisle Coordination System), a geometry aware planning framework that exploits warehouse layout to simplify planning rather than introducing another conflict-resolution algorithm. TRACS constructs a directed routing graph with alternating one way aisles that eliminates head on and edge swap conflicts by design, decoupling spatial routing from temporal traffic coordination. Independent hybrid graph grid routing is combined with lightweight edge based scheduling to avoid joint space time search while ensuring collision free execution. Experimental evaluation on warehouse benchmarks against representative priority based, iterative repair, and search based MAPF planners shows that TRACS consistently achieves a 100% empirical success rate while substantially improving planning scalability. On fixed scene benchmarks with up to 1000 robots, TRACS reduces planning time by up to 14.7X while maintaining competitive makespan, lower flowtime, and near optimal path quality. Under a fixed 10 minute planning budget, TRACS routes up to 5120 robots, roughly twice the largest fleet reached by the strongest baselines, while sustaining a 100% success rate, demonstrating the effectiveness of exploiting warehouse geometry for scalable robotic warehouse systems.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "eess.SY",
-    "url": "http://arxiv.org/abs/2609.23137v1",
-    "tags": [
-      "eess.SY",
-      "scheduling",
-      "supply-chain"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23137",
-    "arxiv_id": "2609.23137v1",
-    "score": 45.0
-  },
-  {
-    "id": "arxiv-2609.23085",
-    "title": "Measured Joules, Learned Routes: Learning to Route for Energy-Efficient LLM Serving",
-    "authors": [
-      "Muhammad Abdur Rab Siddiqui",
-      "Daniela Rojas",
-      "Chen Yang",
-      "Wenqi Cui",
-      "Yuanyuan Shi",
-      "Yize Chen"
-    ],
-    "abstract": "Large language models (LLMs) and agentic AI systems are creating rapidly growing inference energy demands as model sizes grow and reasoning trajectories extend. While in practice, many queries do not require the capabilities of the largest available model, and routinely directing such queries to a high-capability model can introduce unnecessary, considerable computation and energy consumption. In this paper, we investigate whether adaptive routing across a heterogeneous pool of LLMs can reduce this energy burden without substantially compromising task performance. We design a language-model-based router that reads in each query and selects an answer model from a fixed candidate pool. The candidate models are first profiled through an offline tournament that records their correctness, latency, power, and GPU energy for each query. Using these measurements, the router is trained through supervised fine-tuning followed by group relative policy optimization (GRPO) with the tailored paradigms. Results demonstrate that learned routing can selectively allocate expensive model capacity based on query context and improve the accuracy-energy tradeoff in multi-LLM serving. Across seven benchmark tasks, we also observe a sharp accuracy-energy phase transition among routers, providing practical insights into improving energy efficiency while maintaining LLM performance.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "cs.PF",
-    "url": "http://arxiv.org/abs/2609.23085v1",
-    "tags": [
-      "cs.PF",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23085",
-    "arxiv_id": "2609.23085v1",
-    "score": 35.0
-  },
-  {
-    "id": "arxiv-2609.23077",
-    "title": "Physics-Informed Neural Network Surrogates with Polynomial Chaos-Based Uncertainty Propagation for Stochastic Model Predictive Control",
-    "authors": [
-      "Srimanta Santra",
-      "Romi Patel",
-      "Saikat Mukherjee",
-      "Steven L. Brunton",
-      "Richard D. Braatz"
-    ],
-    "abstract": "Stochastic partial differential equations (PDEs) govern critical engineering and geophysical systems but are challenging to use for real-time control under parametric uncertainty. We present a unified framework that couples Physics-Informed Neural Networks (PINNs) with Polynomial Chaos Expansion (PCE) to construct a fast and differentiable surrogate. The PCE representation enables analytical propagation of parametric uncertainty and computation of the corresponding moments without requiring Monte Carlo sampling. We provide an error decomposition for the PINN-PCE surrogate that separates PCE truncation, stochastic quadrature, and PINN approximation errors. Embedding this surrogate into a stochastic model predictive control (SMPC) scheme enables finite-horizon control updates based on analytic mean and covariance predictions. We further show how the surrogate approximation error can be incorporated into tightened probabilistic constraints. The approach is validated on three benchmarks: the Korteweg-de Vries equation, Burgers' equation, and the two-dimensional incompressible Navier-Stokes equations, representing dispersive, convective, and convective-diffusive dynamics. Across all cases, the surrogate enables real-time control updates while maintaining prescribed risk levels and closely matching the corresponding high-fidelity solvers at substantially lower computational cost.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "eess.SY",
-    "url": "http://arxiv.org/abs/2609.23077v1",
-    "tags": [
-      "eess.SY",
-      "ml-for-or",
-      "decomposition",
-      "constraint-programming"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23077",
-    "arxiv_id": "2609.23077v1",
-    "score": 50.0
-  },
-  {
-    "id": "arxiv-2609.23094",
-    "title": "Counting and Covering in Nearest-Neighbour Representations of Boolean Functions",
-    "authors": [
-      "Martin Anthony"
-    ],
-    "abstract": "We study the number of prototypes needed to represent Boolean functions by nearest-neighbour classification. There are two distinct settings: the prototypes may be arbitrary points of Euclidean space, or they may themselves be required to lie in the Boolean cube. For unrestricted prototypes, we strengthen a known lower bound for almost all Boolean functions. The bound applies simultaneously to nearest-neighbour voting rules with any number of voting neighbours, and substantially narrows the gap with the known general upper bound. We obtain a VC-dimension bound for classes with a bounded number of prototypes, and show that it is sharp in order in dimensions at least four. We then study Boolean prototypes, beginning with symmetric threshold functions. A connection with covering designs expresses the minimum number of prototypes at every threshold level exactly in terms of a covering number, and leads to further exact results for related monotone functions, including disjunctive extensions and a characterisation of when a representation with a single negative prototype is possible. For a uniformly random Boolean function, the Boolean nearest-neighbour complexity, as a proportion of the cube, is asymptotically close either to one half or to one, with explicit limiting probabilities. In particular, almost every Boolean function requires at least approximately half as many prototypes as there are points in the cube, and one half is the largest proportion for which such a lower bound holds. Finally, we consider arbitrary symmetric Boolean functions. Their Boolean nearest-neighbour complexity is closely approximated by a weighted vertex-cover problem on paths. As a consequence, a uniformly random symmetric function typically requires prototypes amounting to $11/20$ of the cube. This is much larger than the upper bounds known when the prototypes are allowed to lie anywhere in Euclidean space.",
-    "date": "2026-09-19",
-    "source": "arXiv",
-    "source_detail": "cs.DM",
-    "url": "http://arxiv.org/abs/2609.23094v1",
-    "tags": [
-      "cs.DM",
-      "general-or"
-    ],
-    "type": "publication",
-    "doi": "10.48550/arXiv.2609.23094",
-    "arxiv_id": "2609.23094v1",
-    "score": 35.0,
-    "mentions_solvers": [
-      "Xpress"
-    ]
-  },
-  {
-    "id": "s2-38f324fdc6c7",
-    "title": "Bayesian-optimized hybrid CNN–RNN framework for high-fidelity prediction of spindle thermal deformation in CNC machine tools",
-    "authors": [
-      "Aman Ullah",
-      "Ihsan Uluocak",
-      "T. Chan",
-      "Shinn-Liang Chang"
-    ],
-    "abstract": "\n Thermal drift is a major source of dimensional inaccuracy in CNC machine tools. This study presents an integrated framework that combines finite element (FE) thermal validation, synchronized multi-sensor temperature and displacement measurements, and Bayesian optimization of hybrid deep learning architectures for axis-wise thermal error prediction. Long short-term memory (LSTM), gated recurrent unit (GRU), CNN LSTM, and CNN-GRU autoencoder variants are systematically trained and evaluated at 5000 and 10,000 rpm spindle speeds using fivefold cross-validation, residual diagnostics, and Diebold Mariano statistical tests. CNN-enhanced architectures consistently outperform standalone recurrent baselines, achieving the lowest RMSE = 0.049 mm on the\n X\n -axis at 5000 rpm. Uncertainty quantification via bootstrap confidence intervals confirms the robustness of hybrid models, although predictive accuracy degrades at 10,000 rpm due to stronger thermo-mechanical nonlinearities. Benchmarking against deep learning and hybrid deep learning models demonstrates statistically significant gains due to the increased complexity of hybrid model structures. While results indicate promising potential for integration into real-time thermal compensation, further validation under cutting loads, diverse operating conditions, and multiple machine platforms is required.\n",
-    "date": "2026-09-19",
-    "source": "Semantic Scholar",
-    "source_detail": "robust optimization uncertainty",
-    "url": "https://doi.org/10.1177/09544062261486332",
-    "tags": [
-      "ml-for-or"
-    ],
-    "type": "publication",
-    "doi": "10.1177/09544062261486332",
-    "arxiv_id": "",
-    "citation_count": 0,
-    "score": 40.0
-  },
-  {
-    "id": "s2-37cad015997c",
-    "title": "LiDAR-Aided Human–Machine Shared Control Optimization for Unknown Complex Environments via Model Predictive Control and Deep Reinforcement Learning",
-    "authors": [
-      "Zhiao Cheng",
-      "Qian-Qian Zhang",
-      "Zerui Li"
-    ],
-    "abstract": "Intelligent navigation of mobile robots in unknown environments has become a key enabling technology for service and logistics applications. However, in unstructured scenarios, perception noise and environmental uncertainty can significantly degrade system performance, making it a major challenge to balance safety and efficiency. In this work, we propose a Human–Machine Shared Control method with Model Predictive Control constraints (HMSC). HMSC establishes a confidence-driven human–machine shared control mechanism that maximizes collaborative efficiency by dynamically assessing the reliability of agent decisions to regulate control weights. Simultaneously, the method introduces a composite confidence evaluation model which, by fusing epistemic uncertainty with geometric feasibility from lightweight LiDAR measurements, achieves a robust quantification of policy risk. To ensure safe execution, we develop a multi-trajectory prediction mechanism which, after validating kinematic constraints, minimally intervenes to safely adjust control commands. We conducted Gazebo-based simulation experiments on obstacle avoidance and target navigation using a LiDAR-equipped mobile robot model and validated the rationality of the confidence model. The results demonstrate that the proposed shared control strategy, which combines confidence assessment with deterministic safety boundaries, significantly improves the success rate and robustness of the system in uncertain environments.",
-    "date": "2026-09-19",
-    "source": "Semantic Scholar",
-    "source_detail": "robust optimization uncertainty",
-    "url": "https://doi.org/10.3390/machines14091081",
-    "tags": [
-      "stochastic",
-      "ml-for-or",
-      "supply-chain"
-    ],
-    "type": "publication",
-    "doi": "10.3390/machines14091081",
-    "arxiv_id": "",
-    "citation_count": 0,
-    "score": 50.0
   }
 ]
