@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:00:29.272566+00:00",
+  "publications": [
+    {
+      "id": "arxiv-2612.34853",
+      "title": "An Exact Arc-Flow Approach for Integrated Vehicle and Crew Scheduling",
+      "authors": [
+        "Jonas Maximilian Brenker",
+        "Guido Schryen",
+        "Michael Römer"
+      ],
+      "abstract": "Public transport operators must coordinate vehicle and crew schedules across multiple depots, a task formalized as the integrated multiple-depot vehicle and crew scheduling problem (MDVCSP), which determines minimum-cost, mutually compatible schedules for a given set of timetabled trips. Existing approaches rely predominantly on heuristics, and exact methods rely on branch-and-price and remain limited to small instances. To overcome this limitation, we introduce the first flow-based integer programming formulation of the classical MDVCSP that represents all feasible duties implicitly and thus requires no column generation. Time-space networks represent vehicle scheduling, and state-expanded networks encode the duty rules, so that every source-sink path is a feasible driver duty. Exact reductions decrease the size of these networks without changing the set of duties. Building on the linear programming relaxation, path-reduced cost fixing restricts the formulation to cores that, together with a single branch on the number of duties, provably cover every solution up to a given cost, so that solving a small core can prove optimality. On established benchmarks with up to 800 trips and four depots, our method proves optimality for almost all instances and keeps the average gap of the remaining ones well below 1%. It improves upon the best-known solutions across all eight benchmark groups and outperforms a state-of-the-art branch-and-price algorithm on identical hardware by more than an order of magnitude in solution time. We further apply it to real-world instances from the Netherlands which we extend to multiple depots.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.34853v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "integer-programming",
+        "scheduling",
+        "decomposition",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.34853",
+      "arxiv_id": "2612.34853v1",
+      "score": 65.0
+    },
+    {
+      "id": "arxiv-2612.34414",
+      "title": "A Comparative Review of Strategic Oscillation (SO) and Tabu Search (TS)-Based Methods with Adaptive Large Neighborhood Search (ALNS)",
+      "authors": [
+        "Fred Glover",
+        "Rafael Martí",
+        "Sergio Pérez-Peló"
+      ],
+      "abstract": "We present a comprehensive comparative review of Strategic Oscillation (SO) and Tabu Search (TS)-based methodologies alongside Adaptive Large Neighborhood Search (ALNS). Although the ALNS literature frequently frames its ``destroy and repair'' cycle as a distinct and novel optimization paradigm, we demonstrate that ALNS is fundamentally a localized variant of a constructive-destructive boundary-crossing strategy introduced by Strategic Oscillation within the Tabu Search framework more than a decade earlier. We first examine the emergence, algorithmic mechanics, and empirical findings of ALNS through four foundational and contemporary studies spanning pickup and delivery routing, general large neighborhood search methodology, commodity-constrained split delivery routing, and time-coupled drone scheduling. Next, we show how SO and related TS-based approaches-including Probabilistic Tabu Search (PTS), Path Relinking (PR), and Scatter Search (SS)-generalize and go beyond ALNS by incorporating structured short- and long-term adaptive memory (recency, transition and residence frequency, persistent attractiveness, marginal conditional validity, and conditional exclusion memory) as well as two-sided feasibility boundary traversal. We further expose recurring methodological distortions in computational comparisons reported across the ALNS literature, including the complete omission of SO/TS baselines, straw-man comparisons against obsolete 1990s TS heuristics, and cross-domain mismatches that yield invalid conclusions. Finally, we examine the implications and structural connections of SO and TS-based strategies for Machine Learning (ML) and Reinforcement Learning (RL), with associated high-impact frontier applications in AI-driven chip design and molecular folding/drug discovery, and identifying ways that the broader AI community can benefit from adaptive memory combinatorial search frameworks.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.34414v1",
+      "tags": [
+        "math.OC",
+        "metaheuristics",
+        "scheduling",
+        "vehicle-routing",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.34414",
+      "arxiv_id": "2612.34414v1",
+      "score": 65.0
+    },
+    {
+      "id": "arxiv-2612.34740",
+      "title": "Column Generation for Bayesian Network Structure Learning: Heuristic and Exact Approaches via Difference-of-Submodular Optimization",
+      "authors": [
+        "Yiran Yang",
+        "Rui Chen"
+      ],
+      "abstract": "Integer programming provides a natural optimization framework for score-based Bayesian network structure learning (BNSL), but classical formulations involve exponentially many parent-set variables, which limits their scalability. Column generation addresses this difficulty by generating variables on demand, with the pricing subproblem becoming the central computational challenge. We improve the efficiency of pricing by showing that, for both Gaussian and multinomial l0-penalized likelihood scores, the pricing objective admits an explicit difference-of-submodular (DS) representation. This common structure supports two complementary pricing approaches: a heuristic approach based on the Difference-of-Convex Algorithm (DCA) and an exact mixed-integer linear programming approach using cutting planes designed for submodular functions. Building on these approaches, we develop two heuristic BNSL algorithms, together with an exact branch-price-and-cut algorithm that exploits both heuristic and exact pricing. Computational experiments show that, compared with the state-of-the-art baseline, the DCA-based heuristics are particularly effective on Gaussian instances, but are less competitive on multinomial data. The exact framework typically finds high-quality solutions that improve the scores compared with heuristic methods, while optimality certification for large instances remains computationally challenging.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.34740v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "integer-programming",
+        "decomposition",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.34740",
+      "arxiv_id": "2612.34740v1",
+      "score": 60.0
+    },
+    {
+      "id": "arxiv-2612.35103",
+      "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
+      "authors": [
+        "Tiehang Duan",
+        "Al Zadid Sultan Bin Habib",
+        "Donald A. Adjeroh",
+        "Cui Tao",
+        "Dongxiao Zhu"
+      ],
+      "abstract": "Latest progresses in brain computer interfaces (BCI) highlights the potential of deep learning for accurate interpretation of brain signals. The current challenges for further improvement of decoding performance involve: 1) substantial variability in signal patterns across different subjects which significantly impacts the model's performance on signals from unseen subjects; 2) unidentified sources of noise and corruptions pose challenge towards the robustness and generalization ability of the model; 3) the scale of brain signal datasets is usually limited owing to data gathering and labeling expenses, making it necessary to mitigate overfitting during the training process. Earlier studies employed data augmentation methods to address these challenges, which involves hand-crafted design of the augmentation operations based on human expertise, yielding sub-optimal performance. In this work, we perform parametric modeling of the variance lying in data distributions, and propose to lessen the sensitivity of the decoding model towards such data variance. To this end, we perform parametric modeling of the distributional neighborhood for the training data, and utilize the natural-gradient descent (NGD) for effective parametric estimation of the worst-case data distribution lying in the neighborhood of training data, given the advantages of NGD in tackling high-dimensional optimization problems. The EEG decoding model optimized with this parametrically evolved data distribution improves its robustness and generalization towards unseen noise and data corruptions under real world decoding scenarios. We performed extensive evaluation of the proposed approach on datasets covering both motor imagery and emotion recognition tasks, with different types of robustness settings. The model significantly outperforms competitive state-of-the-art comparison methods on these challenging decoding benchmarks.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "eess.SP",
+      "url": "http://arxiv.org/abs/2612.35103v1",
+      "tags": [
+        "eess.SP",
+        "stochastic",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.35103",
+      "arxiv_id": "2612.35103v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.35431",
+      "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
+      "authors": [
+        "Angan Mukherjee",
+        "Victor M. Zavala"
+      ],
+      "abstract": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within complex physical structures. We propose a variational inference (VI) framework for PCML models (VI-PCML) that simultaneously estimates parameters and quantifies their uncertainty through a single optimization problem (a stochastic programming problem) that enforces the physics exactly for different parameter realizations. We also present a second-order method that solves a sequence of sample average approximations of the VI problem using a trust-region algorithm. We demonstrate the framework on a microkinetic model for CO oxidation, a continuous stirred-tank reactor, a membrane filtration process, and a vapor-liquid equilibrium model; here, the NNs learn unknown kinetic, fouling, and thermodynamic relations. We show that the second-order method converges in all case studies and requires about 27 times less computing time than the first-order Adam method on the same sample sets. We also find that VI-PCML recovers the physical parameters in the presence of NN closures, whereas incorrect physics lead to biased and overconfident posteriors, and that quantifying the uncertainty of the NN components remains challenging.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "stat.ML",
+      "url": "http://arxiv.org/abs/2612.35431v1",
+      "tags": [
+        "stat.ML",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.35431",
+      "arxiv_id": "2612.35431v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.35423",
+      "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+      "authors": [
+        "Jerry Bao"
+      ],
+      "abstract": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately $3\\times$ that of the optimal scheduler -- a relatively loose bound. In this paper, we investigate two fundamental open problems in LLM scheduling theory: 1) Does there exist any non-clairvoyant scheduler that approaches the optimal latency scheduler's performance? 2) How does one construct a scheduler that approaches the performance of the optimal latency scheduler? We prove that the answer to the first question, as it turns out, is \"no\". Subsequently, we introduce a clairvoyant polynomial-time scheduler called Time-Asymmetry, the very first LLM scheduling algorithm to provably approach the optimal latency scheduler's performance on nontrivial request workloads. Indeed, given that solving for the exact optimal scheduler is known to be strongly NP-hard, polynomial-time asymptotically optimal schedulers like Time-Asymmetry may be the best schedulers one can theoretically hope for. Finally, through simulations, we empirically demonstrate that Time-Asymmetry outperforms contemporary LLM scheduling algorithms that have some of the strongest proven latency guarantees at the time this paper was written. Moreover, the contemporary scheduling algorithms we benchmarked against were themselves clairvoyant, giving Time-Asymmetry no unique informational advantage.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.35423v1",
+      "tags": [
+        "cs.LG",
+        "scheduling",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.35423",
+      "arxiv_id": "2612.35423v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.34844",
+      "title": "Strong duality in nonconvex constrained programming via image space analysis and nonlinear cone separation",
+      "authors": [
+        "Jian-Wen Peng",
+        "Refail Kasimbeyli",
+        "Fabián Flores-Bazán",
+        "Jen-Chih Yao"
+      ],
+      "abstract": "We study strong duality for nonconvex optimization problems with equality or inequality constraints and an arbitrary, possibly discrete, geometric constraint set, with respect to the sharp augmented Lagrangian. Using image space analysis, we show that zero duality gap together with the existence of a dual solution holds if and only if the closed cone generated by the translated image set does not contain the downward vertical direction; equivalently, the perturbation function is calm at the origin. The dual solutions generate the conic surfaces that support this cone from below, the smallest exact penalty parameter with zero multiplier equals the cotangent of the angle between the cone and the downward direction, and nonzero multipliers may reduce it. Kasimbeyli's nonlinear cone separation theorem yields the sharp augmented Lagrangian obtained from weak conjugacy, strong duality and explicit dual solutions. We also give radial KKT conditions that are necessary and sufficient for global optimality, and sufficient conditions for calmness in terms of the data: radial differentiability of the objective together with radial growth of the constraint violation, and global error bounds. For mixed-integer and disjunctive programs with linear coupling constraints, we characterize exactness, allow nonconvex Lipschitz objectives and obtain the smallest exact penalty. As an application, we obtain exact terminal penalties for discrete-time optimal control with quantized controls or nonconvex costs. Counterexamples show that the hypotheses cannot be weakened; in particular, lower Lipschitz continuity of the data does not guarantee strong duality.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.34844v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.34844",
+      "arxiv_id": "2612.34844v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.34142",
+      "title": "Sensitivity of Electric Bus Fleet Schedules to Spatial and Temporal Charging Prices",
+      "authors": [
+        "Nathan Cho",
+        "Andrea Lodi",
+        "Anna Scaglione"
+      ],
+      "abstract": "Electricity prices that vary across stations and time give transit operators an incentive to adjust electric bus schedules. Under a fixed timetable, battery limits and shared station plug capacities, we measure the additional savings from reassigning passenger trips between buses once charging has already been optimized. We study 34 overlapping five-bus cases drawn from weekday schedules for one of Transdev Sverige's electric bus operations. We generate candidate trip assignments by column generation with a diving heuristic and solve a mixed-integer linear program to optimize charging times, locations and energy purchases for each assignment. In our main experiment, we double the price at each station during the five-minute intervals in which Transdev Sverige scheduled charging there. Reassigning trips lowers the daytime electricity cost in 23 of 34 cases. Deadhead distance increases in 21 of these cases and decreases in two. Across all 34 cases, reassignment yields a median cost saving of 6.44\\% and a median deadhead increase of 9.55\\%, relative to retaining the flat-price assignment under the same surcharge.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.34142v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.34142",
+      "arxiv_id": "2612.34142v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.33925",
+      "title": "An Efficient Physics-Guided Method for Large-Scale Unit Commitment",
+      "authors": [
+        "Yuntao JU",
+        "Jing Xu"
+      ],
+      "abstract": "Moving from hourly to 15-min day-ahead scheduling quadruples the number of binary variables for thermal commitment and pumped-storage modes. Within a fixed time budget, we seek a low-cost feasible schedule and a lower bound on the optimal cost. We coordinate thermal startups with pumpedstorage operation by checking reserve margins, ramp limits, reservoir headroom, and transmission flows. To reduce dispatch costs, we shift output between thermal units over consecutive intervals while respecting ramp and transmission limits. An aggregated linear program supplies prices for ranking units. We map these prices back to the 96 dispatch intervals and solve a dynamic program for each thermal and pumped-storage unit to evaluate a Lagrangian lower bound. We ran the method three times on each of eight systems. All 24 single-threaded cold starts yielded feasible schedules with computed relative gaps below 0.3% under the stated numerical checks. Median wall times ranged from 0.324 to 4.034 s. The largest synthetic system, with 1,500 thermal units, 144 pumped-storage units, and 80 monitored transmission interfaces, took a median of 0.555 s.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.33925v1",
+      "tags": [
+        "math.OC",
+        "scheduling",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.33925",
+      "arxiv_id": "2612.33925v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.35346",
+      "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+      "authors": [
+        "Matteo Rufolo",
+        "Dario Piga",
+        "Marco Forgione"
+      ],
+      "abstract": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the versatility of ASIA across ten benchmark problems from the Nonlinear Benchmark repository using a fixed search protocol and computational budget. For each benchmark, ASIA adapts its search strategy, proposing architectures and training procedures that range from physics-informed and grey-box models to black-box neural networks. The resulting models achieve performance competitive with the state of the art on nearly all benchmarks, demonstrating ASIA's ability to address heterogeneous nonlinear system identification problems.",
+      "date": "2026-12-21",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.35346v1",
+      "tags": [
+        "cs.AI",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.35346",
+      "arxiv_id": "2612.35346v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
