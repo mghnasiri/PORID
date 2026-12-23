@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:52:26.813265+00:00",
+  "publications": [
+    {
+      "id": "arxiv-2612.37582",
+      "title": "Pivot-rule-agnostic finite Gomory methods for pure- and mixed-integer linear optimization",
+      "authors": [
+        "Jon Lee"
+      ],
+      "abstract": "Gomory's finite cutting-plane methods order the solutions of a mixed- or pure-integer linear program lexicographically, and solve a sequence of linear programs with the lexicographic rule for choosing the leaving variable, which orders the basic solutions totally (thus preventing cycling), by the same order. Bland-type pivoting rules also prevent cycling, but they order the basic solutions only partially, and it is natural to seek a finite Gomory method that uses them. In Gomory's method, the lexicographic order amounts to perturbing the linear programs with a fixed sequence of vectors, one for each variable. We make the sequence adaptive, which decouples the lexicographic ordering of the integer solutions from the prevention of cycling. A new vector is added only when the current ones are all integral at the optimal solution, and the later vectors are removed when the optimal value of an earlier objective changes. Each perturbed linear program may then be solved by any LP algorithm that finds an optimal basis, for example, the primal simplex algorithm with Bland's rule. We prove finiteness for pure- and mixed-integer programs, in the mixed-integer case without assuming integral data, and give a family of examples in fixed dimension on which every fixed order of the coordinates needs exponentially many cuts, while the adaptive perturbation needs at most two. Our experiments, in exact arithmetic and with provably finite pivoting rules (not meant to compete with state-of-the-art mixed-integer solvers), measure what adaptive perturbations gain.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.37582v1",
+      "tags": [
+        "math.OC",
+        "linear-programming",
+        "integer-programming",
+        "multi-objective",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37582",
+      "arxiv_id": "2612.37582v1",
+      "score": 60.0
+    },
+    {
+      "id": "arxiv-2612.36252",
+      "title": "Certified Pareto Fronts for Multi-Objective Edge Coloring: Exact Dual Certificates, Kempe Search, and Proof-Carrying Branch and Bound",
+      "authors": [
+        "Om Amol Tathed",
+        "Md Abu Talhamainuddin Ansary",
+        "Bikash Chandra Nayak"
+      ],
+      "abstract": "This paper develops a certifying framework that computes trade-off solutions together with rigorous, independently checkable guarantees of their quality. A configuration linear program (LP) is formulated which provides dual certificates that bound the front at every trade-off level. LP rounding and Kempe-chain Pareto local search generate feasible solutions, including trade-offs missed by weighted-sum optimization. The certificates prove that every true Pareto point is approximated within a factor $1+\\varepsilon$ in every objective, and give a lower bound on the fraction of true hypervolume captured by the returned front. A decomposition of the certified gap explains why non-convex trade-offs can remain unresolved by scalarized relaxations. A proof-carrying branch and bound searches these remaining regions. An independent checker verifies the dual certificates and branching proofs using exact integer arithmetic, without an LP solver.   Experiments on $\\NInst$ benchmark instances yield mean certified $\\varepsilon$ values of $\\epsMeanSyn\\%$, $\\epsMeanPub\\%$, and $\\epsMeanSnd\\%$ for synthetic graphs, public graphs, and SNDlib networks, respectively, with SNDlib measured before branching. Branch and bound certifies exact fronts within the reference box on all $\\nBnb$ SNDlib networks. On random geometric and Erdős--Rényi graphs with approximately $10^5$ edges, the returned fronts provably capture at least $\\pct{\\qRggHundredK}\\%$ and $\\pct{\\qErHundredK}\\%$ of the true hypervolume, respectively, at a reference point equal to $1.1$ times each front's componentwise maximum. The framework makes the quality of approximate scheduling trade-offs independently auditable at scale.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.36252v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "scheduling",
+        "multi-objective",
+        "decomposition"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.36252",
+      "arxiv_id": "2612.36252v1",
+      "score": 60.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261520815",
+      "title": "EXPRESS: Design of a Non-Profit Telehealth-to-Hospital System for Specialized Services",
+      "authors": [
+        "Jin, L.",
+        "Zhao, H.",
+        "Petruzzi, N.",
+        "Yuan, Y.",
+        "Miyamoto, S."
+      ],
+      "abstract": "Reliable and equitable access to specialized public healthcare services is a challenge for society. We investigate the optimal design of a Telehealth-to-Hospital (T2H) system for a non-profit center that provides such a service to participating hospitals. If a hospital chooses to participate in the center’s system, then all patients visiting the hospital in need of the specialized service are treated remotely by the telehealth center with coordination from the hospital. The center’s design problem is to determine the service timeliness, two-part hospital fee policy, and corresponding staffing level to maximize total patient welfare subject to service, cost, and hospital participation constraints. This problem is inspired by a telehealth center that provides treatment for victims of sexual assault. We develop a two-stage Stackelberg game, first, to determine the center’s optimal solution and, second, to analyze the nuanced implications for external funding, which helps provide such services. Our calibrated numerical study based on real data complements our analytical results with additional insights. To the best of our knowledge, this is among the first studies designed to address the salient tradeoffs and financial challenges of a non-profit T2H telehealth system for specialized healthcare services. Among other things, our research demonstrates how efficient levels of external funding paired with well-designed fees can improve patient welfare through timely access to high-quality specialized healthcare services. Our work develops a much-needed model framework to provide these expensive yet critical public healthcare services to society.",
+      "date": "2026-12-22",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261520815",
+      "tags": [
+        "stochastic",
+        "healthcare-or",
+        "game-theory"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261520815",
+      "score": 55.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.37711",
+      "title": "Lower Bounds for the Weisfeiler--Leman Algorithm via Implicit Parity Systems",
+      "authors": [
+        "Radu Curticapean",
+        "Mingjun Liu",
+        "Daniel Neuen",
+        "Tim Seppelt"
+      ],
+      "abstract": "The $k$-dimensional Weisfeiler--Leman algorithm ($k$-WL) is a simple combinatorial algorithm that was originally designed as a heuristic for the graph isomorphism problem, but which also has surprising connections to areas such as logic, homomorphism counts, linear programming, proof complexity, (symmetric) algebraic complexity, and machine learning. In this work, we obtain several new lower bounds in the context of WL:   For every fixed $k \\geq 3$, whether two given graphs $G_0,G_1$ are distinguished by $k$-WL cannot be decided (unconditionally) in time $O(n^{k-1-\\varepsilon})$ for any $\\varepsilon > 0$. This lower bound almost matches the classical upper bound of $O(n^{k+1}\\log n)$. Also, when $k$ is part of the input, the problem is EXPTIME-complete and XP-complete.   The iteration number of $k$-WL is $Ω(n^{k-1})$. This improves over a previous lower bound of $Ω(n^{k/2})$ [JACM 2025] and precisely matches a recently obtained upper bound.   We obtain an almost optimal lower bound of $2^{Ω(n^{k-1})}$ on the witness size for homomorphism indistinguishability over the class of graphs of treewidth at most $k$, which is known to characterize $k$-WL.   All results are obtained via a unified framework. We introduce the notion of implicit parity systems, which are succinctly represented equation systems over $\\mathbb{F}_2$. For each implicit parity system with $k$ coordinate blocks, we construct a pair of graphs such that $k$-WL exactly simulates a unit propagation process of the underlying equation system. This unit propagation process is sufficiently general to allow modeling of arbitrary computations. We expect this machinery to have further applications in related areas such as proof complexity.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "cs.CC",
+      "url": "http://arxiv.org/abs/2612.37711v1",
+      "tags": [
+        "cs.CC",
+        "linear-programming",
+        "ml-for-or",
+        "constraint-programming"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37711",
+      "arxiv_id": "2612.37711v1",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1177-10591478261521696",
+      "title": "EXPRESS: Manufacturer Encroachment with Partial Vertical Ownership",
+      "authors": [
+        "Bao, L.",
+        "Yao, D.",
+        "Wu, X.",
+        "Yuan, Z."
+      ],
+      "abstract": "This paper studies the manufacturer’s encroachment strategy in the presence of partial vertical ownership (PVO). Specifically, we consider a two-tier supply chain, in which a downstream retailer holds partial ownership of its upstream manufacturer. Two types of ownership structure are explored: non-controlling PVO and controlling PVO. In each scenario, we build a stylized model and show that the PVO structures reshape the manufacturer’s equilibrium encroachment strategies. Relative to a fully decentralized supply chain, the ownership structure generates a coordination effect that lowers the retailer’s wholesale payment and expands her order quantity in the indirect channel. This effect makes the manufacturer less likely to encroach but more inclined to leverage this option as a credible threat, unless the direct selling cost is sufficiently low. In contrast to the conventional wisdom that the encroachment option is beneficial, we find that the encroachment value for the manufacturer hinges critically on the ownership structure. With the non-controlling PVO, the manufacturer may suffer a profit loss from possessing the encroachment option if the retailer’s ownership is relatively high. Such an encroachment trap, however, does not exist under the controlling PVO structure. Our analysis further reveals that the classic insight, that the retailer can only benefit from the encroachment option with a substantive sales advantage, no longer applies under the partial ownership structure. More interestingly, the bright side of encroachment for the retailer reveals contrasting patterns under the two PVO structures. Finally, we also derive implications for the system profit, consumer surplus and social welfare. These findings shed light on the encroachment incentives and implications from a novel perspective.",
+      "date": "2026-12-22",
+      "source": "M&SOM",
+      "source_detail": "M&SOM",
+      "url": "https://doi.org/10.1177/10591478261521696",
+      "tags": [
+        "stochastic",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.1177/10591478261521696",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    },
+    {
+      "id": "arxiv-2612.37570",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "authors": [
+        "Shengda Fan",
+        "Zihao Tang",
+        "Shengze Huang",
+        "Murong Ma",
+        "Haizhen Huang",
+        "Weiwei Deng",
+        "Yeyun Gong",
+        "Jian Jiao",
+        "Yankai Lin"
+      ],
+      "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.37570v1",
+      "tags": [
+        "cs.LG",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37570",
+      "arxiv_id": "2612.37570v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.37546",
+      "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
+      "authors": [
+        "Bikramjit Banerjee",
+        "Madan K. C"
+      ],
+      "abstract": "Mean-field RL and its variants have served as a foundation for scalable learning in many-agent systems. We note this approach has built-in assumptions of homogeneity (in the agents' knowledge of the joint action space) and that agents are able to observe the mean-field distribution. We propose a radically different approach--Value Anchored Master Equation-based modeling of joint actions (VAME)--that relaxes these assumptions. Instead of observing/estimating other agents' actions or the mean-fields directly, VAME agents estimate and track a latent representation of joint actions via particle filtering. To correct this estimation, VAME leverages the correlation between actions and rewards; agents observe the aggregate moments (mean and variance) of the MAS' rewards instead of joint actions, which does not require an assumption of homogeneity. We define a VAME-relevant solution concept--the moment matched Nash equilibrium (MMNE)--and prove its existence. We further prove that when restricted to mean-field games or decentralized mean-field games, MMNE coincides with the existing corresponding target concepts, viz., the classical mean-field Nash equilibrium (MFNE) and decentralized mean-field equilibrium (DMFE) respectively, under appropriate calibration assumptions. Experimental studies show VAME converging to similar-valued policies in self-play as the best-performing MFRL baseline methods. When the best learned policies are tested against other MFRL agents, we find statistically significant win-rate advantage for VAME in some cases but not others.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "cs.MA",
+      "url": "http://arxiv.org/abs/2612.37546v1",
+      "tags": [
+        "cs.MA",
+        "ml-for-or",
+        "game-theory"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37546",
+      "arxiv_id": "2612.37546v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "authors": [
+        "Heng You",
+        "Jinyi Liu",
+        "Haoran Li",
+        "Yuanliang Zhu",
+        "Hao Wei",
+        "Xiaoyong Chen",
+        "Qiyu Wu",
+        "Dong Li",
+        "Yan Zheng",
+        "Jianye Hao"
+      ],
+      "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.37536v1",
+      "tags": [
+        "cs.AI",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37536",
+      "arxiv_id": "2612.37536v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.37468",
+      "title": "Conformal Packet Delay Budget Estimation for TSN-5G Networks",
+      "authors": [
+        "Gourav Prateek Sharma"
+      ],
+      "abstract": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change. We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator. We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that conditions its calibration window on the operating condition to restore per-condition coverage. On a 5G delay trace from a simulated warehouse scenario, the localized estimator is the only method meeting the 99.9\\% target in every operating condition, while also achieving a lower average delay budget than static allocation.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "cs.NI",
+      "url": "http://arxiv.org/abs/2612.37468v1",
+      "tags": [
+        "cs.NI",
+        "stochastic",
+        "supply-chain"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37468",
+      "arxiv_id": "2612.37468v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.37320",
+      "title": "KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback",
+      "authors": [
+        "Zhiyang Qi",
+        "Fujio Toriumi",
+        "Michimasa Inaba"
+      ],
+      "abstract": "Psychological counseling is a complex, evolving interactive process: clients convey their states through words, facial expressions, voice, and pauses, and change emerges over multiple sessions. However, counseling datasets involving human participants remain scarce and predominantly text-only, and the few multimodal ones cover single sessions or cannot be redistributed due to privacy concerns. We present KokoroChat-M$^3$, a multimodal, multi-session Japanese counseling dataset with moment-level client feedback. To enable data sharing, recruited participants role-play clients following expert-revised scenarios, each holding three weekly sessions with the same professional counselor via online video calls. Since clients' moment-to-moment experiences are difficult to perceive from the outside, we obtain valuable first-person records of them, following Interpersonal Process Recall: after each session, clients review the recording and rate their state and reaction to the counselor's preceding utterance at 10 fixed and 10 self-selected time points. KokoroChat-M$^3$ comprises 135 sessions (106 hours) from 45 clients and 16 counselors, with 2,700 rated time points. Experiments on predicting these ratings show that the task is challenging even for state-of-the-art multimodal LLMs, and demonstrate the value of KokoroChat-M$^3$: both fine-tuning on it and drawing on the client's previous sessions improve the predictions.",
+      "date": "2026-12-22",
+      "source": "arXiv",
+      "source_detail": "cs.CL",
+      "url": "http://arxiv.org/abs/2612.37320v1",
+      "tags": [
+        "cs.CL",
+        "stochastic",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.37320",
+      "arxiv_id": "2612.37320v1",
+      "score": 50.0,
+      "mentions_solvers": [
+        "Xpress"
+      ]
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
