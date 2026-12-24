@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:51:29.856576+00:00",
+  "publications": [
+    {
+      "id": "crossref-10.1287-trsc.2025.0440",
+      "title": "Roads Before Routes: Algorithmic Design of Networks with Target Travel Impedance",
+      "authors": [
+        "Parks, S.",
+        "Silvestri, S.",
+        "Winkenbach, M."
+      ],
+      "abstract": "Road network design affects transportation efficiency, accessibility, and individual travel choice. However, isolating the influence of network structure through systematic, reproducible experiments remains elusive due to the complexity and limited variation of real-world networks. This work introduces a novel methodology for the rapid generation of stylized road networks with specified travel impedances, ensuring that travel distances and times realistically reflect those of actual cities. Our framework integrates two complementary graph generation algorithms that quickly produce networks with scale of mid-sized cities. We further propose extensions that allow users to fine-tune additional aspects of network structure. To demonstrate the utility of these networks, we validate their performance by comparing vehicle routing problem solutions on our generated graphs to those optimized on the real networks of Manhattan, NY; Cambridge, MA; and Evanston, IL. We find that the synthetic networks provide highly accurate estimates of real solution costs. This flexible methodology enables the creation of standardized testbeds for algorithm development, scenario analysis, and the training of transportation-focused machine learning models reliant on network topology.",
+      "date": "2026-12-24",
+      "source": "Transportation Science",
+      "source_detail": "Transportation Science",
+      "url": "https://doi.org/10.1287/trsc.2025.0440",
+      "tags": [
+        "network-optimization",
+        "vehicle-routing",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/trsc.2025.0440",
+      "score": 70.0
+    },
+    {
+      "id": "crossref-10.1287-trsc.2025.0581",
+      "title": "A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks",
+      "authors": [
+        "Mohan, V.",
+        "Er Raqabi, E.",
+        "Van Hentenryck, P."
+      ],
+      "abstract": "Ensuring that the right resource is available at the right location and time remains a major challenge for organizations operating large-scale logistics networks. The challenge comes from uneven demand patterns and the resulting asymmetric flow of resources across the arcs, which create persistent imbalances at the network nodes. Resource substitution among multiple, potentially composite and interchangeable, resource types is a cost-effective way to mitigate these imbalances. This leads to the resource substitution problem, a complex optimization problem both in theory and practice, which aims at determining the minimum number of resource substitutions from an initial assignment to minimize the overall network imbalance. In decentralized settings, where distributed schedulers pursue local objectives, achieving globally coordinated solutions becomes increasingly challenging. When substitution entails costs, effective prescriptions must also incorporate fairness and account for the individual preferences of schedulers. This paper presents a generic framework that combines operations research (OR) and machine learning (ML) to enable fair resource substitution in large networks. The OR component models and solves the resource substitution problem under a fairness lens. The ML component leverages historical data to learn historical substitution patterns and operational preferences, guide intelligent exploration of the decision space, and enhance computational efficiency by dynamically selecting the top-κ resources for each arc in the network. The framework produces a portfolio of high-quality solutions that provide decision-makers with satisfactory trade-offs. The proposed framework is applied to the network of one of the world’s largest package delivery companies, which serves as the primary motivation for this research. Computational results demonstrate substantial improvements over state-of-the-art methods, including an 80% reduction in model size and a 90% decrease in execution time while preserving solution quality. Computational experiments further demonstrate that the framework can be repeatedly deployed in a rolling-horizon setting, maintaining high-quality, fair recommendations over successive planning periods.",
+      "date": "2026-12-24",
+      "source": "Transportation Science",
+      "source_detail": "Transportation Science",
+      "url": "https://doi.org/10.1287/trsc.2025.0581",
+      "tags": [
+        "ml-for-or",
+        "supply-chain",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1287/trsc.2025.0581",
+      "score": 65.0
+    },
+    {
+      "id": "arxiv-2612.39243",
+      "title": "New Approximation Guarantees and Integrality Gaps for Discrete-Time Joint Replenishment",
+      "authors": [
+        "Ulysse Hennebelle",
+        "Danny Segev"
+      ],
+      "abstract": "The joint replenishment problem is one of the most fundamental models in deterministic inventory theory. Its discrete-time formulation has attracted sustained interest since the 1960s, accumulating extensive literature on mixed-integer programming solutions, tailor-made algorithms for structured instances, practical heuristics, complexity results, and rigorous approximation guarantees. In the latter context, following a burst of exciting advances by Levi et al.~(MOR~2006), Levi et al.~(MS~2008), and Bie{ń}kowski et al.~(SODA~2014), culminating in a polynomial-time $1.791$-approximation, further progress has not been witnessed.   In this paper, we propose a new approach for lifting probabilistic LP-rounding ideas, originally developed in relation to the stylized ``deadline'' setting, to address arbitrary monotone holding costs. Our approach leads to a substantial improvement on state-of-the-art guarantees, approximating the general joint replenishment problem within a factor of \\(\\frac{e}{e-1} \\approx 1.582\\) of optimal, while providing the same upper bound on the integrality gap of its classical relaxation. In the opposite direction, we raise the currently best known lower bound on this gap from a computer-assisted \\(1.245\\) to a paper-verifiable \\( \\frac{ 4 }{ 3 }\\). Our construction is inspired by sampling techniques for constraint satisfaction problems, allowing us to generate problem instances that exhibit useful pseudorandom properties.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.39243v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "supply-chain",
+        "constraint-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.39243",
+      "arxiv_id": "2612.39243v1",
+      "score": 60.0
+    },
+    {
+      "id": "arxiv-2612.39417",
+      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
+      "authors": [
+        "Zihao Guo",
+        "Yiding Shi",
+        "Xia Jiang",
+        "Yaoxin Wu",
+        "Jie Gao",
+        "Andrea Araldo",
+        "Awais Hussain Sani",
+        "Nassima Ould-Ouali",
+        "Mounîm El-Yacoubi"
+      ],
+      "abstract": "Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants. Hybrid Genetic Search (HGS) has emerged as a state-of-the-art metaheuristic framework for many VRP variants. However, its performance still depends heavily on manually designed search operators and empirical parameter tuning, limiting its ability to adapt automatically to complex and diverse problem settings. To address the limitation, we propose EvoHGS, a large language model (LLM)-guided evolutionary framework that automatically improves HGS across the VRP family. EvoHGS integrates LLM-based heuristic generation with evolutionary search, allowing candidate HGS operators to be generated, evaluated, selected, and refined through an iterative optimization process. To further align generation with downstream search performance, EvoHGS uses feedback collected during evolution to finetune the LLM via reinforcement learning. This enables the model to progressively produce operators that are better adapted to the search dynamics of HGS across VRP variants. Experiments on multiple VRP variants show that EvoHGS consistently outperforms the original HGS baseline at the scale used for evolution, remains competitive when the evolved operators are applied to larger instances, and demonstrates promising zero-shot generalization to unseen VRP variants.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "cs.NE",
+      "url": "http://arxiv.org/abs/2612.39417v1",
+      "tags": [
+        "cs.NE",
+        "metaheuristics",
+        "vehicle-routing",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.39417",
+      "arxiv_id": "2612.39417v1",
+      "score": 60.0
+    },
+    {
+      "id": "arxiv-2612.38529",
+      "title": "Disruptions in Supply Chains: Definition, Origins, and Assessment Measures",
+      "authors": [
+        "Hossein Mirzaee"
+      ],
+      "abstract": "Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying implications for how performance benchmarks and recovery targets should be defined in practice.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.38529v1",
+      "tags": [
+        "math.OC",
+        "supply-chain",
+        "constraint-programming",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.38529",
+      "arxiv_id": "2612.38529v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.39629",
+      "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
+      "authors": [
+        "Ya Zhou",
+        "Mengyu Duan",
+        "Xiangjie Li",
+        "Zhaohong Sun",
+        "Huaibing Cheng",
+        "Jing Yuan"
+      ],
+      "abstract": "Deep learning has substantially advanced automated electrocardiogram (ECG) analysis, with recent approaches increasingly leveraging large-scale pretraining. However, large-scale pretraining often requires substantial training data and computational resources. In this work, we propose ELA-ECG, a two-stage framework that combines expert learning and aggregation for ECG classification without relying on large-scale pretraining. In the first stage, we develop tailored training strategies for xresnet1d-based ECG models to obtain strong ECG-specific experts. In the second stage, we develop an expert aggregation network that integrates multiple experts using dense and sparse aggregation strategies. Extensive experiments on the PTB-XL and EchoNext benchmarks, comprising 21,799 and 82,543 ECG recordings, respectively, demonstrate the effectiveness of ELA-ECG. The dense variant, with 9.6 million active parameters, achieves state-of-the-art performance among 14 recent methods on six of the seven evaluated multi-label classification tasks, while the sparse variant ranks among the top three methods with approximately 1 million active parameters. These results demonstrate the potential of expert learning and aggregation as an alternative to large-scale pretraining for effective ECG classification.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.39629v1",
+      "tags": [
+        "cs.LG",
+        "stochastic",
+        "ml-for-or",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.39629",
+      "arxiv_id": "2612.39629v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.39539",
+      "title": "From Observed Trade-Offs to Learned Behavior in Autonomous Driving",
+      "authors": [
+        "Mohammad Elayan",
+        "Yongju Kim",
+        "Soyoung Ahn",
+        "Wissam Kontar"
+      ],
+      "abstract": "Autonomous vehicles (AVs) in mixed traffic face a fundamental tension: risk, flow, and smoothness compete at every timestep, and the right balance depends on context. Most control approaches collapse this tension into a single scalar objective shaped by engineering judgment. This paper takes a different path. We extract behavioral trade-offs from naturalistic AV trajectory data, formalize them as an empirical Pareto surface, and let a reinforcement learning agent discover how to navigate them. Six metrics spanning three behavioral alignment dimensions are reformulated for real-time computation from kinematic observables alone. A reinforcement learning agent then learns to modulate car-following behavior within a behaviorally heterogeneous AV population, guided not by prescribed targets but by what real vehicles have demonstrated is achievable. The resulting policy improved all three dimensions and reduced both individual and co-occurring violations. When deployed without retraining on five unseen scenarios spanning the Highway Capacity Manual facility hierarchy, it adapted its strategy to each context, producing behaviors that were neither programmed nor encountered during training but emerged from a reward signal grounded in observed driving.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "cs.ET",
+      "url": "http://arxiv.org/abs/2612.39539v1",
+      "tags": [
+        "cs.ET",
+        "stochastic",
+        "ml-for-or",
+        "multi-objective"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.39539",
+      "arxiv_id": "2612.39539v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.38551",
+      "title": "Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations",
+      "authors": [
+        "Weicheng Liu",
+        "Di Liu",
+        "Zhanhe Li",
+        "Mengkai Hu",
+        "Chao Lu"
+      ],
+      "abstract": "Power system transients vary with renewable output and combinations of contingencies and network topologies. Neural predictors often encode nonlinear device dynamics and scenario-specific electrical coupling jointly, limiting generalization. For cross-scenario prediction from limited data, we propose a hierarchical neural structured differential equation (HNSDE) network based on node-network coupling. Physical-state neural nodes learn nonlinear device responses to electrical excitation across scenarios. An analytical electrical fusion operator senses nodal port characteristics and determines cross-node information propagation from each scenario's power balance. Residual-propagation learning complements multiscenario trajectory supervision to limit long-term accumulation of one-step errors. With fixed neural parameters, HNSDE accurately predicts trajectories for unseen nine-bus topologies and large shifts in generation and load on the Guangdong grid. For these unseen generation and load patterns, the normalized root-mean-square error in electromechanical states is 0.216%. When all methods use the same small training set per system, HNSDE's relative rotor-angle root-mean-square errors in unseen scenarios are 0.524 mrad (nine-bus system) and 0.394 mrad (Guangdong grid). Across both systems, relative reductions average approximately 94% versus the graphical deep operator network (G-DeepONet) and 98% versus the graph neural network coupled with a Fourier neural operator (GNN-FNO). HNSDE screens 1,710 Guangdong contingencies without false alarms or missed detections. Batch prediction of 1,024 trajectories on an A800 yields an approximately 4,759-fold speedup over sequential time-domain simulation.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "eess.SY",
+      "url": "http://arxiv.org/abs/2612.38551v1",
+      "tags": [
+        "eess.SY",
+        "stochastic",
+        "ml-for-or",
+        "constraint-programming"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.38551",
+      "arxiv_id": "2612.38551v1",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.39751",
+      "title": "Continuous Best-Response Dynamics in Concave Games",
+      "authors": [
+        "Abheek Ghosh"
+      ],
+      "abstract": "We study the convergence of continuous best-response dynamics in concave games. Each player continuously adjusts her action toward a best response. We consider both the standard version of these dynamics, in which all players adjust at the same speed, and a generalization with player-specific speeds.   To prove convergence, we use five main techniques. (i) Bendixson's criterion gives convergence for two players with scalar actions and unique, continuous best responses, and we use a higher-dimensional extension for games with more players but limited interaction. (ii) The Nash gap, a weighted sum of the players' gains from best responding, decreases to zero in socially concave games when the speeds are equal, and we adapt it to monotone games with bilinear interactions. (iii) A Lyapunov function based on spherical inversion gives convergence in aggregative games under two conditions on the best responses. (iv) Comparing each player's best response with her own future actions gives convergence in congestion games under a condition on the delays. (v) Contraction under budget constraints gives convergence in some games in which each player divides a budget among several resources. Most of these results hold even for player-specific speeds. To show that convergence can fail, we construct games that have a unique Nash equilibrium and an attracting periodic orbit.   We study socially concave, monotone, potential, and aggregative games, as well as games with strategic complements. Our applications include Tullock contests, the Kelly mechanism, Cournot competition, Lottery Blotto, Trading Post, charitable giving, local public goods, networks of bilateral conflicts, and congestion games, including routing on networks. For many of these games, both the distance to the limit and the Nash gap decay exponentially. In several cases, our constructions show that the conditions for convergence are sharp.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "cs.GT",
+      "url": "http://arxiv.org/abs/2612.39751v1",
+      "tags": [
+        "cs.GT",
+        "multi-objective",
+        "game-theory"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.39751",
+      "arxiv_id": "2612.39751v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.39687",
+      "title": "The Value of Information and the Distributionally Robust Solution",
+      "authors": [
+        "Kevin-Martin Aigner",
+        "Martin Betz",
+        "Florian Rösel",
+        "Lars Weidner"
+      ],
+      "abstract": "Distributionally robust optimization (DRO) minimizes the worst-case expected cost over an ambiguity set. Solving it can be expensive, and whether its decision improves on the nominal decision, which is optimal for an estimated distribution, is unclear beforehand. We ask how much replacing the nominal decision lowers its worst-case expected cost, and how much knowing the true distribution is worth. We formulate DRO versions of classical quantities of stochastic programming and arrange them in a taxonomy by the information available. The amount by which the worst-case expected cost of the nominal decision exceeds its nominal cost decomposes into three nonnegative parts: the gain from switching to the DRO decision, the gain from knowing the true distribution, and a part caused by the ambiguity set alone. Without solving the DRO problem, we bound the first part using stochastic problems. The second part limits how tight these bounds can be. Using minimax theorems and stochastic orders, we give conditions under which it vanishes, so that a single stochastic problem has the same optimal value as the DRO problem. At a tolerance of 1 percent of nominal cost, our tests avoid a DRO solve in 314 of 320 synthetic capacity planning runs and are faster in 288. On published models, they avoid it in 158 of 162 unit commitment runs but are faster in only 24. In facility location, they are faster in 13 of 26 runs, including all six in which the DRO solve misses the tolerance within the time limit.",
+      "date": "2026-12-23",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.39687v1",
+      "tags": [
+        "math.OC",
+        "stochastic",
+        "facility-location"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.39687",
+      "arxiv_id": "2612.39687v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
