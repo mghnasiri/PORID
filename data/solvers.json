@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:51:29.340182+00:00",
+  "generated_at": "2026-12-25T14:42:33.705137+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -264,7 +264,7 @@
       ],
       "pypi_package": "highspy",
       "github_repo": "ERGO-Code/HiGHS",
-      "github_stars": 2023,
+      "github_stars": 2025,
       "description": "High-performance open-source solver for LP, MIP, and QP. Fastest open-source LP solver. Actively developed with frequent releases. Interior point method (HiPO) added in 2026.",
       "when_to_use": [
         "Need a free solver with no licensing restrictions",
@@ -345,13 +345,13 @@
         }
       ],
       "recent_changes": "Patch release v1.16.1 fixes:\r\n\r\n## Code changes\r\n\r\n- MIP presolve and solver bugs that could give a wrong \"infeasible\" or a suboptimal \"optimal\" result ([PR #3819](https://github.com/ERGO-Code/HiGHS/p",
-      "github_open_issues": 194,
+      "github_open_issues": 197,
       "github_recent_prs": [
+        "Check readModel and run status in the first highspy example",
+        "Use current method names for model dimensions and nonzeros",
+        "Use the .lp extension in the Python readModel example",
         "Add deterministic LP-budgeted root-separation graph neighborhood heuristic",
-        "Fix C API presolve status constants and add Highs_getModelPresolveStatus",
-        "Initialize HighsRunDataStruct::valid to false",
-        "Mirror print for contrained MIP solver in unconstrained MIP solver ",
-        "Build fetched OpenBLAS statically and hide its symbols (Issue #3983)"
+        "Fix C API presolve status constants and add Highs_getModelPresolveStatus"
       ],
       "pypi_monthly_downloads": -93
     },
@@ -361,8 +361,8 @@
       "vendor": "Zuse Institute Berlin (ZIB)",
       "website": "https://www.scipopt.org",
       "docs_url": "https://www.scipopt.org/doc/html/",
-      "current_version": "10.1.0",
-      "release_date": "2026-09-18",
+      "current_version": "10.1.1",
+      "release_date": "2026-12-24",
       "license_type": "open-source",
       "license_spdx": "Apache-2.0",
       "open_source": true,
@@ -457,7 +457,7 @@
           "source": "SCIP annual report"
         }
       ],
-      "recent_changes": "Features\r\n--------\r\n\r\n- added command line option `-t` to specify the number of threads, which triggers concurrent solving via `SCIPsolveConcurrent()`\r\n\r\nPerformance improvements\r\n--------------------",
+      "recent_changes": "\r\n<img width=\"512\" height=\"512\" alt=\"scippy_xmas2\" src=\"https://github.com/user-attachments/assets/2284f4a3-1c9b-4859-a4e5-63b2922b68c3\" />\r\n\r\n\r\nFixed bugs\r\n----------\r\n\r\n- consider all binary objecti",
       "github_open_issues": 76,
       "github_recent_prs": [
         "Respect modifiable constraints in logicor presolving",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14727,
+      "github_stars": 14842,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 130,
+      "github_open_issues": 136,
       "github_recent_prs": [
+        "sat: test reasons of conflicts below the current level",
+        "[FlatZinc] Fix the arg_max checker with a constant index",
+        "[CP-SAT] Fix presolve of duplicate optional intervals sharing a literal",
         "sat: Infer partial cumulative cuts via SharedClasses and drop jobshop…",
-        "glop: use unit squared norm for zero columns in PrimalEdgeNorms",
-        "[CP-SAT] Fix 2D packing conflict sizes when the box is rescaled",
-        "Expand CP-SAT constraints when presolve runs zero iterations",
-        "bazel: export from google3"
+        "glop: use unit squared norm for zero columns in PrimalEdgeNorms"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -1131,14 +1131,14 @@
         "python"
       ],
       "recent_changes": "## What's new in CVXPY 1.10\n\n**Reuse compilation across more solves.** If you solve the same problem with different parameter values, CVXPY can now skip repeated canonicalization for some models that ",
-      "github_stars": 6443,
-      "github_open_issues": 251,
+      "github_stars": 6444,
+      "github_open_issues": 257,
       "github_recent_prs": [
-        "Validate objective/weight lengths, non-empty inputs, and positive gamma in scalarize",
-        "Canonicalize batched matrix products in DGP one matrix pair at a time",
-        "Defer the length sublevel set for expressions of the bisection parameter",
-        "Invert even powers of nonpositive arguments with the negative root in DQCP",
-        "Report SOC for abs and norms of complex arguments in ProblemForm"
+        "Fix wrong DQCP results when a subproblem hits an iteration limit",
+        "Remove the automatic Claude review workflow",
+        "Simplify applying parameters to the reduced tensors",
+        "Default all parameterized DPP problems to COO",
+        "[1.10.x] Treat CVXPY_DEFAULT_CANON_BACKEND=DIFFENGINE as a preference"
       ],
       "pypi_monthly_downloads": -30
     },
@@ -1256,7 +1256,7 @@
         "interior-point"
       ],
       "recent_changes": "- Fixed issue where Ipopt exceptions could not been caught from other libraries on macOS with clang when Ipopt or the other library was build with `-fvisibility=hidden`.\r\n- Call `MPI_Init()` with NULL",
-      "github_stars": 1810,
+      "github_stars": 1812,
       "github_open_issues": 48,
       "github_recent_prs": [
         "Add IPOPT_OVERRIDE macro and annotate overriding methods",
@@ -1319,7 +1319,7 @@
         "metaheuristic"
       ],
       "recent_changes": "This release is jam-packed with performance improvements, bug fixes, and we've also brought a feature or two. Our quickstarts have been fully converted to use the new service module, and we have also ",
-      "github_stars": 1906,
+      "github_stars": 1908,
       "github_open_issues": 121,
       "github_recent_prs": [
         "docs: clarify what the Platform certifications cover",

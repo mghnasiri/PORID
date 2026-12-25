@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:42:34.296535+00:00",
+  "publications": [
+    {
+      "id": "crossref-10.1287-trsc.2025.0440",
+      "title": "Roads Before Routes: Algorithmic Design of Networks with Target Travel Impedance",
+      "authors": [
+        "Parks, S.",
+        "Silvestri, S.",
+        "Winkenbach, M."
+      ],
+      "abstract": "Road network design affects transportation efficiency, accessibility, and individual travel choice. However, isolating the influence of network structure through systematic, reproducible experiments remains elusive due to the complexity and limited variation of real-world networks. This work introduces a novel methodology for the rapid generation of stylized road networks with specified travel impedances, ensuring that travel distances and times realistically reflect those of actual cities. Our framework integrates two complementary graph generation algorithms that quickly produce networks with scale of mid-sized cities. We further propose extensions that allow users to fine-tune additional aspects of network structure. To demonstrate the utility of these networks, we validate their performance by comparing vehicle routing problem solutions on our generated graphs to those optimized on the real networks of Manhattan, NY; Cambridge, MA; and Evanston, IL. We find that the synthetic networks provide highly accurate estimates of real solution costs. This flexible methodology enables the creation of standardized testbeds for algorithm development, scenario analysis, and the training of transportation-focused machine learning models reliant on network topology.",
+      "date": "2026-12-24",
+      "source": "Transportation Science",
+      "source_detail": "Transportation Science",
+      "url": "https://doi.org/10.1287/trsc.2025.0440",
+      "tags": [
+        "network-optimization",
+        "vehicle-routing",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/trsc.2025.0440",
+      "score": 70.0
+    },
+    {
+      "id": "crossref-10.1287-trsc.2025.0581",
+      "title": "A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks",
+      "authors": [
+        "Mohan, V.",
+        "Er Raqabi, E.",
+        "Van Hentenryck, P."
+      ],
+      "abstract": "Ensuring that the right resource is available at the right location and time remains a major challenge for organizations operating large-scale logistics networks. The challenge comes from uneven demand patterns and the resulting asymmetric flow of resources across the arcs, which create persistent imbalances at the network nodes. Resource substitution among multiple, potentially composite and interchangeable, resource types is a cost-effective way to mitigate these imbalances. This leads to the resource substitution problem, a complex optimization problem both in theory and practice, which aims at determining the minimum number of resource substitutions from an initial assignment to minimize the overall network imbalance. In decentralized settings, where distributed schedulers pursue local objectives, achieving globally coordinated solutions becomes increasingly challenging. When substitution entails costs, effective prescriptions must also incorporate fairness and account for the individual preferences of schedulers. This paper presents a generic framework that combines operations research (OR) and machine learning (ML) to enable fair resource substitution in large networks. The OR component models and solves the resource substitution problem under a fairness lens. The ML component leverages historical data to learn historical substitution patterns and operational preferences, guide intelligent exploration of the decision space, and enhance computational efficiency by dynamically selecting the top-κ resources for each arc in the network. The framework produces a portfolio of high-quality solutions that provide decision-makers with satisfactory trade-offs. The proposed framework is applied to the network of one of the world’s largest package delivery companies, which serves as the primary motivation for this research. Computational results demonstrate substantial improvements over state-of-the-art methods, including an 80% reduction in model size and a 90% decrease in execution time while preserving solution quality. Computational experiments further demonstrate that the framework can be repeatedly deployed in a rolling-horizon setting, maintaining high-quality, fair recommendations over successive planning periods.",
+      "date": "2026-12-24",
+      "source": "Transportation Science",
+      "source_detail": "Transportation Science",
+      "url": "https://doi.org/10.1287/trsc.2025.0581",
+      "tags": [
+        "ml-for-or",
+        "supply-chain",
+        "survey"
+      ],
+      "type": "publication",
+      "doi": "10.1287/trsc.2025.0581",
+      "score": 65.0
+    },
+    {
+      "id": "crossref-10.1287-trsc.2025.0501",
+      "title": "Transportation and Production Planning for Open-Pit Coal Mines",
+      "authors": [
+        "Zhen, L.",
+        "Tan, Z.",
+        "Yang, L."
+      ],
+      "abstract": "This paper presents an integrated decision problem involving transportation and production planning for an autonomous open-pit coal mine equipped with a road network, autonomous dump trucks, electric shovels, and crushing stations for raw coal and waste. The objective of this decision problem is to minimize the total number of deployed trucks by deciding the travel loops for the trucks, the transportation schedules for raw coal and waste along the loops, and the production plans for commercial coals with different calorific values. Based on mixed-integer linear programming, a novel route-based model is proposed for the problem, which differs from the widely used vertex-based modeling technique. Moreover, to solve the proposed model efficiently in large-scale instances, a branch-and-price methodology-based exact algorithm is devised, along with a column selection method based on machine learning over Riemannian manifolds and a novel multiway tree-based branching strategy. Considering a real coal mine in Inner Mongolia, China, computational experiments are conducted to confirm the efficiency of the proposed novel exact algorithm and route-based model. Additionally, managerial insights are gained by performing sensitivity analyses on the proposed model and algorithm based on real data from the coal mine.\n                  Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0501 .",
+      "date": "2026-12-24",
+      "source": "Transportation Science",
+      "source_detail": "Transportation Science",
+      "url": "https://doi.org/10.1287/trsc.2025.0501",
+      "tags": [
+        "linear-programming",
+        "integer-programming",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.1287/trsc.2025.0501",
+      "score": 55.0
+    },
+    {
+      "id": "crossref-10.1002-net.70097",
+      "title": "Minimum Cost Network Flow With Interval Capacities: The Worst‐Case Scenario",
+      "authors": [
+        "Rada, M.",
+        "Hladík, M.",
+        "Radová Garajová, E.",
+        "Carrabs, F.",
+        "Cerulli, R.",
+        "D'Ambrosio, C."
+      ],
+      "abstract": "ABSTRACT\n                  We study the problem of determining the worst optimal value and characterizing the corresponding worst‐case scenarios in minimum cost network flow problems with interval uncertainty in arc capacities. In this setting, each capacity can take any value within its specified lower and upper bounds. We prove that computing the worst optimal value is a strongly NP‐hard problem and remains NP‐hard even when restricted to series–parallel graphs. Further, we propose a mixed‐integer linear programming formulation that computes the exact worst optimal value, as well as a pseudopolynomial‐time algorithm designed for the special case of series–parallel graphs. We also examine the structural properties of the most extremal worst‐case scenarios and show that the arcs whose capacities are not fixed at their interval bounds form a forest. This result establishes an upper bound on the number of such arcs, which we show to be tight by constructing a class of instances in which the bound is attained. Finally, we investigate the more‐for‐less paradox in minimum cost network flow problems with interval capacities, which occurs in instances where increasing the required flow leads to a decrease in the worst‐case optimal cost. We provide a necessary condition for this phenomenon based on augmenting paths and establish an equivalent characterization for complete graphs. In addition, we discuss the properties of the cost matrices immune against the paradox and prove that deciding whether a given cost matrix has this property is a strongly co‐NP‐hard problem.",
+      "date": "2026-12-24",
+      "source": "Networks",
+      "source_detail": "Networks",
+      "url": "https://doi.org/10.1002/net.70097",
+      "tags": [
+        "linear-programming",
+        "network-optimization",
+        "stochastic"
+      ],
+      "type": "publication",
+      "doi": "10.1002/net.70097",
+      "score": 55.0
+    },
+    {
+      "id": "arxiv-2612.40849",
+      "title": "Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers",
+      "authors": [
+        "Qichao Cao",
+        "Lidong Guo",
+        "Zongnan Jiang",
+        "Changqing Wang",
+        "Bo Zeng"
+      ],
+      "abstract": "Artificial intelligence data centers are expanding rapidly,   and their load fluctuations can stress grid infrastructure.   A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained   independently of control, and lower prediction error does not   necessarily reduce operating cost. To combine the two processes,   we propose closed-loop decision-focused learning (DFL) for   MPC of HESS. A predictor is trained to minimize realized   operating costs, accounting for how predictions affect executed control actions and, through state evolution, subsequent dispatch decisions.   We replace the mixed-integer dispatch problem with a convex   quadratic program (CQP) obtained by relaxing charge--discharge   constraints and adding an auxiliary energy upper bound.   Under sufficient cost-weight conditions, the CQP has a unique   optimal point which satisfies charge--discharge complementarity.   We derive a conservative mapping of this dispatch policy for   backward propagation through the closed loop and a computable   bound on the CQP's optimal-value gap to the original formulation.   Simulations using held-out GPU power traces from MIT Supercloud   show that DFL achieves a significant reduction in the mean realized dispatch   cost relative to a predictor trained with mean squared error.",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.40849v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "constraint-programming"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.40849",
+      "arxiv_id": "2612.40849v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.40346",
+      "title": "A Case for Forecast-Free Energy Management in Campus and AI Data Center Microgrids Using Online Convex Learning",
+      "authors": [
+        "Fuat Can Beylunioglu",
+        "Mostafa Farrokhabadi",
+        "Samira Ebrahimi Kahou"
+      ],
+      "abstract": "University campus microgrids and data centers with dispatchable generation require scheduling of local generators and battery storage under uncertain operating conditions. Predict-and-optimize-based controllers for this task can be expensive to deploy due to forecasting requirements and repeatedly solved optimization problems. This study examines online convex learning (OCL), a lightweight feedback-based approach that does not require forecasts and supports frequent updates as a competitive alternative. The model is benchmarked against forecaster-based, persistence-based, and perfect-information rolling-horizon mixed-integer quadratic programming (MIQP) controllers for squared grid-exchange minimization as a proxy for self-consumption maximization. Campus demand and photovoltaic (PV) data are examined alongside synthetic AI data center loads representing inference and training workloads, with sub-hourly load fluctuations derived from residential energy and GPU power measurements. Experiments vary base power generation, battery sizing, within-hour variability, forecast accuracy, and update frequency. The results show that OCL matches or outperforms forecaster-based MIQP on campus demand once base generation capacity reaches median net demand and on AI inference demand over most of the tested range, and performs on par with it on AI training demand. In these ranges, alternating periods of surplus and deficit create opportunities for battery actions to substantially reduce grid exchanges, and more frequent feedback improves OCL's response to short-term fluctuations. OCL's superior performance in experiments without storage indicates that the advantage of the perfect-information benchmark stems mainly from scheduling the battery with hindsight.",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.40346v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "scheduling"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.40346",
+      "arxiv_id": "2612.40346v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.40112",
+      "title": "A Two-Stage Chance-Constrained Programming Approach to Wavelength Dimensioning of WDM Networks",
+      "authors": [
+        "Haoyuan Xue",
+        "Merve Bodur",
+        "Maryam Daryalal"
+      ],
+      "abstract": "Wavelength dimensioning is a core resource-allocation problem in wavelength-division multiplexed (WDM) optical backbone networks. Moving beyond deterministic traffic and uniform provisioning, we formulate a two-stage chance-constrained mixed-integer program. First-stage decisions choose a non-uniform wavelength structure on each link, with service reliability enforced by a joint chance constraint on the blocking rate. In recourse, a routing and wavelength assignment (RWA) model determines whether each scenario meets the blocking target, enabling a network-level reliability assessment. To overcome the combinatorial complexity and wavelength symmetry of the sample average approximation, we develop a theoretically grounded two-phase branch-and-cut algorithm. To decouple capacity placement from wavelength continuity, Phase I solves a pooled capacity relaxation for tight lower bounds, while Phase II leverages the resulting feasibility cuts across scenarios to guide wavelength-compatible design construction and accelerate convergence. On instances from real topologies, our method delivers high service quality with markedly less capacity: on average, non-uniform designs save over 20% versus uniform provisioning, flexible RWA recourse saves over 15% versus shortest-path routing, and chance constraints cut capacity by more than 7% relative to a conservative single-scenario baseline. Sensitivity analyses quantify trade-offs among reliability, capacity cost, and key parameters.",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "source_detail": "math.OC",
+      "url": "http://arxiv.org/abs/2612.40112v1",
+      "tags": [
+        "math.OC",
+        "integer-programming",
+        "stochastic"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.40112",
+      "arxiv_id": "2612.40112v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.41437",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin",
+        "Chunyang Zhu",
+        "Zhen Guo",
+        "Zhanpeng Huang",
+        "Ranwen Jia",
+        "Caizimu Shen",
+        "Jialin Zhang",
+        "Xu Fu",
+        "Lei Ke",
+        "Zhijun Chen",
+        "Yanghao Li",
+        "Wenhao Tang",
+        "Wenbo Li",
+        "Yinuo Chen",
+        "Qi Yao",
+        "Ke Yang",
+        "Weiyang Wang",
+        "Shengbang Liu",
+        "Yufan Chen",
+        "Haoyang Yu",
+        "Tianlin Li",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Feng Gao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "source_detail": "cs.RO",
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "tags": [
+        "cs.RO",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.41437",
+      "arxiv_id": "2612.41437v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.41298",
+      "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+      "authors": [
+        "Jiaqi Wen",
+        "Xi Chen",
+        "Laixi Shi",
+        "Jianyi Yang"
+      ],
+      "abstract": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:Φ-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts.",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "source_detail": "cs.LG",
+      "url": "http://arxiv.org/abs/2612.41298v1",
+      "tags": [
+        "cs.LG",
+        "stochastic",
+        "ml-for-or"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.41298",
+      "arxiv_id": "2612.41298v1",
+      "score": 50.0
+    },
+    {
+      "id": "arxiv-2612.41227",
+      "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+      "authors": [
+        "Arooj Arif",
+        "Tobias Hartung",
+        "Elena Botoeva",
+        "Alexandros Koliousis"
+      ],
+      "abstract": "Deep learning models remain vulnerable to input perturbations, particularly when multiple corruptions co-occur. Compositional robustness testing poses two challenges: the combinatorial growth of the perturbation space and identifying configurations that expose model weaknesses without severely distorting the inputs. We present Parrot, a Pareto-guided framework for configuration-level compositional robustness testing. Parrot formulates testing as bi-objective optimisation, jointly maximising performance degradation and input fidelity, measured using modality-specific metrics. Using NSGA-II as its default optimiser, Parrot approximates the global Pareto front of a discrete multi-perturbation space. Across four benchmarks spanning vision, natural language, and code generation, with two fidelity metrics per benchmark (SSIM and KID for vision; chrF and BERT-F1 for language and code), Parrot achieves mean final Pareto front recall (Coverage) of 98-100% and mean penalised recovery costs (Space) of 49-78% of the configuration space, reported as rounded means over ten search seeds. Structural queries further uncover local Pareto fronts, revealing region-specific trade-offs involving configurations dominated globally or excluded from global Pareto analysis, while reusing previous evaluations.",
+      "date": "2026-12-24",
+      "source": "arXiv",
+      "source_detail": "cs.AI",
+      "url": "http://arxiv.org/abs/2612.41227v1",
+      "tags": [
+        "cs.AI",
+        "ml-for-or",
+        "multi-objective"
+      ],
+      "type": "publication",
+      "doi": "10.48550/arXiv.2612.41227",
+      "arxiv_id": "2612.41227v1",
+      "score": 50.0
+    }
+  ],
+  "software": [],
+  "deadlines": [],
+  "conferences": [],
+  "opportunities": [],
+  "stats": {
+    "publications": 10,
+    "software": 0,
+    "deadlines": 0,
+    "conferences": 0,
+    "opportunities": 0,
+    "total": 10
+  }
+}
