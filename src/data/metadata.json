@@ -1,15 +1,15 @@
 {
-  "last_fetch": "2026-12-25T14:42:25.315624+00:00",
+  "last_fetch": "2026-12-26T14:09:17.035338+00:00",
   "counts": {
-    "publications": 14118,
+    "publications": 14108,
     "software": 0,
     "conferences": 0,
-    "opportunities": 103
+    "opportunities": 99
   },
-  "total": 14221,
+  "total": 14207,
   "sources_checked": [
-    "Optimization Online",
     "Conferences",
+    "Optimization Online",
     "Semantic Scholar",
     "OpenAlex",
     "arXiv",
@@ -20,18 +20,18 @@
   ],
   "errors": [],
   "merge_stats": {
-    "publications_added": 811,
+    "publications_added": 485,
     "software_added": 0,
-    "opportunities_added": 3,
-    "total_dropped_stale": 673
+    "opportunities_added": 0,
+    "total_dropped_stale": 499
   },
   "timings": {
-    "fetch": 242.596,
-    "classify": 0.388,
+    "fetch": 398.22,
+    "classify": 0.321,
     "validate": 0.001,
-    "dedup": 0.527,
-    "merge": 3.596,
-    "write": 0.698
+    "dedup": 0.371,
+    "merge": 3.536,
+    "write": 0.702
   },
   "source_yield_history": {
     "Conferences": [
@@ -62,13 +62,13 @@
       0
     ],
     "Semantic Scholar": [
-      191,
       306,
       128,
       50,
       401,
       121,
-      125
+      125,
+      0
     ],
     "GitHub": [
       11,
@@ -80,13 +80,13 @@
       11
     ],
     "arXiv": [
-      281,
       157,
       60,
       318,
       324,
       324,
-      325
+      325,
+      271
     ],
     "Opportunities": [
       83,
@@ -98,14 +98,16 @@
       83
     ],
     "Crossref": [
-      741,
       738,
       740,
       686,
       658,
       730,
-      724
+      724,
+      717
     ]
   },
-  "degraded_sources": []
+  "degraded_sources": [
+    "Semantic Scholar"
+  ]
 }

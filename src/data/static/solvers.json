@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:42:33.705137+00:00",
+  "generated_at": "2026-12-26T14:09:23.890074+00:00",
   "solvers": [
     {
       "id": "gurobi",
@@ -264,7 +264,7 @@
       ],
       "pypi_package": "highspy",
       "github_repo": "ERGO-Code/HiGHS",
-      "github_stars": 2025,
+      "github_stars": 2028,
       "description": "High-performance open-source solver for LP, MIP, and QP. Fastest open-source LP solver. Actively developed with frequent releases. Interior point method (HiPO) added in 2026.",
       "when_to_use": [
         "Need a free solver with no licensing restrictions",
@@ -345,7 +345,7 @@
         }
       ],
       "recent_changes": "Patch release v1.16.1 fixes:\r\n\r\n## Code changes\r\n\r\n- MIP presolve and solver bugs that could give a wrong \"infeasible\" or a suboptimal \"optimal\" result ([PR #3819](https://github.com/ERGO-Code/HiGHS/p",
-      "github_open_issues": 197,
+      "github_open_issues": 199,
       "github_recent_prs": [
         "Check readModel and run status in the first highspy example",
         "Use current method names for model dimensions and nonzeros",
@@ -498,7 +498,7 @@
       ],
       "pypi_package": "ortools",
       "github_repo": "google/or-tools",
-      "github_stars": 14842,
+      "github_stars": 15058,
       "description": "Google's OR toolkit. Excellent CP-SAT solver for constraint programming. Includes specialized solvers for vehicle routing (routing library), scheduling, and assignment. GLOP for LP. MIP via PDLP or external solvers.",
       "when_to_use": [
         "Constraint programming problems (CP-SAT is excellent)",
@@ -569,13 +569,13 @@
         }
       ],
       "recent_changes": "# What's Changed\r\n## Platforms\r\n* Add Python 3.14 support.\r\n\r\n## Dependencies\r\n### C++\r\n* abseil-cpp=20250814.1\r\n* Protobuf=v33.1\r\n* HiGHS=v1.12.0\r\n* SCIP=v10.0.0\r\n* **NEW** XPressMP is supported in M",
-      "github_open_issues": 136,
+      "github_open_issues": 138,
       "github_recent_prs": [
+        "flatzinc: treat empty interval in set_in as empty domain",
         "sat: test reasons of conflicts below the current level",
         "[FlatZinc] Fix the arg_max checker with a constant index",
         "[CP-SAT] Fix presolve of duplicate optional intervals sharing a literal",
-        "sat: Infer partial cumulative cuts via SharedClasses and drop jobshop…",
-        "glop: use unit squared norm for zero columns in PrimalEdgeNorms"
+        "sat: Infer partial cumulative cuts via SharedClasses and drop jobshop…"
       ],
       "pypi_monthly_downloads": -34
     },
@@ -666,13 +666,13 @@
         }
       ],
       "recent_changes": "## What's Changed\r\n* Fix compiler warnings by @svigerske in https://github.com/coin-or/Cbc/pull/503\r\n* Fix SOS2 branching by @svigerske in https://github.com/coin-or/Cbc/pull/504\r\n* Fix clang warnings",
-      "github_open_issues": 17,
+      "github_open_issues": 18,
       "github_recent_prs": [
+        "Address standalone SppGrasp review follow-ups",
         "Take PaPILO support from CGL_HAS_PAPILO in CglConfig.h",
         "Expose standalone model strengthening and SppGrasp",
         "configure: finalize CbcLib, OsiCbcLib and CbcUnitTest only once",
-        "DINS, RINS, VND: back off again on the legacy schedule",
-        "Use the keyword enums instead of bare numbers for parameter modes"
+        "DINS, RINS, VND: back off again on the legacy schedule"
       ]
     },
     {
@@ -1132,13 +1132,13 @@
       ],
       "recent_changes": "## What's new in CVXPY 1.10\n\n**Reuse compilation across more solves.** If you solve the same problem with different parameter values, CVXPY can now skip repeated canonicalization for some models that ",
       "github_stars": 6444,
-      "github_open_issues": 257,
+      "github_open_issues": 260,
       "github_recent_prs": [
+        "Support N-D reshape, broadcast, transpose, and sum in the diff engine",
+        "Apply solver options on warm-started PROXQP and QOCO solves",
+        "Document how to inspect affine coefficients",
         "Fix wrong DQCP results when a subproblem hits an iteration limit",
-        "Remove the automatic Claude review workflow",
-        "Simplify applying parameters to the reduced tensors",
-        "Default all parameterized DPP problems to COO",
-        "[1.10.x] Treat CVXPY_DEFAULT_CANON_BACKEND=DIFFENGINE as a preference"
+        "Remove the automatic Claude review workflow"
       ],
       "pypi_monthly_downloads": -30
     },
@@ -1256,7 +1256,7 @@
         "interior-point"
       ],
       "recent_changes": "- Fixed issue where Ipopt exceptions could not been caught from other libraries on macOS with clang when Ipopt or the other library was build with `-fvisibility=hidden`.\r\n- Call `MPI_Init()` with NULL",
-      "github_stars": 1812,
+      "github_stars": 1811,
       "github_open_issues": 48,
       "github_recent_prs": [
         "Add IPOPT_OVERRIDE macro and annotate overriding methods",
@@ -1319,7 +1319,7 @@
         "metaheuristic"
       ],
       "recent_changes": "This release is jam-packed with performance improvements, bug fixes, and we've also brought a feature or two. Our quickstarts have been fully converted to use the new service module, and we have also ",
-      "github_stars": 1908,
+      "github_stars": 1909,
       "github_open_issues": 121,
       "github_recent_prs": [
         "docs: clarify what the Platform certifications cover",
